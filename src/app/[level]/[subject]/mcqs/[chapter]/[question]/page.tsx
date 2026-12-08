@@ -8,6 +8,7 @@ import SponsorSlot from "@/components/SponsorSlot";
 import TestYourself from "./TestYourself";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { bodyShort, dailyHrefFor, subjectCrumbs } from "@/lib/navigation";
+import { INDEXED_QUESTION_PATHS } from "@/data/indexedQuestions";
 import { BASE_URL, clip, questionPath, resolveQuestion, type QuestionParams } from "./resolve";
 
 // ISR: ~8,000 question pages are rendered on first request, then cached and refreshed daily.
@@ -37,6 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description,
     keywords: [`${r.code} MCQs`, `${r.meta.topic} MCQs`, `${r.code} ${r.meta.topic} MCQ with answer`],
     alternates: { canonical: url },
+    // Only question pages that earn search clicks stay indexed; the rest are reached via chapter pages.
+    robots: INDEXED_QUESTION_PATHS.has(r.path) ? undefined : { index: false, follow: true },
     openGraph: { title, description, url, type: "article", images: [`${url.slice(0, url.lastIndexOf("/"))}/opengraph-image`] },
     twitter: { card: "summary_large_image", title, description },
   };

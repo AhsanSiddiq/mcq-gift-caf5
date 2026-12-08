@@ -1,3 +1,4 @@
+import { INDEXED_QUESTION_PATHS } from "@/data/indexedQuestions";
 import type { MetadataRoute } from "next";
 import { EXAM_BODIES } from "@/data/regions";
 import { allSubjects } from "@/data/subjects";
@@ -89,8 +90,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const questionPages = questionRefs.flatMap((q) => {
     const chapterUrl = chapterBase.get(`${q.subjectId}:${q.chapter}`);
-    return chapterUrl
-      ? [{ url: `${chapterUrl}/${questionSlug(q.id, q.question)}`, priority: 0.6, changeFrequency: "monthly" as const }]
+    const url = chapterUrl && `${chapterUrl}/${questionSlug(q.id, q.question)}`;
+    return url && INDEXED_QUESTION_PATHS.has(url.slice(BASE_URL.length))
+      ? [{ url, priority: 0.6, changeFrequency: "monthly" as const }]
       : [];
   });
 
