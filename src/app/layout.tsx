@@ -40,6 +40,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
+  verification: { other: { "ezoic-site-verification": "CHozLdmUye1zEdElWn1AuccIhhd0Fe" } },
 
   title: {
     default: "The CA Hub – Free ICAP MCQs for PRC & CAF, Mock Exams & CA Induction CV Maker",
