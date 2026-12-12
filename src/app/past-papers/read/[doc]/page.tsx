@@ -22,8 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const d = getDoc((await params).doc);
   if (!d) return {};
   const { code, full } = names(d);
-  const title = `${BODIES[getPaper(d.paper)!.body].short} ${code} ${d.name} Past Paper with Examiner's Comments`;
-  const description = `Read the ${full} ${d.name} question paper online, question by question, with the examiners' comments on each question and the official suggested answers.`;
+  const title = d.source
+    ? `${code} ${getPaper(d.paper)!.title} ${d.name} Question Paper with Suggested Answers`
+    : `${BODIES[getPaper(d.paper)!.body].short} ${code} ${d.name} Past Paper with Examiner's Comments`;
+  const description = d.source
+    ? `${full} ${d.name} question paper with ICAI's suggested answers, question by question: MCQs with the answer key and every descriptive question with its answer.`
+    : `Read the ${full} ${d.name} question paper online, question by question, with the examiners' comments on each question and the official suggested answers.`;
   const url = `${BASE_URL}${readUrl(d)}`;
   return { title: { absolute: title }, description, alternates: { canonical: url }, openGraph: { title, description, url, type: "article" } };
 }
@@ -53,15 +57,17 @@ export default async function ReadPaper({ params }: Props) {
           </p>
         </header>
 
-        <details className="rounded-xl p-4 mb-6" style={card}>
-          <summary className="cursor-pointer font-semibold" style={heading}>Exam details and instructions</summary>
-          <pre className={`${pre} mt-3`} style={mono}>{d.instructions}</pre>
-        </details>
+        {d.instructions && (
+          <details className="rounded-xl p-4 mb-6" style={card}>
+            <summary className="cursor-pointer font-semibold" style={heading}>Exam details and instructions</summary>
+            <pre className={`${pre} mt-3`} style={mono}>{d.instructions}</pre>
+          </details>
+        )}
 
         <ol className="space-y-6">
           {d.questions.map((q) => (
-            <li key={q.n} id={`q${q.n}`} className="rounded-2xl p-4 sm:p-6" style={card}>
-              <h2 className="font-bold text-lg mb-3" style={heading}>Question {q.n}</h2>
+            <li key={`${q.n}-${q.label ?? ""}`} id={q.label ? `part-${q.n}` : `q${q.n}`} className="rounded-2xl p-4 sm:p-6" style={card}>
+              <h2 className="font-bold text-lg mb-3" style={heading}>{q.label ?? `Question ${q.n}`}</h2>
               <pre className={pre} style={mono}>{q.text.replace(/[\uE000-\uF8FF]/g, "•")}</pre>
               <div className="mt-4 space-y-2">
                 {q.comments.length > 0 && (
@@ -75,8 +81,8 @@ export default async function ReadPaper({ params }: Props) {
                     ))}
                   </details>
                 )}
-                <details className="rounded-lg p-3" style={{ background: "var(--bg-3)", border: "1px solid var(--border)" }}>
-                  <summary className="cursor-pointer font-semibold text-sm" style={{ color: "var(--green)" }}>Answer</summary>
+                {(q.answer || !d.source) && <details className="rounded-lg p-3" style={{ background: "var(--bg-3)", border: "1px solid var(--border)" }}>
+                  <summary className="cursor-pointer font-semibold text-sm" style={{ color: "var(--green)" }}>{q.n === 0 ? "Answer key" : "Answer"}</summary>
                   {q.answer ? (
                     <pre className={`${pre} mt-3`} style={mono}>{q.answer}</pre>
                   ) : (
@@ -85,16 +91,16 @@ export default async function ReadPaper({ params }: Props) {
                       {answersUrl && <>Until then it is on <a href={answersUrl} target="_blank" rel="noopener" style={link}>ICAP&apos;s student portal</a> (CRN login).</>}
                     </p>
                   )}
-                </details>
+                </details>}
               </div>
             </li>
           ))}
         </ol>
 
-        <section className="mt-10 rounded-2xl p-4 sm:p-6" style={card} aria-labelledby="gc">
+        {d.generalComments && <section className="mt-10 rounded-2xl p-4 sm:p-6" style={card} aria-labelledby="gc">
           <h2 id="gc" className="font-bold text-lg mb-3" style={heading}>Examiners&apos; report: pass rates and general comments</h2>
           <pre className={pre} style={mono}>{d.generalComments}</pre>
-        </section>
+        </section>}
 
         {siblings.length > 0 && (
           <nav className="mt-10" aria-label="Other papers">
@@ -108,7 +114,7 @@ export default async function ReadPaper({ params }: Props) {
         )}
 
         <p className="mt-10 text-xs" style={muted}>
-          Question papers and examiners&apos; comments © {body.owner}, reproduced with permission. Topic analysis and practice material on this site are our own.
+          {d.source ? <>Questions and suggested answers © {body.owner}, from its <a href={d.source.answers} target="_blank" rel="noopener" style={link}>published suggested answers</a>.</> : <>Question papers and examiners&apos; comments © {body.owner}, reproduced with permission.</>} Topic analysis and practice material on this site are our own.
         </p>
       </div>
     </main>
