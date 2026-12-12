@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { docSlug, docsForPaper, readUrl } from "@/data/pastPaperText";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import {
@@ -100,6 +101,7 @@ export default async function PaperPage({ params }: Props) {
   const body = BODIES[p.body];
   const sittings = chronological(p);
   const latestFirst = newestFirst(p);
+  const docs = docsForPaper(p.slug);
   const matrix = topicMatrix(p);
   const t = trends(p);
   const picks = practicePicks(p, 3);
@@ -151,6 +153,22 @@ export default async function PaperPage({ params }: Props) {
               : "Official model-paper access, syllabus weightings and free chapter MCQs."}
           </p>
         </header>
+
+        {docs.length > 0 && (
+          <section className="rounded-2xl p-5 mb-10" style={card} aria-labelledby="read-h">
+            <h2 id="read-h" className="font-bold text-lg mb-1" style={heading}>Read the papers here</h2>
+            <p className="text-sm mb-4" style={muted}>Every question with the examiners&apos; comments and answer under it.</p>
+            <ul className="flex flex-wrap gap-2">
+              {docs.map((d) => (
+                <li key={docSlug(d)}>
+                  <Link href={readUrl(d)} className="inline-block rounded-full px-4 py-2 text-sm font-semibold" style={{ background: "var(--green)", color: "#fff", textDecoration: "none" }}>
+                    {d.name}{d.part ? ` · ${d.part}` : ""}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <details className="lg:hidden rounded-2xl mb-10" style={card}>
           <summary className="cursor-pointer px-5 py-4 font-bold" style={heading}>On this page</summary>
