@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {
   motion,
-  useMotionValue, useSpring, AnimatePresence,
+  AnimatePresence,
 } from "framer-motion";
 import { ArrowRight, CheckCircle2, BookOpen, FileText, Target } from "lucide-react";
 import { blogs } from "@/data/blogs";
@@ -218,9 +218,9 @@ function InteractiveJourney() {
   return (
     <section id="path" className="py-24 md:py-32 px-6 md:px-16" style={{ background:"var(--bg-2)" }}>
       <div className="max-w-6xl mx-auto">
-        <motion.div initial="hidden" whileInView="show" viewport={{ once:true, margin:"-80px" }} variants={stagger} className="mb-16 text-center">
+        <motion.div initial={false} whileInView="show" viewport={{ once:true, margin:"-80px" }} variants={stagger} className="mb-16 text-center">
           <motion.p variants={fadeUp} className="flex items-center justify-center gap-2 mb-5 mx-auto" style={{ fontSize:11, fontWeight:700, letterSpacing:"0.2em", textTransform:"uppercase", color:"var(--green)", fontFamily:"var(--font-space-grotesk), system-ui, sans-serif" }}>
-             <span style={{ display:"inline-block", width:20, height:1, background:"var(--green)" }} /> The ICAP Journey
+             The ICAP Journey
           </motion.p>
           <motion.h2
             variants={fadeUp}
@@ -380,19 +380,19 @@ function EmailCapture() {
   return (
     <section id="capture" className="py-32 px-6 md:px-16" style={{ background:"var(--bg-2)", borderTop:"1px solid var(--border)" }}>
       <div className="max-w-4xl mx-auto">
-        <motion.div initial="hidden" whileInView="show" viewport={{ once:true }} variants={scaleIn}>
+        <motion.div initial={false} whileInView="show" viewport={{ once:true }} variants={scaleIn}>
           <div className="relative p-12 md:p-20 text-center rounded-[2.5rem] overflow-hidden" style={{ background:"var(--bg-3)", border:"1px solid color-mix(in srgb, var(--green) 15%, transparent)" }}>
             {/* Glow */}
             <div className="absolute pointer-events-none" style={{ top:0, left:"50%", transform:"translateX(-50%)", width:384, height:160, borderRadius:"50%", opacity:0.18, background:"radial-gradient(circle, #3DB371, transparent 70%)", filter:"blur(40px)" }} />
 
             <p className="relative flex items-center justify-center gap-2 mb-5" style={{ fontSize:11, fontWeight:700, letterSpacing:"0.2em", textTransform:"uppercase", color:"var(--green)", fontFamily:"var(--font-space-grotesk), system-ui, sans-serif", zIndex:1 }}>
-              <span style={{ display:"inline-block", width:20, height:1, background:"var(--green)" }} /> Coming Soon
+              Coming Soon
             </p>
             <h2 className="font-display font-bold tracking-tight mb-6 relative" style={{ fontSize:"clamp(1.8rem,4vw,3rem)", color:"var(--text-1)", zIndex:1 }}>
-              The guide I wish existed when I started.
+              A CFAP study guide, coming soon
             </h2>
             <p className="text-lg leading-relaxed mb-12 max-w-md mx-auto relative" style={{ color:"var(--text-2)", fontFamily:"var(--font-inter), system-ui, sans-serif", zIndex:1 }}>
-              I&apos;m writing a no-fluff guide covering my exact CFAP strategy, time management, and first-attempt blueprint. Drop your email. You&apos;ll get it the moment it&apos;s ready.
+              I&apos;m writing up how I planned six CFAP papers in one attempt: the timetable, revision method and exam-day approach. Leave your email and I&apos;ll send it when it&apos;s ready.
             </p>
 
             {status === "success" ? (
@@ -432,26 +432,10 @@ function EmailCapture() {
 export default function Home() {
   const pageRef = useRef<HTMLDivElement>(null);
 
-  const rawX  = useMotionValue(-1000);
-  const rawY  = useMotionValue(-1000);
-  const orbX  = useSpring(rawX, { damping:28, stiffness:90 });
-  const orbY  = useSpring(rawY, { damping:28, stiffness:90 });
-
-  useEffect(() => {
-    const move = (e: MouseEvent) => { rawX.set(e.clientX); rawY.set(e.clientY); };
-    window.addEventListener("mousemove", move, { passive:true });
-    return () => window.removeEventListener("mousemove", move);
-  }, [rawX, rawY]);
 
   return (
     <div ref={pageRef} className="relative">
 
-      {/* Cursor orb */}
-      <motion.div
-        style={{ left: orbX, top: orbY, translateX:"-50%", translateY:"-50%",
-          background:"radial-gradient(circle, color-mix(in srgb, var(--green) 13%, transparent) 0%, rgba(245,166,35,0.05) 50%, transparent 70%)" }}
-        className="fixed w-[520px] h-[520px] rounded-full pointer-events-none z-[1]"
-      />
 
       {/* ══ RETURNING VISITORS ══ */}
       <ContinueCard outerClassName="relative z-10 px-6 md:px-16 pt-24 md:pt-28 -mb-16 md:-mb-20" />
@@ -471,7 +455,7 @@ export default function Home() {
         <div className="relative z-10 w-full max-w-7xl mx-auto">
           
           {/* Mobile purely: Badge on top */}
-          <motion.div variants={stagger} initial="hidden" animate="show" className="flex lg:hidden justify-center mb-2">
+          <motion.div variants={stagger} initial={false} animate="show" className="flex lg:hidden justify-center mb-2">
             <motion.div variants={fadeUp} className="inline-flex items-center gap-3 px-4 py-2 rounded-full" style={{ background:"var(--surface)", border:"1px solid var(--border)" }}>
               <span className="relative flex w-[7px] h-[7px]">
                 <span className="absolute inline-flex w-full h-full rounded-full opacity-75" style={{ background:"var(--green)", animation:"ping 1.5s cubic-bezier(0,0,0.2,1) infinite" }} />
@@ -487,7 +471,7 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-2 lg:gap-16 items-center">
 
             {/* LEFT - copy */}
-            <motion.div variants={stagger} initial="hidden" animate="show" className="order-2 lg:order-1 mt-0">
+            <motion.div variants={stagger} initial={false} animate="show" className="order-2 lg:order-1 mt-0">
 
               {/* Live badge (Desktop only) */}
               <motion.div variants={fadeUp} className="hidden lg:inline-flex items-center gap-3 mb-8 px-4 py-2 rounded-full" style={{ background:"var(--surface)", border:"1px solid var(--border)" }}>
@@ -591,7 +575,7 @@ export default function Home() {
 
             {/* LEFT – MCQ mockup */}
             <motion.div
-              initial="hidden" whileInView="show" viewport={{ once: true, margin: "-60px" }} variants={slideLeft}
+              initial={false} whileInView="show" viewport={{ once: true, margin: "-60px" }} variants={slideLeft}
               className="relative order-2 lg:order-1"
             >
               {/* Glow */}
@@ -699,23 +683,22 @@ export default function Home() {
 
             {/* RIGHT – copy */}
             <motion.div
-              initial="hidden" whileInView="show" viewport={{ once: true, margin: "-80px" }} variants={stagger}
+              initial={false} whileInView="show" viewport={{ once: true, margin: "-80px" }} variants={stagger}
               className="order-1 lg:order-2"
             >
               <motion.p variants={fadeUp} className="flex items-center gap-2 mb-5"
                 style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--green)", fontFamily: "var(--font-space-grotesk), system-ui, sans-serif" }}>
-                <span style={{ display: "inline-block", width: 20, height: 1, background: "var(--green)" }} /> Free MCQ Practice
+                Free MCQ Practice
               </motion.p>
 
               <motion.h2 variants={fadeUp} className="font-display font-bold tracking-tight mb-6"
                 style={{ fontSize: "clamp(2rem,5vw,3.6rem)", color: "var(--text-1)", lineHeight: 1.08 }}>
-                Practice that<br />
-                <span style={{ color: "var(--green)" }}>actually sticks.</span>
+                Practise by chapter, then under exam conditions.
               </motion.h2>
 
               <motion.p variants={fadeUp} className="text-lg leading-relaxed mb-10"
                 style={{ color: "var(--text-2)", fontFamily: "var(--font-inter), system-ui, sans-serif" }}>
-                No PDFs. No WhatsApp forwards. A real question engine with instant explanations, chapter-by-chapter drills, random mocks, and a full marathon mode.
+                Every question has a worked explanation. Drill one chapter until it holds, mix chapters in a timed mock, or run the whole bank in one sitting.
               </motion.p>
 
               <motion.div variants={stagger} className="flex flex-col gap-4 mb-12">
@@ -804,11 +787,11 @@ export default function Home() {
 
             {/* LEFT – copy */}
             <motion.div
-              initial="hidden" whileInView="show" viewport={{ once: true, margin: "-80px" }} variants={stagger}
+              initial={false} whileInView="show" viewport={{ once: true, margin: "-80px" }} variants={stagger}
             >
               <motion.p variants={fadeUp} className="flex items-center gap-2 mb-5"
                 style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.2em", textTransform: "uppercase", color: "#60A5FA", fontFamily: "var(--font-space-grotesk), system-ui, sans-serif" }}>
-                <span style={{ display: "inline-block", width: 20, height: 1, background: "#60A5FA" }} /> Free Tool
+                Free Tool
               </motion.p>
 
               <motion.h2 variants={fadeUp} className="font-display font-bold tracking-tight mb-6"
@@ -861,7 +844,7 @@ export default function Home() {
 
             {/* RIGHT – animated CV mockup */}
             <motion.div
-              initial="hidden" whileInView="show" viewport={{ once: true, margin: "-60px" }} variants={slideRight}
+              initial={false} whileInView="show" viewport={{ once: true, margin: "-60px" }} variants={slideRight}
               className="relative"
             >
               {/* Glow blob */}
@@ -988,25 +971,24 @@ export default function Home() {
         <div className="max-w-6xl mx-auto relative z-10">
 
           {/* Section label */}
-          <motion.div initial="hidden" whileInView="show" viewport={{ once:true, margin:"-60px" }} variants={stagger} className="text-center mb-16 md:mb-20">
+          <motion.div initial={false} whileInView="show" viewport={{ once:true, margin:"-60px" }} variants={stagger} className="text-center mb-16 md:mb-20">
             <motion.p variants={fadeUp} className="flex justify-center items-center gap-2 mb-5" style={{ fontSize:11, fontWeight:700, letterSpacing:"0.2em", textTransform:"uppercase", color:"var(--green)", fontFamily:"var(--font-space-grotesk), system-ui, sans-serif" }}>
-              <span style={{ display:"inline-block", width:20, height:1, background:"var(--green)" }} /> Meet The Architect
+              About the founder
             </motion.p>
             <motion.h2 variants={fadeUp} className="font-display font-bold tracking-tight" style={{ fontSize:"clamp(2.4rem,5vw,4.2rem)", color:"var(--text-1)", lineHeight:1.06 }}>
               I&apos;m Muhammad Ahsan Siddiq.
             </motion.h2>
             <motion.p variants={fadeUp} className="mt-4 text-base md:text-lg max-w-2xl mx-auto" style={{ color:"var(--text-2)", fontFamily:"var(--font-inter), system-ui, sans-serif" }}>
-              I am the first student in ICAP&apos;s 64-year history to clear all 6 CFAP exams in a single attempt. They literally had to invent a new Gold Medal for it. Here is my exact blueprint.
+              I was the first student in ICAP&apos;s 64-year history to pass all six CFAP papers in one attempt, and ICAP awarded a special Gold Medal for it. This site is the material I wish I had while studying.
             </motion.p>
           </motion.div>
 
           {/* Achievement stat cards */}
-          <motion.div initial="hidden" whileInView="show" viewport={{ once:true, margin:"-40px" }} variants={stagger} className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4 mb-16 md:mb-20">
+          <motion.div initial={false} whileInView="show" viewport={{ once:true, margin:"-40px" }} variants={stagger} className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 mb-16 md:mb-20">
             {[
               { num:"6/6", label:"Historical First",         sub:"First to clear 6 in one go.",      color:"#3DB371" },
               { num:"🥇",  label:"Special Gold",      sub:"ICAP made a medal for it.",    color:"#F5A623" },
               { num:"3",  label:"Concurrent",     sub:"ICAP • ACCA • CFA L1", color:"#60A5FA" },
-              { num:"1",   label:"Blueprint",      sub:"Maximum impact, zero fluff.",    color:"#A78BFA" },
             ].map((s) => (
               <motion.div
                 key={s.label}
@@ -1027,7 +1009,7 @@ export default function Home() {
           <div className="flex flex-col lg:flex-row gap-10 lg:gap-20 items-center lg:items-start">
 
             {/* Photo */}
-            <motion.div initial="hidden" whileInView="show" viewport={{ once:true, margin:"-80px" }} variants={slideLeft} className="w-full max-w-[320px] lg:max-w-none lg:w-[40%] shrink-0">
+            <motion.div initial={false} whileInView="show" viewport={{ once:true, margin:"-80px" }} variants={slideLeft} className="w-full max-w-[320px] lg:max-w-none lg:w-[40%] shrink-0">
               <div className="relative rounded-[2rem] md:rounded-[2.5rem] overflow-hidden group" style={{ aspectRatio:"4/5" }}>
                 <Image src="/MAS.jpeg" alt="Muhammad Ahsan Siddiq" fill className="object-cover object-top transition-transform duration-700 group-hover:scale-105" priority />
                 <div className="absolute inset-0" style={{ background:"linear-gradient(to top, var(--bg-2) 0%, transparent 50%)" }} />
@@ -1046,17 +1028,17 @@ export default function Home() {
             </motion.div>
 
             {/* Story copy */}
-            <motion.div initial="hidden" whileInView="show" viewport={{ once:true, margin:"-80px" }} variants={stagger} className="w-full lg:w-[60%] pt-2 lg:pt-4">
+            <motion.div initial={false} whileInView="show" viewport={{ once:true, margin:"-80px" }} variants={stagger} className="w-full lg:w-[60%] pt-2 lg:pt-4">
 
               <motion.div variants={fadeUp} className="mb-8 md:mb-10 text-center lg:text-left">
                 <p className="font-display font-bold" style={{ fontSize:"clamp(1.4rem,3vw,2rem)", color:"var(--text-1)", lineHeight:1.3 }}>
-                  When I decided to attempt 6 CFAP papers at once while pursuing ACCA and CFA Level I, people called it impossible. <span style={{ color:"var(--green)" }}>I proved it&apos;s just a formula.</span>
+                  I sat all six CFAP papers in one session while also studying ACCA and CFA Level I. It worked because of planning and a lot of question practice, and that is what this site is built around.
                 </p>
               </motion.div>
 
               <motion.div variants={stagger} className="grid sm:grid-cols-1 gap-4 md:gap-5">
                 {[
-                  { label:"The Mission", text:"I saw brilliant minds burning out under bad advice. I'm not here to sell a boring course. I stripped down years of exam intelligence into a brutal toolkit to make you unfailing." },
+                  { label:"Why this site", text:"Good students fail CA papers because of bad advice and too little practice. Everything here is free to practise and written by someone who has sat these exams." },
                 ].map((item) => (
                   <motion.div key={item.label} variants={fadeUp} className="p-5 md:p-6 rounded-2xl" style={{ background:"var(--surface)", border:"1px solid var(--border)" }}>
                     <p style={{ fontSize:11, fontWeight:700, letterSpacing:"0.15em", textTransform:"uppercase", color:"var(--green)", fontFamily:"var(--font-space-grotesk), system-ui, sans-serif", marginBottom:8 }}>{item.label}</p>
@@ -1082,14 +1064,14 @@ export default function Home() {
       <section id="articles" className="py-32 px-6 md:px-16" style={{ borderTop:"1px solid var(--border)" }}>
         <div className="max-w-6xl mx-auto">
 
-          <motion.div initial="hidden" whileInView="show" viewport={{ once:true }} variants={stagger}
+          <motion.div initial={false} whileInView="show" viewport={{ once:true }} variants={stagger}
             className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
             <div>
               <motion.p variants={fadeUp} className="flex items-center gap-2 mb-5" style={{ fontSize:11, fontWeight:700, letterSpacing:"0.2em", textTransform:"uppercase", color:"var(--green)", fontFamily:"var(--font-space-grotesk), system-ui, sans-serif" }}>
-                <span style={{ display:"inline-block", width:20, height:1, background:"var(--green)" }} /> Blogs
+                Blogs
               </motion.p>
               <motion.h2 variants={fadeUp} className="font-display font-bold tracking-tight" style={{ fontSize:"clamp(2rem,5vw,3.8rem)", color:"var(--text-1)" }}>
-                Things I wish my seniors told me.
+                Articles
               </motion.h2>
             </div>
             <motion.div variants={fadeUp}>
@@ -1102,7 +1084,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {blogs.slice(0, 3).map((a, i) => (
-              <motion.div key={a.title} initial="hidden" whileInView="show" viewport={{ once:true, margin:"-40px" }} variants={fadeUp} transition={{ delay: i*0.1 }}>
+              <motion.div key={a.title} initial={false} whileInView="show" viewport={{ once:true, margin:"-40px" }} variants={fadeUp} transition={{ delay: i*0.1 }}>
                 <Link href={`/blog/${a.slug}`} className="block h-full p-8 rounded-2xl group/card"
                   style={{ background:"var(--bg-2)", border:"1px solid var(--border)", textDecoration:"none", display:"flex", flexDirection:"column", transition:"transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease" }}
                   onMouseEnter={e => { e.currentTarget.style.transform="translateY(-5px)"; e.currentTarget.style.borderColor="color-mix(in srgb, var(--green) 25%, transparent)"; e.currentTarget.style.boxShadow="0 16px 50px rgba(0,0,0,0.2)"; }}
@@ -1131,19 +1113,19 @@ export default function Home() {
       {/* ══ YOUTUBE ════════════════════════════════════════ */}
       <section id="youtube" className="py-24 px-6 md:px-16" style={{ background: "var(--bg)", borderTop: "1px solid var(--border)" }}>
         <div className="max-w-6xl mx-auto">
-          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-12 text-center">
+          <motion.div initial={false} whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-12 text-center">
             <p className="flex items-center justify-center gap-2 mb-4" style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--green)", fontFamily: "var(--font-space-grotesk), sans-serif" }}>
-              <span style={{ display: "inline-block", width: 20, height: 1, background: "var(--green)" }} /> On YouTube
+              On YouTube
             </p>
             <h2 className="font-display font-bold mb-4" style={{ fontSize: "clamp(1.8rem,4vw,2.8rem)", color: "var(--text-1)" }}>
-              Watch. Learn. Dominate.
+              Videos
             </h2>
             <p className="max-w-lg mx-auto text-base" style={{ color: "var(--text-2)", fontFamily: "var(--font-inter), sans-serif" }}>
-              Real CA exam breakdowns, study strategy, and career advice — no fluff.
+              Exam breakdowns, study plans and career advice for CA students.
             </p>
           </motion.div>
 
-          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={stagger} className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
+          <motion.div initial={false} whileInView="show" viewport={{ once: true }} variants={stagger} className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
             {[
               { id: "hzkd6RutgyI", title: "CAF Group A in 1 Attempt | The Complete Roadmap" },
               { id: "oR2VUTb-nag", title: "6 CFAP Papers in 6 Months | The Complete Strategy" },
@@ -1181,11 +1163,11 @@ export default function Home() {
       {/* ══ WHATSAPP COMMUNITY ════════════════════════════ */}
       <section id="community" className="py-24 px-6 md:px-16" style={{ background: "var(--bg-2)", borderTop: "1px solid var(--border)" }}>
         <div className="max-w-4xl mx-auto">
-          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={scaleIn}>
+          <motion.div initial={false} whileInView="show" viewport={{ once: true }} variants={scaleIn}>
             <div className="relative p-10 md:p-16 text-center rounded-[2.5rem] overflow-hidden" style={{ background: "var(--bg-3)", border: "1px solid rgba(37,211,102,0.15)" }}>
               <div className="absolute pointer-events-none" style={{ top: 0, left: "50%", transform: "translateX(-50%)", width: 320, height: 140, borderRadius: "50%", opacity: 0.15, background: "radial-gradient(circle, #25D366, transparent 70%)", filter: "blur(40px)" }} />
               <p className="relative flex items-center justify-center gap-2 mb-5" style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.2em", textTransform: "uppercase", color: "#25D366", fontFamily: "var(--font-space-grotesk), sans-serif", zIndex: 1 }}>
-                <span style={{ display: "inline-block", width: 20, height: 1, background: "#25D366" }} /> Community
+                Community
               </p>
               <h2 className="font-display font-bold mb-4 relative" style={{ fontSize: "clamp(1.6rem,3.5vw,2.5rem)", color: "var(--text-1)", zIndex: 1 }}>
                 Join the WhatsApp Community
