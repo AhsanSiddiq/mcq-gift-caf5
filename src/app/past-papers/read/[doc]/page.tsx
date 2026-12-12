@@ -28,7 +28,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: { absolute: title }, description, alternates: { canonical: url }, openGraph: { title, description, url, type: "article" } };
 }
 
-const pre = "whitespace-pre overflow-x-auto text-[13px] sm:text-sm leading-relaxed";
+// Phones wrap long lines; wider screens keep the paper's column layout (tables) and scroll if needed.
+const pre = "whitespace-pre-wrap break-words md:whitespace-pre md:overflow-x-auto text-[13px] sm:text-sm leading-relaxed";
+const prose = { fontFamily: "var(--font-inter), system-ui, sans-serif", color: "var(--text-1)" };
 const mono = { fontFamily: "var(--font-mono, ui-monospace), ui-monospace, SFMono-Regular, Menlo, monospace", color: "var(--text-1)" };
 
 export default async function ReadPaper({ params }: Props) {
@@ -68,7 +70,7 @@ export default async function ReadPaper({ params }: Props) {
                     {q.comments.map((c) => (
                       <div key={c.label} className="mt-3">
                         {q.comments.length > 1 && <p className="text-xs font-bold mb-1" style={muted}>{c.label}</p>}
-                        <pre className={pre} style={mono}>{c.text}</pre>
+                        <pre className="whitespace-pre-wrap break-words text-sm leading-relaxed" style={prose}>{c.text.replace(/^ +/gm, "")}</pre>
                       </div>
                     ))}
                   </details>
