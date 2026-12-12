@@ -43,3 +43,40 @@ export const icaiInterLinks: Paper[] = [
   paper(5, "audit", "Auditing and Ethics", "/ca-inter/ca-inter-audit/mcqs", ["CA Inter audit question paper"]),
   paper(6, "fmsm", "Financial Management and Strategic Management", "/ca-inter/ca-inter-fmsm/mcqs", ["CA Inter FM SM question paper"]),
 ];
+
+const FQP = "https://www.icai.org/post/question-papers-foundation-course";
+const FSA = "https://www.icai.org/post/suggested-answer-foundation-course";
+
+function foundation(n: number, slug: string, title: string, format: string, mcq?: string): Paper {
+  const code = `CA Foundation Paper ${n}`;
+  return {
+    slug: `icai-ca-foundation-${slug}`,
+    body: "icai",
+    level: "CA-FOUNDATION",
+    code,
+    title,
+    scheme: "New Scheme (June 2024 onwards)",
+    officialUrl: FQP,
+    format,
+    overview: [
+      `${code} ${title} papers under the new scheme with ICAI's suggested answers, read question by question on this page.`,
+      "Attempt each question on paper first, then open ICAI's answer and mark yourself against it.",
+    ],
+    ...(mcq ? { mcqHub: mcq } : {}),
+    areas: [],
+    sittings: [],
+    resources: [
+      { label: "ICAI Foundation question papers (all sittings)", url: FQP },
+      { label: "ICAI Foundation suggested answers (all sittings)", url: FSA },
+      { label: "RTPs and MTPs (BoS Knowledge Portal)", url: "https://boslive.icai.org/education_content_rtp.php" },
+    ],
+    keywords: [`${code} past papers`, `CA Foundation ${title} question paper`, `CA Foundation ${title} suggested answers`, `CA Foundation ${title} previous year papers`],
+  };
+}
+
+export const icaiFoundationLinks: Paper[] = [
+  foundation(1, "accounts", "Accounting", "3 hours · 100 marks · descriptive"),
+  foundation(2, "law", "Business Laws", "3 hours · 100 marks · descriptive"),
+  foundation(3, "qa", "Quantitative Aptitude", "2 hours · 100 marks · objective (MCQs)", "/ca-foundation/ca-foundation-qa/mcqs"),
+  foundation(4, "be", "Business Economics", "2 hours · 100 marks · objective (MCQs)", "/ca-foundation/ca-foundation-be/mcqs"),
+];

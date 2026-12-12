@@ -1,5 +1,23 @@
 /* Generated from scripts/extract-*.py output – do not edit by hand. */
 import type { PaperDoc } from "../../pastPaperText";
+import d_icai_ca_foundation_accounts_january_2025 from "./icai-ca-foundation-accounts-january-2025.json";
+import d_icai_ca_foundation_accounts_january_2026 from "./icai-ca-foundation-accounts-january-2026.json";
+import d_icai_ca_foundation_accounts_june_2024 from "./icai-ca-foundation-accounts-june-2024.json";
+import d_icai_ca_foundation_accounts_may_2025 from "./icai-ca-foundation-accounts-may-2025.json";
+import d_icai_ca_foundation_accounts_may_2026 from "./icai-ca-foundation-accounts-may-2026.json";
+import d_icai_ca_foundation_accounts_september_2024 from "./icai-ca-foundation-accounts-september-2024.json";
+import d_icai_ca_foundation_accounts_september_2025 from "./icai-ca-foundation-accounts-september-2025.json";
+import d_icai_ca_foundation_accounts_september_2026 from "./icai-ca-foundation-accounts-september-2026.json";
+import d_icai_ca_foundation_be_september_2026 from "./icai-ca-foundation-be-september-2026.json";
+import d_icai_ca_foundation_law_january_2025 from "./icai-ca-foundation-law-january-2025.json";
+import d_icai_ca_foundation_law_january_2026 from "./icai-ca-foundation-law-january-2026.json";
+import d_icai_ca_foundation_law_june_2024 from "./icai-ca-foundation-law-june-2024.json";
+import d_icai_ca_foundation_law_may_2025 from "./icai-ca-foundation-law-may-2025.json";
+import d_icai_ca_foundation_law_may_2026 from "./icai-ca-foundation-law-may-2026.json";
+import d_icai_ca_foundation_law_september_2024 from "./icai-ca-foundation-law-september-2024.json";
+import d_icai_ca_foundation_law_september_2025 from "./icai-ca-foundation-law-september-2025.json";
+import d_icai_ca_foundation_law_september_2026 from "./icai-ca-foundation-law-september-2026.json";
+import d_icai_ca_foundation_qa_september_2026 from "./icai-ca-foundation-qa-september-2026.json";
 import d_icai_ca_inter_aa_january_2025 from "./icai-ca-inter-aa-january-2025.json";
 import d_icai_ca_inter_aa_january_2026 from "./icai-ca-inter-aa-january-2026.json";
 import d_icai_ca_inter_aa_may_2024 from "./icai-ca-inter-aa-may-2024.json";
@@ -68,6 +86,24 @@ import d_icap_caf_8_autumn_2026 from "./icap-caf-8-autumn-2026.json";
 import d_icap_caf_8_spring_2026 from "./icap-caf-8-spring-2026.json";
 
 export const DOCS: Record<string, PaperDoc> = {
+  "icai-ca-foundation-accounts-january-2025": d_icai_ca_foundation_accounts_january_2025 as PaperDoc,
+  "icai-ca-foundation-accounts-january-2026": d_icai_ca_foundation_accounts_january_2026 as PaperDoc,
+  "icai-ca-foundation-accounts-june-2024": d_icai_ca_foundation_accounts_june_2024 as PaperDoc,
+  "icai-ca-foundation-accounts-may-2025": d_icai_ca_foundation_accounts_may_2025 as PaperDoc,
+  "icai-ca-foundation-accounts-may-2026": d_icai_ca_foundation_accounts_may_2026 as PaperDoc,
+  "icai-ca-foundation-accounts-september-2024": d_icai_ca_foundation_accounts_september_2024 as PaperDoc,
+  "icai-ca-foundation-accounts-september-2025": d_icai_ca_foundation_accounts_september_2025 as PaperDoc,
+  "icai-ca-foundation-accounts-september-2026": d_icai_ca_foundation_accounts_september_2026 as PaperDoc,
+  "icai-ca-foundation-be-september-2026": d_icai_ca_foundation_be_september_2026 as PaperDoc,
+  "icai-ca-foundation-law-january-2025": d_icai_ca_foundation_law_january_2025 as PaperDoc,
+  "icai-ca-foundation-law-january-2026": d_icai_ca_foundation_law_january_2026 as PaperDoc,
+  "icai-ca-foundation-law-june-2024": d_icai_ca_foundation_law_june_2024 as PaperDoc,
+  "icai-ca-foundation-law-may-2025": d_icai_ca_foundation_law_may_2025 as PaperDoc,
+  "icai-ca-foundation-law-may-2026": d_icai_ca_foundation_law_may_2026 as PaperDoc,
+  "icai-ca-foundation-law-september-2024": d_icai_ca_foundation_law_september_2024 as PaperDoc,
+  "icai-ca-foundation-law-september-2025": d_icai_ca_foundation_law_september_2025 as PaperDoc,
+  "icai-ca-foundation-law-september-2026": d_icai_ca_foundation_law_september_2026 as PaperDoc,
+  "icai-ca-foundation-qa-september-2026": d_icai_ca_foundation_qa_september_2026 as PaperDoc,
   "icai-ca-inter-aa-january-2025": d_icai_ca_inter_aa_january_2025 as PaperDoc,
   "icai-ca-inter-aa-january-2026": d_icai_ca_inter_aa_january_2026 as PaperDoc,
   "icai-ca-inter-aa-may-2024": d_icai_ca_inter_aa_may_2024 as PaperDoc,

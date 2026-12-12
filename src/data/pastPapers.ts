@@ -17,7 +17,7 @@ import { icapCaf6 } from "./past-papers/icap-caf-6";
 import { icapPrcPapers } from "./past-papers/icap-prc";
 import { icaiInterCma } from "./past-papers/icai-inter-cma";
 import { icapCafLinks } from "./past-papers/icap-caf-links";
-import { icaiInterLinks } from "./past-papers/icai-inter-links";
+import { icaiFoundationLinks, icaiInterLinks } from "./past-papers/icai-inter-links";
 
 export const PAST_PAPERS_UPDATED = "2026-12-12";
 export const PAST_PAPERS_BASE = "/past-papers";
@@ -196,6 +196,7 @@ export const BODIES: Record<BodyId, ExamBody> = {
     officialUrl: "https://www.icai.org/post/question-papers-intermediate-course",
     owner: "The Institute of Chartered Accountants of India (ICAI)",
     levels: [
+      { id: "CA-FOUNDATION", label: "CA Foundation", blurb: "Every paper since the new scheme began in June 2024, with ICAI's suggested answers." },
       { id: "CA-INTER", label: "CA Intermediate", blurb: "ICAI publishes question papers, suggested answers and (for some sittings) examiners' comments as public PDFs. RTPs and MTPs are on the BoS Knowledge Portal." },
     ],
   },
@@ -222,7 +223,7 @@ export const BODIES: Record<BodyId, ExamBody> = {
 /** Display order of bodies on the hub. Only bodies with papers are shown. */
 export const BODY_ORDER: BodyId[] = ["icap", "icai", "acca", "icaew"];
 
-export const papers: Paper[] = [icapCaf1, ...icapCafLinks, icapCaf5, icapCaf6, ...icapPrcPapers, icaiInterCma, ...icaiInterLinks].sort(
+export const papers: Paper[] = [icapCaf1, ...icapCafLinks, icapCaf5, icapCaf6, ...icapPrcPapers, icaiInterCma, ...icaiInterLinks, ...icaiFoundationLinks].sort(
   (a, b) => a.body.localeCompare(b.body) || a.level.localeCompare(b.level) || a.code.localeCompare(b.code, undefined, { numeric: true }),
 );
 
