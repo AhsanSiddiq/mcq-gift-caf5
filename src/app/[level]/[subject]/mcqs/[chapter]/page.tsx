@@ -32,8 +32,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (r.requested !== r.meta.slug) permanentRedirect(`/${r.level}/${r.s.id}/mcqs/${r.meta.slug}`);
   const code = subjectCode(r.s);
   // Lead with the topic (what people search); keep it short enough that Google doesn't truncate it.
-  const title =
-    r.meta.topic.length > 38
+  // ICAI students search by paper and chapter ("ca foundation economics chapter 4 mcq"), so lead with those.
+  const title = r.level.startsWith("ca-")
+    ? `${shortSearchName(r.s)} Chapter ${r.meta.chapter} MCQs: ${r.meta.topic}`
+    : r.meta.topic.length > 38
       ? `${r.meta.topic} MCQs – ${shortSearchName(r.s)}`
       : `${r.meta.topic} MCQs with Answers – ${shortSearchName(r.s)} Ch ${r.meta.chapter}`;
   const description = `${r.meta.count} ${r.meta.topic} MCQs from ${searchName(r.s)}, Chapter ${r.meta.chapter}. Each has the correct answer and a step-by-step explanation. Free, no sign-up.`;
