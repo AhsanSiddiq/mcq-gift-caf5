@@ -21,8 +21,14 @@ function needsCountryCookie(request: Request): boolean {
 
 export default {
   async fetch(request: Request, env: Env, ctx: Ctx): Promise<Response> {
-    // Canonical host is www (as on Vercel): 301 the bare domain so search engines see one site.
     const url = new URL(request.url);
+    // ads.txt is managed by Ezoic's Ads.txt Manager (it keeps our Google AdSense line).
+    // public/ads.txt was removed so this request reaches the worker instead of the static assets.
+    if (url.pathname === "/ads.txt") {
+      return Response.redirect("https://srv.adstxtmanager.com/19390/thecahub.com", 301);
+    }
+
+    // Canonical host is www (as on Vercel): 301 the bare domain so search engines see one site.
     if (url.hostname === "thecahub.com") {
       url.hostname = "www.thecahub.com";
       return Response.redirect(url.toString(), 301);
