@@ -43,14 +43,17 @@ export const metadata: Metadata = {
   verification: { other: { "ezoic-site-verification": "CHozLdmUye1zEdElWn1AuccIhhd0Fe" } },
 
   title: {
-    default: "The CA Hub – Free ICAP MCQs for PRC & CAF, Mock Exams & CA Induction CV Maker",
+    default: "The CA Hub – Free CA MCQs & Past Papers: CA India, CA Pakistan, ACCA, ICAEW",
     template: "%s – The CA Hub",
   },
   description:
-    "Free MCQ practice for PRC & CAF, a Big 4-ready CA induction CV builder, and a real CA roadmap — built by ICAP's first-ever 6-paper CFAP Gold Medalist. No paywalls. No fluff.",
+    "Free chapter-wise MCQs with explanations, mock exams and past paper analysis for ICAI CA Foundation and Inter, ICAP PRC and CAF, ACCA and ICAEW. Built by ICAP's first six-paper CFAP Gold Medalist.",
 
   keywords: [
     "ICAP MCQ practice",
+    "CA Foundation MCQs",
+    "CA Inter MCQs",
+    "ICAI MCQ practice",
     "CA MCQ",
     "PRC MCQs",
     "CAF MCQs",
@@ -75,27 +78,27 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    locale: "en_PK",
+    locale: "en_GB",
     url: BASE_URL,
     siteName: "The CA Hub",
-    title: "The CA Hub – Free ICAP MCQ Practice & CA Induction CV Maker",
+    title: "The CA Hub – Free CA MCQs & Past Papers: CA India, CA Pakistan, ACCA, ICAEW",
     description:
-      "Free MCQ practice for PRC & CAF, a Big 4-ready CA induction CV builder, and a real CA roadmap — built by ICAP's first-ever 6-paper CFAP Gold Medalist.",
+      "Free chapter-wise MCQs, mock exams and past paper analysis for CA Foundation, CA Inter, ICAP CAF, ACCA and ICAEW students.",
     images: [
       {
         url: "/CAHub.png",
         width: 1200,
         height: 630,
-        alt: "The CA Hub – Free tools for ICAP CA students in Pakistan",
+        alt: "The CA Hub – free practice for CA, ACCA and ICAEW students",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "The CA Hub – Free ICAP MCQ Practice & CA Induction CV Maker",
+    title: "The CA Hub – Free CA MCQs & Past Papers: CA India, CA Pakistan, ACCA, ICAEW",
     description:
-      "Free MCQ practice for PRC & CAF, a Big 4-ready CV builder, and a real CA roadmap — by ICAP's CFAP Gold Medalist. No paywalls.",
+      "Free chapter-wise MCQs, mock exams and past paper analysis for CA Foundation, CA Inter, ICAP CAF, ACCA and ICAEW students.",
     images: ["/CAHub.png"],
     creator: "@ahsansiddiq",
   },
