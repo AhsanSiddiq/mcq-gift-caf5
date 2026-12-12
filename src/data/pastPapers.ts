@@ -16,8 +16,9 @@ import { icapCaf5 } from "./past-papers/icap-caf-5";
 import { icapCaf6 } from "./past-papers/icap-caf-6";
 import { icapPrcPapers } from "./past-papers/icap-prc";
 import { icaiInterCma } from "./past-papers/icai-inter-cma";
+import { icapCafLinks } from "./past-papers/icap-caf-links";
 
-export const PAST_PAPERS_UPDATED = "2026-11-09";
+export const PAST_PAPERS_UPDATED = "2026-12-12";
 export const PAST_PAPERS_BASE = "/past-papers";
 
 export type BodyId = "icap" | "icai" | "acca" | "icaew";
@@ -220,7 +221,9 @@ export const BODIES: Record<BodyId, ExamBody> = {
 /** Display order of bodies on the hub. Only bodies with papers are shown. */
 export const BODY_ORDER: BodyId[] = ["icap", "icai", "acca", "icaew"];
 
-export const papers: Paper[] = [icapCaf1, icapCaf5, icapCaf6, ...icapPrcPapers, icaiInterCma];
+export const papers: Paper[] = [icapCaf1, ...icapCafLinks, icapCaf5, icapCaf6, ...icapPrcPapers, icaiInterCma].sort(
+  (a, b) => a.body.localeCompare(b.body) || a.level.localeCompare(b.level) || a.code.localeCompare(b.code, undefined, { numeric: true }),
+);
 
 /* ------------------------------------------------------------------ */
 /* Lookups                                                             */

@@ -60,10 +60,15 @@ const name = (p: Paper) => `${BODIES[p.body].short} ${p.code}`;
 function title(p: Paper) {
   return p.sittings.length
     ? `${name(p)} Past Papers – ${p.title} Topical Index & Walkthroughs`
-    : `${name(p)} Past Papers & Model Papers – ${p.title}`;
+    : p.level === "PRC"
+      ? `${name(p)} Past Papers & Model Papers – ${p.title}`
+      : `${name(p)} Past Papers – ${p.title} (Spring & Autumn 2026)`;
 }
 
 function description(p: Paper) {
+  if (!p.sittings.length && p.level !== "PRC") {
+    return `${name(p)} ${p.title} past papers: official question papers and examiners' comments for every sitting under the 2025 scheme, plus free chapter-wise MCQs.`;
+  }
   if (!p.sittings.length) {
     return `${name(p)} ${p.title}: how to access ICAP's official computer-based model papers, syllabus weightings by area, and free chapter-wise MCQs for practice.`;
   }

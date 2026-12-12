@@ -40,7 +40,7 @@ function PaperCard({ p }: { p: Paper }) {
       <span className="text-sm" style={muted}>
         {p.sittings.length > 0
           ? `${p.sittings.length} sittings${qCount ? ` · ${qCount} walkthroughs` : ""}${latest ? ` · latest ${latest.name}` : ""}`
-          : "Computer-based · model-paper access and syllabus weightings"}
+          : p.level === "PRC" ? "Computer-based · model-paper access and syllabus weightings" : "Official papers and examiners' comments · topic index coming"}
       </span>
     </Link>
   );
