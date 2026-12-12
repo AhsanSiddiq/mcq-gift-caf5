@@ -62,7 +62,7 @@ export default async function ReadPaper({ params }: Props) {
           {d.questions.map((q) => (
             <li key={q.n} id={`q${q.n}`} className="rounded-2xl p-4 sm:p-6" style={card}>
               <h2 className="font-bold text-lg mb-3" style={heading}>Question {q.n}</h2>
-              <pre className={pre} style={mono}>{q.text}</pre>
+              <pre className={pre} style={mono}>{q.text.replace(/[\uE000-\uF8FF]/g, "•")}</pre>
               <div className="mt-4 space-y-2">
                 {q.comments.length > 0 && (
                   <details className="rounded-lg p-3" style={{ background: "var(--bg-3)", border: "1px solid var(--border)" }}>
@@ -70,7 +70,7 @@ export default async function ReadPaper({ params }: Props) {
                     {q.comments.map((c) => (
                       <div key={c.label} className="mt-3">
                         {q.comments.length > 1 && <p className="text-xs font-bold mb-1" style={muted}>{c.label}</p>}
-                        <pre className="whitespace-pre-wrap break-words text-sm leading-relaxed" style={prose}>{c.text.replace(/^ +/gm, "")}</pre>
+                        <pre className="whitespace-pre-wrap break-words text-sm leading-relaxed" style={prose}>{c.text.replace(/^ +/gm, "").replace(/[\uE000-\uF8FF\u25AB]/g, "•")}</pre>
                       </div>
                     ))}
                   </details>
