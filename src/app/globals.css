@@ -44,7 +44,9 @@
 [data-body="icaew"] .home-for-icaew,
 [data-body="ima"] .home-for-ima,
 [data-body="other"] .home-for-other { display: block; }
-[data-body]:not([data-body="icap"]) .icap-only { display: none; }
+/* Hybrid home ("other") keeps the ICAP sections but swaps the ICAP hero for the picker. */
+[data-body]:not([data-body="icap"]):not([data-body="other"]) .icap-only { display: none; }
+[data-body="other"] .icap-hero { display: none; }
 
 [data-theme="light"] {
   --bg: #FAFAF9;

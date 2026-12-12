@@ -5,9 +5,9 @@ import { BODY_THEMES } from "@/data/themes";
  * Decides which qualification the visitor is "in" and exposes it as <html data-body="…">,
  * which drives the accent colour (globals.css) and the home-page variant.
  *
- * Order: the page's own qualification (e.g. /acca/…, /exams/cima) → search bots get ICAP
- * (keeps the ICAP home page fully visible for SEO) → explicit choice cookie → IP-country
- * default → ICAP. Bodies without a live bank resolve to "other" (generic picker home).
+ * Order: the page's own qualification (e.g. /acca/…, /exams/cima) → search bots get the
+ * hybrid home ("other": qualification picker plus every section) → explicit choice cookie →
+ * IP-country default → hybrid. Bodies without a live bank resolve to "other" (generic picker home).
  */
 export function resolveBodyClient(cfg: {
   paths: Record<string, string>;
@@ -24,14 +24,14 @@ export function resolveBodyClient(cfg: {
   }
   if (first === "daily") return "icap";
   if (cfg.paths[first]) return cfg.paths[first];
-  if (/bot|crawl|spider|slurp|lighthouse|mediapartners/i.test(navigator.userAgent)) return "icap";
+  if (/bot|crawl|spider|slurp|lighthouse|mediapartners/i.test(navigator.userAgent)) return "other";
   const read = (name: string) => {
     const hit = document.cookie.split("; ").find((c) => c.indexOf(name + "=") === 0);
     return hit ? decodeURIComponent(hit.slice(name.length + 1)) : "";
   };
   const chosen = read(cfg.bodyCookie);
   const country = read(cfg.countryCookie).toUpperCase();
-  const body = chosen || (country ? cfg.countryDefault[country] || "acca" : "icap");
+  const body = chosen || (country ? cfg.countryDefault[country] || "other" : "other");
   return cfg.live.indexOf(body) >= 0 ? body : "other";
 }
 

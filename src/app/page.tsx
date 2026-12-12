@@ -444,7 +444,7 @@ export default function Home() {
       <QualificationHome />
 
       {/* ══ HERO ══════════════════════════════════════════ */}
-      <section className="icap-only relative min-h-screen flex flex-col justify-center px-6 md:px-16 pt-24 pb-16 overflow-hidden">
+      <section className="icap-only icap-hero relative min-h-screen flex flex-col justify-center px-6 md:px-16 pt-24 pb-16 overflow-hidden">
 
         {/* Background */}
         <div className="absolute inset-0 pointer-events-none" style={{
