@@ -20,8 +20,10 @@
     "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
-  "images": { "binding": "IMAGES" },
   // 04:00 UTC = 09:00 PKT daily social post (was vercel.json cron)
   "triggers": { "crons": ["0 4 * * *"] },
-  "observability": { "enabled": true }
+  // Cost controls (owner wants nothing billed beyond the $5 Workers Paid plan):
+  // no Workers Logs ingestion, and a per-request CPU cap so a runaway request can't run up CPU time.
+  "observability": { "enabled": false },
+  "limits": { "cpu_ms": 300 }
 }

@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: any = {
   typedRoutes: false,
+  // Serve images as-is: Cloudflare Images resizing is billed per transformation beyond the free tier.
+  images: { unoptimized: true },
   typescript: {
     ignoreBuildErrors: true,
   },
