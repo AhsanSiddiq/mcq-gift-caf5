@@ -84,6 +84,24 @@ import d_icap_caf_7_autumn_2026 from "./icap-caf-7-autumn-2026.json";
 import d_icap_caf_7_spring_2026 from "./icap-caf-7-spring-2026.json";
 import d_icap_caf_8_autumn_2026 from "./icap-caf-8-autumn-2026.json";
 import d_icap_caf_8_spring_2026 from "./icap-caf-8-spring-2026.json";
+import d_icap_cfap_1_autumn_2026 from "./icap-cfap-1-autumn-2026.json";
+import d_icap_cfap_1_summer_2026 from "./icap-cfap-1-summer-2026.json";
+import d_icap_cfap_1_winter_2026 from "./icap-cfap-1-winter-2026.json";
+import d_icap_cfap_2_autumn_2026 from "./icap-cfap-2-autumn-2026.json";
+import d_icap_cfap_2_summer_2026 from "./icap-cfap-2-summer-2026.json";
+import d_icap_cfap_2_winter_2026 from "./icap-cfap-2-winter-2026.json";
+import d_icap_cfap_3_autumn_2026 from "./icap-cfap-3-autumn-2026.json";
+import d_icap_cfap_3_summer_2026 from "./icap-cfap-3-summer-2026.json";
+import d_icap_cfap_3_winter_2026 from "./icap-cfap-3-winter-2026.json";
+import d_icap_cfap_4_autumn_2026 from "./icap-cfap-4-autumn-2026.json";
+import d_icap_cfap_4_summer_2026 from "./icap-cfap-4-summer-2026.json";
+import d_icap_cfap_4_winter_2026 from "./icap-cfap-4-winter-2026.json";
+import d_icap_cfap_5_autumn_2026 from "./icap-cfap-5-autumn-2026.json";
+import d_icap_cfap_5_summer_2026 from "./icap-cfap-5-summer-2026.json";
+import d_icap_cfap_5_winter_2026 from "./icap-cfap-5-winter-2026.json";
+import d_icap_cfap_6_autumn_2026 from "./icap-cfap-6-autumn-2026.json";
+import d_icap_cfap_6_summer_2026 from "./icap-cfap-6-summer-2026.json";
+import d_icap_cfap_6_winter_2026 from "./icap-cfap-6-winter-2026.json";
 
 export const DOCS: Record<string, PaperDoc> = {
   "icai-ca-foundation-accounts-january-2025": d_icai_ca_foundation_accounts_january_2025 as PaperDoc,
@@ -170,4 +188,22 @@ export const DOCS: Record<string, PaperDoc> = {
   "icap-caf-7-spring-2026": d_icap_caf_7_spring_2026 as PaperDoc,
   "icap-caf-8-autumn-2026": d_icap_caf_8_autumn_2026 as PaperDoc,
   "icap-caf-8-spring-2026": d_icap_caf_8_spring_2026 as PaperDoc,
+  "icap-cfap-1-autumn-2026": d_icap_cfap_1_autumn_2026 as PaperDoc,
+  "icap-cfap-1-summer-2026": d_icap_cfap_1_summer_2026 as PaperDoc,
+  "icap-cfap-1-winter-2026": d_icap_cfap_1_winter_2026 as PaperDoc,
+  "icap-cfap-2-autumn-2026": d_icap_cfap_2_autumn_2026 as PaperDoc,
+  "icap-cfap-2-summer-2026": d_icap_cfap_2_summer_2026 as PaperDoc,
+  "icap-cfap-2-winter-2026": d_icap_cfap_2_winter_2026 as PaperDoc,
+  "icap-cfap-3-autumn-2026": d_icap_cfap_3_autumn_2026 as PaperDoc,
+  "icap-cfap-3-summer-2026": d_icap_cfap_3_summer_2026 as PaperDoc,
+  "icap-cfap-3-winter-2026": d_icap_cfap_3_winter_2026 as PaperDoc,
+  "icap-cfap-4-autumn-2026": d_icap_cfap_4_autumn_2026 as PaperDoc,
+  "icap-cfap-4-summer-2026": d_icap_cfap_4_summer_2026 as PaperDoc,
+  "icap-cfap-4-winter-2026": d_icap_cfap_4_winter_2026 as PaperDoc,
+  "icap-cfap-5-autumn-2026": d_icap_cfap_5_autumn_2026 as PaperDoc,
+  "icap-cfap-5-summer-2026": d_icap_cfap_5_summer_2026 as PaperDoc,
+  "icap-cfap-5-winter-2026": d_icap_cfap_5_winter_2026 as PaperDoc,
+  "icap-cfap-6-autumn-2026": d_icap_cfap_6_autumn_2026 as PaperDoc,
+  "icap-cfap-6-summer-2026": d_icap_cfap_6_summer_2026 as PaperDoc,
+  "icap-cfap-6-winter-2026": d_icap_cfap_6_winter_2026 as PaperDoc,
 };

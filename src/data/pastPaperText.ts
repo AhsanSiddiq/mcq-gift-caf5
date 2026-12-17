@@ -26,7 +26,7 @@ export interface PaperDoc {
 export const docSlug = (d: PaperDoc) => `${d.paper}-${d.sitting}${d.part ? `-${d.part.toLowerCase()}` : ""}`;
 export const getDoc = (slug: string) => DOCS[slug];
 export const allDocs = () => Object.values(DOCS);
-const MONTH: Record<string, number> = { january: 1, spring: 3, may: 5, june: 6, september: 9, autumn: 9, november: 11, december: 12 };
+const MONTH: Record<string, number> = { january: 1, spring: 3, may: 5, june: 6, summer: 6, september: 9, autumn: 9, november: 11, winter: 12, december: 12 };
 const sittingKey = (s: string) => {
   const [m, y] = [s.replace(/-\d{4}$/, ""), Number(s.slice(-4))];
   return y * 100 + (MONTH[m] ?? 0);

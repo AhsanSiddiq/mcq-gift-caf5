@@ -113,6 +113,8 @@ export const blogs: BlogPost[] = [
       <h2>The Question You Cannot Answer</h2>
       <p>Every CFAP paper is likely to contain a requirement you cannot fully answer. The damage comes from letting it eat time and confidence for the rest of the paper. Pick up the marks you can (a basic calculation, the relevant principle, a sensible recommendation), write a conclusion, and move on at the time limit. The pass mark is 50 in each paper, and those marks can come from anywhere in it.</p>
       <p>For timing methods that apply equally at CFAP, see <a href="/blog/icap-caf-exam-time-management-mcqs">managing time in CAF papers</a>.</p>
+          <h2>Papers and weightage</h2>
+      <p>ICAP has published every CFAP paper set under the 2025 scheme so far, and you can read them question by question with the examiners' comments in our <a href="/past-papers">past papers hub</a> (for example <a href="/past-papers/icap-cfap-1">CFAP-1</a> and <a href="/past-papers/icap-cfap-6">CFAP-6</a>). To decide what to study first, use the official grids in our <a href="/blog/icap-cfap-syllabus-weightage-2027">CFAP syllabus weightage guide</a>.</p>
     `
   },
   {

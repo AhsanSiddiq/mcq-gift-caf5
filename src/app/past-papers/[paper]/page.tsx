@@ -63,7 +63,7 @@ function title(p: Paper) {
     ? `${name(p)} Past Papers – ${p.title} Topical Index & Walkthroughs`
     : p.level === "PRC"
       ? `${name(p)} Past Papers & Model Papers – ${p.title}`
-      : `${name(p)} Past Papers – ${p.title} (Spring & Autumn 2026)`;
+      : `${name(p)} Past Papers – ${p.title} (${p.level === "CFAP" ? "Summer, Autumn & Winter 2026" : "Spring & Autumn 2026"})`;
 }
 
 function description(p: Paper) {

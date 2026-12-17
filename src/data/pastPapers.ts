@@ -17,6 +17,7 @@ import { icapCaf6 } from "./past-papers/icap-caf-6";
 import { icapPrcPapers } from "./past-papers/icap-prc";
 import { icaiInterCma } from "./past-papers/icai-inter-cma";
 import { icapCafLinks } from "./past-papers/icap-caf-links";
+import { icapCfapLinks } from "./past-papers/icap-cfap-links";
 import { icaiFoundationLinks, icaiInterLinks } from "./past-papers/icai-inter-links";
 
 export const PAST_PAPERS_UPDATED = "2026-12-12";
@@ -185,6 +186,7 @@ export const BODIES: Record<BodyId, ExamBody> = {
     owner: "The Institute of Chartered Accountants of Pakistan (ICAP)",
     levels: [
       { id: "CAF", label: "CAF – Certificate in Accounting and Finance", blurb: "Written papers under the 2025 Education Scheme. Each paper below has a topical index, sitting-by-sitting analysis and question walkthroughs." },
+      { id: "CFAP", label: "CFAP – Certified Finance and Accounting Professional", blurb: "Every CFAP paper set under the 2025 scheme, read question by question with the examiners' comments." },
       { id: "PRC", label: "PRC – Pre-Requisite Competencies", blurb: "Computer-based MCQ papers. ICAP's model papers run inside its exam software behind the student login, so we link the official access guide and syllabus weightings." },
     ],
   },
@@ -223,7 +225,7 @@ export const BODIES: Record<BodyId, ExamBody> = {
 /** Display order of bodies on the hub. Only bodies with papers are shown. */
 export const BODY_ORDER: BodyId[] = ["icap", "icai", "acca", "icaew"];
 
-export const papers: Paper[] = [icapCaf1, ...icapCafLinks, icapCaf5, icapCaf6, ...icapPrcPapers, icaiInterCma, ...icaiInterLinks, ...icaiFoundationLinks].sort(
+export const papers: Paper[] = [icapCaf1, ...icapCafLinks, icapCaf5, icapCaf6, ...icapCfapLinks, ...icapPrcPapers, icaiInterCma, ...icaiInterLinks, ...icaiFoundationLinks].sort(
   (a, b) => a.body.localeCompare(b.body) || a.level.localeCompare(b.level) || a.code.localeCompare(b.code, undefined, { numeric: true }),
 );
 
