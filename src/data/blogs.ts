@@ -5178,5 +5178,72 @@ export const blogs: BlogPost[] = [
       </ul>
       <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-6, Spring and Autumn 2026. Both are published on icap.org.pk.</em></p>
     `
+  },
+  {
+    slug: "icap-graduate-conversion-course-gcc-guide",
+    title: "ICAP Graduate Conversion Course (GCC): Papers, Syllabus Weightage and Rules",
+    excerpt: "If you have a 16-year degree, ICAP's Graduate Conversion Course replaces CAF: five papers instead of eight. Who has to take it, the official grid for each paper, the rules and the one exemption available.",
+    tag: "Admissions",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "7 min read",
+    content: `
+      <p>The <strong>Graduate Conversion Course (GCC)</strong> is ICAP's route into CA for university graduates. Instead of the eight CAF papers, you sit five GCC papers, then move on to training, CFAP and the Strategic Case Study. It was introduced with Education Scheme 2025 to bring graduates from different backgrounds into CA. This guide covers who takes it, what each paper covers, and the rules, using ICAP's scheme document, its FAQs on Scheme 2025 and the GCC syllabus.</p>
+
+      <h2>Who takes the GCC</h2>
+      <ul>
+        <li><strong>Required:</strong> holders of a <strong>16-year degree</strong> from an HEC-recognised local or foreign institution whose degree does not qualify for the SDAI or RDAI routes. These graduates <strong>cannot choose CAF instead</strong>.</li>
+        <li><strong>Optional:</strong> 16-year graduates of a <strong>relevant degree-awarding institute (RDAI)</strong> may choose the GCC instead of CAF. ICAP's FAQs advise that CAF is usually better for them, because they can be exempted from up to five CAF papers but only one GCC paper.</li>
+        <li><strong>Not yet:</strong> students still studying for a four-year degree are registered for CAF, and can switch to the GCC once they graduate.</li>
+        <li><strong>Scheme 2021 students</strong> who are four-year graduates can stay on CAF or move to the GCC, with credit for relevant papers already passed.</li>
+      </ul>
+      <p>You register as a trainee, and you do not need the QAT or PRC. To check which route your degree falls under, see <a href="/blog/icap-entry-routes-2025-explained">ICAP entry routes</a>.</p>
+
+      <h2>The five papers</h2>
+      <table>
+        <thead><tr><th>Paper</th><th>Equivalent</th></tr></thead>
+        <tbody>
+          <tr><td>GCC-1 Business Concept and Environment</td><td>Relevant parts of PRC-2, PRC-3 and CAF-4</td></tr>
+          <tr><td>GCC-2 Taxation Principles and Compliance</td><td>CAF-2</td></tr>
+          <tr><td>GCC-3 Management Accounting</td><td>CAF-5</td></tr>
+          <tr><td>GCC-4 Corporate Reporting</td><td>CAF-6</td></tr>
+          <tr><td>GCC-5 Audit and Assurance Essentials</td><td>CAF-8</td></tr>
+        </tbody>
+      </table>
+      <p>Compared with CAF, you skip CAF-1 Financial Accounting and Reporting, CAF-3 Data, Systems and Risks and CAF-7 Business Insights and Analysis, and CAF-4 is folded into GCC-1.</p>
+
+      <h2>Syllabus weightage for each paper</h2>
+      <h3>GCC-1 Business Concept and Environment</h3>
+      <p>Five areas with equal weight, <strong>15–25% each</strong> and 25–30 teaching hours each: quantitative analysis for business, business insights, economic insights, business law and corporate law. No area can be skipped.</p>
+      <h3>GCC-2 Taxation Principles and Compliance</h3>
+      <p>Same grid as CAF-2: objectives, system, constitution and ethics 5–10%; income tax chargeability <strong>50–60%</strong>; income tax administration and compliance 10–15%; sales tax 20–30%. See our <a href="/blog/icap-caf-2-tax-syllabus-weightage-tips">CAF-2 guide</a> for where candidates lose marks.</p>
+      <h3>GCC-3 Management Accounting</h3>
+      <p>Same grid as CAF-5: costs associated with production 35–45%; cost flow 20–30%; cost management, planning and decisions 30–40%. Our <a href="/blog/caf-5-management-accounting-tips">CAF-5 guide</a> applies in full.</p>
+      <h3>GCC-4 Corporate Reporting: a different grid from CAF-6</h3>
+      <table>
+        <thead><tr><th>Area</th><th>GCC-4</th><th>CAF-6</th></tr></thead>
+        <tbody>
+          <tr><td>A. Financial statements and their analysis</td><td><strong>30–40%</strong></td><td>20–30%</td></tr>
+          <tr><td>B. Essential financial transactions, ethics and sustainability</td><td><strong>25–35%</strong></td><td>35–45%</td></tr>
+          <tr><td>C. Other areas of IFRS</td><td>30–40%</td><td>30–40%</td></tr>
+        </tbody>
+      </table>
+      <p>GCC-4 puts more weight on preparing and analysing financial statements. That makes sense: GCC candidates skip CAF-1, where non-GCC students learn to prepare full statements. If your degree was light on financial accounting, practise full sets of statements early. Our <a href="/blog/icap-caf-6-corporate-reporting-guide">CAF-6 guide</a> covers the standards, and the <a href="/blog/icap-caf-1-financial-accounting-reporting-guide">CAF-1 guide</a> covers statement preparation.</p>
+      <h3>GCC-5 Audit and Assurance Essentials</h3>
+      <p>Same grid as CAF-8: audit framework, regulations and ethics 15–25%; planning and risk assessment 15–20%; evidence and internal controls 30–40%; finalisation and reporting 25–30%. See our <a href="/blog/icap-caf-8-audit-assurance-essentials-guide">CAF-8 guide</a>.</p>
+
+      <h2>The rules</h2>
+      <ul>
+        <li><strong>No limit on papers per sitting.</strong> You can sit all five at once.</li>
+        <li><strong>Exams every six months.</strong></li>
+        <li><strong>No time limit</strong>, according to ICAP's FAQs on Scheme 2025. (The original scheme document had proposed four years.)</li>
+        <li><strong>One exemption:</strong> GCC-1, for holders of a four-year degree from a local institute accredited by NBEAC as X-category when the degree was issued. Your specific programme and session must be on NBEAC's list; the institution's accreditation alone is not enough.</li>
+      </ul>
+      <p>After the GCC you also need the hands-on courses on <strong>Presentation and Personal Effectiveness</strong> and <strong>MS Office for Business</strong> before CFAP; four-year degree holders are generally exempt from both. Then you sit CFAP on the same terms as CAF-passed candidates.</p>
+
+      <h2>Practise on this site</h2>
+      <p>GCC-2 to GCC-5 are examined at CAF level, so the CAF material works for them: <a href="/past-papers/icap-caf-2">CAF-2</a>, <a href="/past-papers/icap-caf-5">CAF-5</a>, <a href="/past-papers/icap-caf-6">CAF-6</a> and <a href="/past-papers/icap-caf-8">CAF-8</a> past papers, and the <a href="/practice">CAF MCQ banks</a>.</p>
+      <p><em>Sources: ICAP "Education Scheme 2025" (section 6); ICAP FAQs on Education Scheme 2025 (section 5); ICAP Graduation Conversion Course syllabus. All published on icap.org.pk.</em></p>
+    `
   }
 ];
