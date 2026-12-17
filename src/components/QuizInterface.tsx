@@ -10,6 +10,9 @@ import { useProgress, isMistake, type UserProgressData } from "@/hooks/useProgre
 import { useParams } from "next/navigation";
 import EmailLoginModal from "@/components/EmailLoginModal";
 import AdSlot from "@/components/AdSlot";
+
+/** Show an in-content ad after every Nth answered question (raise to 5 if it feels crowded). */
+const AD_EVERY_N_ANSWERS = 3;
 import { usePro } from "@/hooks/usePro";
 
 /* ── Exam Simulator: timed mock. Free users get one per day, Pro is unlimited. ── */
@@ -562,7 +565,8 @@ export default function QuizInterface({ mode, chapter, initialQuestions = [] }: 
 
       {/* Card */}
       <div key={currentQ.id}>
-        <MCQCard mcq={currentQ} subjectId={subjectId} onAnswer={handleNext} onNext={advanceQuestion} isLast={currentIndex === questions.length - 1} />
+        <MCQCard mcq={currentQ} subjectId={subjectId} onAnswer={handleNext} onNext={advanceQuestion} isLast={currentIndex === questions.length - 1}
+          showAd={(currentIndex + 1) % AD_EVERY_N_ANSWERS === 0} />
       </div>
     </div>
   );
