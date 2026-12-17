@@ -10,7 +10,7 @@ import {
 import { ArrowRight, CheckCircle2, BookOpen, FileText, Target } from "lucide-react";
 import { blogs } from "@/data/blogs";
 import { icapSubjects } from "@/data/subjects";
-import QualificationHome from "@/components/QualificationHome";
+import QualificationHome, { QuickSwitch } from "@/components/QualificationHome";
 import ContinueCard from "@/components/ContinueCard";
 
 /* ── Framer Variants ── */
@@ -453,6 +453,7 @@ export default function Home() {
         <div className="float-a absolute top-[12%] left-[5%] w-80 h-80 rounded-full pointer-events-none opacity-[0.06]" style={{ background:"radial-gradient(circle, #3DB371, transparent 70%)" }} />
 
         <div className="relative z-10 w-full max-w-7xl mx-auto">
+          <QuickSwitch current="icap" />
           
           {/* Mobile purely: Badge on top */}
           <motion.div variants={stagger} initial={false} animate="show" className="flex lg:hidden justify-center mb-2">

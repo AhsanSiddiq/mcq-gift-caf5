@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { ArrowRight, CalendarDays, Crown, Timer } from "lucide-react";
-import { EXAM_BODIES, BODY_COOKIE, getBody } from "@/data/regions";
+import { EXAM_BODIES, BODY_COOKIE, COUNTRY_COOKIE, getBody } from "@/data/regions";
 import { allSubjects, subjectBody, subjectCode, LEVEL_LABEL, type BodyId } from "@/data/subjects";
 import { applyBodyTheme } from "@/lib/bodyTheme";
 
@@ -16,10 +17,68 @@ const LIVE_BODIES: BodyId[] = ["icap", "acca", "icai", "cima", "icaew", "ima"];
 const heading = { color: "var(--text-1)", fontFamily: "var(--font-space-grotesk), sans-serif" } as const;
 const card = { background: "var(--bg-2)", border: "1px solid var(--border)" } as const;
 
-export function pickBody(id: string) {
+export function pickBody(id: string, method = "picker") {
   document.cookie = `${BODY_COOKIE}=${encodeURIComponent(id)}; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;
   applyBodyTheme();
+  // Which qualifications visitors choose (and from which country) decides what content we build next.
+  const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+  w.gtag?.("event", "select_qualification", { qualification: id, method });
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+/** Qualifications most studied in a country, most common first. Only live banks. */
+const COUNTRY_CHOICES: Record<string, BodyId[]> = {
+  PK: ["icap", "acca", "cima"],
+  IN: ["icai", "acca", "ima"],
+  GB: ["acca", "icaew", "cima"],
+  IE: ["acca", "icaew", "cima"],
+  AE: ["acca", "ima", "icai", "icap"], SA: ["acca", "ima", "icai", "icap"], QA: ["acca", "ima", "icai", "icap"],
+  KW: ["acca", "ima", "icai", "icap"], OM: ["acca", "ima", "icai", "icap"], BH: ["acca", "ima", "icai", "icap"],
+};
+const GLOBAL_CHOICES: BodyId[] = ["acca", "icai", "icap", "icaew"];
+
+/**
+ * One-line switcher at the top of every home hero: what is selected, plus one-tap alternatives
+ * for the visitor's country. Always three chips + "All", so swapping labels after the country
+ * cookie is read never changes the layout (no shift near ads).
+ */
+export function QuickSwitch({ current }: { current: BodyId }) {
+  const [choices, setChoices] = useState<BodyId[]>(GLOBAL_CHOICES);
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const hit = document.cookie.split("; ").find((c) => c.startsWith(`${COUNTRY_COOKIE}=`));
+    const country = hit ? decodeURIComponent(hit.slice(COUNTRY_COOKIE.length + 1)).toUpperCase() : "";
+    const list = COUNTRY_CHOICES[country];
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the cookie is only readable on the client
+    if (list) setChoices([...list, ...GLOBAL_CHOICES.filter((x) => !list.includes(x))]);
+  }, []);
+  const b = getBody(current)!;
+  const alts = choices.filter((x) => x !== current).slice(0, 3);
+  const chip = "shrink-0 rounded-full px-3 py-1.5 text-xs sm:text-sm font-bold cursor-pointer inline-flex items-center gap-1";
+  return (
+    <div className="mb-6">
+      <div className="flex items-center gap-2 overflow-x-auto pb-1" style={{ scrollbarWidth: "none" }}>
+        <span className="shrink-0 rounded-full px-3 py-1.5 text-xs sm:text-sm font-bold text-white" style={{ background: "var(--green)" }}>
+          <span aria-hidden>{b.flag}</span> {b.short}
+        </span>
+        <span className="shrink-0 text-xs" style={{ color: "var(--text-3)" }}>Not yours?</span>
+        {alts.map((id) => {
+          const x = getBody(id)!;
+          return (
+            <button key={id} type="button" onClick={() => pickBody(id, "quick-switch")} className={chip}
+              style={{ background: "var(--bg-3)", color: "var(--text-1)", border: "1px solid var(--border)" }}>
+              <span aria-hidden>{x.flag}</span> {x.short}
+            </button>
+          );
+        })}
+        <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className={chip}
+          style={{ background: "transparent", color: "var(--green)", border: "1px solid var(--border)" }}>
+          {open ? "Close" : "All"}
+        </button>
+      </div>
+      {open && <div className="mt-3"><Picker current={current} /></div>}
+    </div>
+  );
 }
 
 function Picker({ current }: { current?: string }) {
@@ -47,11 +106,9 @@ function BodyHero({ id }: { id: BodyId }) {
   return (
     <section className={`home-for-body home-for-${id} px-6 md:px-16 pt-28 md:pt-36 pb-16`}>
       <div className="max-w-6xl mx-auto">
-        <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ ...heading, color: "var(--green)" }}>
-          {b.flag} {b.qualification}
-        </p>
+        <QuickSwitch current={id} />
         <h2 className="font-bold mb-5" style={{ ...heading, fontSize: "clamp(2.2rem,6vw,4rem)", lineHeight: 1.05 }}>
-          Free {b.short} MCQs.<br /><span style={{ color: "var(--green)" }}>Built to get you through exam day.</span>
+          Free {b.short} MCQs and past papers.<br /><span style={{ color: "var(--green)" }}>Built to get you through exam day.</span>
         </h2>
         <p className="max-w-2xl mb-8 text-base sm:text-lg" style={{ color: "var(--text-2)", lineHeight: 1.7 }}>
           {subjects.length} papers of exam-style questions with worked explanations, timed mock exams, an AI tutor and a daily
@@ -100,8 +157,6 @@ function BodyHero({ id }: { id: BodyId }) {
           ))}
         </div>
 
-        <p className="text-sm mb-3" style={{ color: "var(--text-3)" }}>Studying something else? Switch qualification:</p>
-        <Picker current={id} />
       </div>
     </section>
   );

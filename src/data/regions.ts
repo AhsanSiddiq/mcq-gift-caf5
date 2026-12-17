@@ -405,7 +405,7 @@ export const COUNTRY_DEFAULT_BODY: Record<string, string> = {
   BD: "icab",
   LK: "casl",
   NG: "ican",
-  GB: "icaew",
+  GB: "acca", // most UK accountancy students study ACCA; ICAEW is one tap away
   IE: "acca",
   US: "cpa",
   ...Object.fromEntries(GULF.map((c) => [c, "acca"])),
