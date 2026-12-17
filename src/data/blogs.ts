@@ -150,7 +150,7 @@ export const blogs: BlogPost[] = [
         <li>You can sit <strong>at most four papers</strong> in a session.</li>
         <li>Group B opens once you have passed <strong>two Group A papers</strong>.</li>
         <li>CAF exams are held every six months.</li>
-        <li>You have <strong>five years</strong> from your first CAF attempt to pass. If no more than two papers remain at that point, you get one extra year.</li>
+        <li>There is <strong>no time limit</strong> for CAF. (The original scheme document proposed five years; ICAP's later FAQs on Scheme 2025 removed it.)</li>
       </ul>
       <p>Before you start training or sit CFAP, you must also pass two hands-on courses: <strong>Presentation and Personal Effectiveness</strong> and <strong>MS Office for Business</strong>. See <a href="/blog/icap-caf-exam-structure-2026">CAF exam structure</a> for dates and passing rules.</p>
 
@@ -163,7 +163,7 @@ export const blogs: BlogPost[] = [
         <li><strong>GCC-4</strong> Corporate Reporting (CAF-6)</li>
         <li><strong>GCC-5</strong> Audit and Assurance Essentials (CAF-8)</li>
       </ul>
-      <p>You can sit any number of GCC papers in a session, exams are every six months, and you have <strong>four years</strong> from your first attempt, plus one extra year if only one paper remains.</p>
+      <p>You can sit any number of GCC papers in a session, exams are every six months, and, as with CAF, ICAP's FAQs set <strong>no time limit</strong> for the GCC.</p>
 
       <h2>Stage 3: Practical training</h2>
       <p>Training at an ICAP-authorised training organisation is compulsory. The existing 3, 3.5 and 4-year options continue. CAF-passed (or exempt) candidates and graduates also get two new options:</p>
@@ -183,7 +183,7 @@ export const blogs: BlogPost[] = [
         <li>CFAP-5 Taxation Practice and Planning</li>
         <li>CFAP-6 Audit, Assurance and Data</li>
       </ul>
-      <p>CFAP exams are held <strong>every quarter from Summer 2026</strong>. Unless only one paper is left, you must sit at least two papers per attempt. You have <strong>ten years</strong> to pass all six, and once no more than two remain, attempts are unlimited. Before CFAP-6 you must pass the <strong>AI and Data Analytics</strong> module.</p>
+      <p>CFAP exams are held <strong>every quarter from Summer 2026</strong>. Unless only one paper is left, you must sit at least two papers per attempt. The time rule is a benchmark: you must pass <strong>at least four CFAP papers within ten years</strong> of starting training (or of your first CFAP attempt, if you sit CFAP before training). Before CFAP-6 you must pass the <strong>AI and Data Analytics</strong> module.</p>
       <p>The <strong>Strategic Case Study</strong> replaces MSA 1, MSA 2 and the old Strategic and Performance Measurement paper. It is open book: you receive pre-seen material <strong>20 to 30 days before the exam</strong>, then the exam-day material on the day. You can sit it once you have passed all CFAP papers or have one left, and after passing the <strong>Governance and Ethics</strong> module. It runs every six months, with no limit on attempts.</p>
 
       <h2>After qualifying: specialisations</h2>
@@ -197,7 +197,7 @@ export const blogs: BlogPost[] = [
         <li>What it costs: <a href="/blog/icap-fee-structure-2026-27">ICAP fee structure</a></li>
         <li>Start practising: <a href="/practice">free PRC and CAF MCQs</a></li>
       </ul>
-      <p><em>Checked against ICAP's published "Education Scheme 2025" document. ICAP updates its rules from time to time; icap.org.pk is the final word.</em></p>
+      <p><em>Checked against ICAP's "Education Scheme 2025" document and its later FAQs on the scheme, which take precedence where they differ (for example on time limits). icap.org.pk is the final word.</em></p>
     
 `
   },
@@ -233,14 +233,14 @@ export const blogs: BlogPost[] = [
           <tr><td><strong>Any other</strong> HEC-recognised local or foreign university</td><td>QAT and PRC</td><td>The five-paper <strong>Graduate Conversion Course (GCC)</strong> instead of CAF, then CFAP</td></tr>
         </tbody>
       </table>
-      <p>All three register as <strong>trainees</strong>. Which institutes count as SDAI or RDAI is set by ICAP's published lists, so check yours on icap.org.pk. The GCC papers and time limits are explained in our <a href="/blog/icap-education-scheme-2025-ca-journey">Education Scheme 2025 guide</a>.</p>
+      <p>All three register as <strong>trainees</strong>. An RDAI graduate may also opt for the GCC instead of the remaining CAF papers, although ICAP's FAQs note that CAF is generally the better route for them. Which institutes count as SDAI or RDAI is set by ICAP's published lists, so check yours on icap.org.pk. The GCC papers and time limits are explained in our <a href="/blog/icap-education-scheme-2025-ca-journey">Education Scheme 2025 guide</a>.</p>
 
       <h2>4. With another professional qualification</h2>
       <ul>
         <li><strong>ICMAP</strong> (all exams passed): register as a <strong>trainee</strong> student.</li>
         <li><strong>PIPFA, ACCA, CIMA</strong> and other relevant bodies (all exams passed): register as a <strong>full-time student</strong>.</li>
       </ul>
-      <p>These candidates are exempt from PRC and from specified CAF papers, then complete CAF and go on to CFAP. How ACCA compares is covered in <a href="/blog/ca-vs-acca-in-pakistan">CA vs ACCA in Pakistan</a>.</p>
+      <p>These candidates are exempt from PRC and from specified CAF papers (other relevant bodies are assessed case by case), then complete CAF and go on to CFAP. The exact papers are in our <a href="/blog/icap-exemptions-policy-2025-guide">exemptions guide</a>. How ACCA compares is covered in <a href="/blog/ca-vs-acca-in-pakistan">CA vs ACCA in Pakistan</a>.</p>
 
       <h2>Where each route starts</h2>
       <table>
@@ -256,7 +256,7 @@ export const blogs: BlogPost[] = [
         </tbody>
       </table>
       <p>Exemptions are not granted on a result-awaiting basis, so apply once your final results are out. Fees for registration, the QAT and exemptions are in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</p>
-      <p><em>Checked against ICAP's published "Education Scheme 2025" document (entry routes and eligibility criteria). ICAP's admission rules on icap.org.pk are the final word.</em></p>
+      <p><em>Checked against ICAP's "Education Scheme 2025" document and its FAQs on the scheme. ICAP's admission rules on icap.org.pk are the final word.</em></p>
     
 `
   },
@@ -295,6 +295,7 @@ export const blogs: BlogPost[] = [
           <tr><td>ACCA (all exams passed)</td><td>CAF-1, CAF-5, CAF-6 and CAF-8. <strong>CAF-8 only if you passed AAA</strong> (Advanced Audit and Assurance)</td></tr>
           <tr><td>CIMA (all exams passed)</td><td>CAF-1, CAF-4, CAF-5, CAF-6 and CAF-7</td></tr>
           <tr><td>PIPFA (all exams passed)</td><td>CAF-4 Business Law Dynamics</td></tr>
+          <tr><td>Any other relevant professional body</td><td>Decided case by case</td></tr>
         </tbody>
       </table>
       <p>A <strong>relevant 16-year degree</strong> needs at least 21 credit hours in accounting subjects (financial accounting, cost or management accounting, financial management, tax, audit) and at least 21 in business subjects (business writing, quantitative methods, economics, law, management, IT). All CAF exemptions are "subject to meeting prescribed criteria", so ICAP still checks your transcript.</p>
@@ -313,7 +314,7 @@ export const blogs: BlogPost[] = [
       <h2>Applying</h2>
       <p>ICAP does not grant exemptions on a result-awaiting basis. Apply with your final transcripts and pay the fee for each exemption; current amounts are in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</p>
       <p>Before accepting an exemption, think about the papers that build on it. If CAF-1 is exempted, CAF-6 Corporate Reporting and CFAP-1 still assume you know that material, and a few sessions in the <a href="/caf/caf-1/mcqs">CAF-1 question bank</a> will show whether you need to refresh it. To see where your route starts, read <a href="/blog/icap-entry-routes-2025-explained">ICAP entry routes</a>.</p>
-      <p><em>Checked against ICAP's published "Education Scheme 2025" document (section 11, Exemptions). ICAP's current exemption rules on icap.org.pk are the final word.</em></p>
+      <p><em>Checked against ICAP's "Education Scheme 2025" document (section 11) and its FAQs on the scheme (question 4.2). ICAP's current exemption rules on icap.org.pk are the final word.</em></p>
     
 `
   },
