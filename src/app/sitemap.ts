@@ -1,3 +1,4 @@
+import { allDocs, readUrl } from "@/data/pastPaperText";
 import { INDEXED_QUESTION_PATHS } from "@/data/indexedQuestions";
 import type { MetadataRoute } from "next";
 import { EXAM_BODIES } from "@/data/regions";
@@ -108,6 +109,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...TOOLS.map((t) => ({ url: `${BASE_URL}/tools/${t.slug}`, priority: 0.85, changeFrequency: "monthly" as const })),
   ];
 
+  // Full papers read on site, question by question
+  const readPages = allDocs().map((d) => ({ url: `${BASE_URL}${readUrl(d)}`, priority: 0.75, changeFrequency: "monthly" as const }));
+
   // Past papers hub: hub, one page per paper, per sitting and per question walkthrough
   const pastPaperPages = [
     { url: `${BASE_URL}/past-papers`, priority: 0.9, changeFrequency: "weekly" as const },
@@ -122,7 +126,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ]),
   ];
 
-  return [...staticPages, ...examPages, ...prcPages, ...cafPages, ...bankPages, ...bodyDailyPages, ...blogPages, ...questionPages, ...standardsPages, ...toolPages, ...pastPaperPages].map((page) => ({
+  return [...staticPages, ...examPages, ...prcPages, ...cafPages, ...bankPages, ...bodyDailyPages, ...blogPages, ...questionPages, ...standardsPages, ...toolPages, ...pastPaperPages, ...readPages].map((page) => ({
     ...page,
     lastModified: now,
   }));
