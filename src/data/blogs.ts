@@ -5245,5 +5245,171 @@ export const blogs: BlogPost[] = [
       <p>GCC-2 to GCC-5 are examined at CAF level, so the CAF material works for them: <a href="/past-papers/icap-caf-2">CAF-2</a>, <a href="/past-papers/icap-caf-5">CAF-5</a>, <a href="/past-papers/icap-caf-6">CAF-6</a> and <a href="/past-papers/icap-caf-8">CAF-8</a> past papers, and the <a href="/practice">CAF MCQ banks</a>.</p>
       <p><em>Sources: ICAP "Education Scheme 2025" (section 6); ICAP FAQs on Education Scheme 2025 (section 5); ICAP Graduation Conversion Course syllabus. All published on icap.org.pk.</em></p>
     `
+  },
+  {
+    slug: "icap-scheme-2021-to-2025-transition-credits",
+    title: "ICAP Scheme 2021 to 2025 Transition: Which Passed Papers Count and What You Still Need",
+    excerpt: "Moving from ICAP's Education Scheme 2021 to 2025? The official paper-by-paper credit table, the half-papers for PRC-3 and CAF-4, the MSA-1 and SPM deadline, and the hands-on course rules.",
+    tag: "ICAP Updates",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>Education Scheme 2025 took effect on <strong>16 January 2026</strong>. If you started under Education Scheme 2021, you do not lose what you have passed: ICAP gives credit stage by stage and paper by paper. This guide sets out the official credit table and the special rules for the papers that changed most, from ICAP's scheme document and its FAQs on Scheme 2025.</p>
+
+      <h2>Whole stages</h2>
+      <p>If you have completed a whole stage under Scheme 2021, it counts as the same stage under Scheme 2025: PRC for PRC, CAF for CAF, CFAP plus MSA 1 for CFAP, and MSA 2 for the Strategic Case Study.</p>
+
+      <h2>PRC: paper by paper</h2>
+      <table>
+        <thead><tr><th>Scheme 2025 paper</th><th>Credit from Scheme 2021</th></tr></thead>
+        <tbody>
+          <tr><td>PRC-1 Fundamentals of Accounting</td><td>PRC-4 Introduction to Accounting</td></tr>
+          <tr><td>PRC-2 Quantitative Analysis for Business</td><td>PRC-2 Quantitative Methods</td></tr>
+          <tr><td>PRC-3 Business and Economic Insights</td><td>PRC-3 Principles of Economics <strong>and</strong> PRC-5 Introduction to Business</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Passed only one of old PRC-3 or PRC-5?</strong> You sit only the matching component of new PRC-3: a <strong>60-minute, 50-mark paper</strong>, and you need 50% to pass. (The full PRC-3 is 120 minutes and 100 marks.)</li>
+        <li><strong>Passed four old PRC papers (excluding Business Writing)?</strong> If your PRC time limit had not run out by the November 2025 session, you can move straight to CAF. The CRN registration fee is added to your CAF exam challan.</li>
+        <li><strong>Still part-way through PRC?</strong> You keep the 15-month limit counted from your first PRC attempt under Scheme 2021.</li>
+      </ul>
+
+      <h2>CAF: paper by paper</h2>
+      <table>
+        <thead><tr><th>Scheme 2025 paper</th><th>Credit from Scheme 2021</th></tr></thead>
+        <tbody>
+          <tr><td>CAF-1 Financial Accounting and Reporting</td><td>CAF-1 Financial Accounting and Reporting I</td></tr>
+          <tr><td>CAF-2 Taxation Principles and Compliance</td><td>CAF-2 Tax Practices</td></tr>
+          <tr><td>CAF-3 Data, Systems and Risks</td><td>Passing <strong>all four</strong> old Group A papers: CAF-1, CAF-2, CAF-3 Cost and Management Accounting and CAF-4 Business Law</td></tr>
+          <tr><td>CAF-4 Business Law Dynamics</td><td>Old CAF-4 Business Law <strong>and</strong> CAF-7 Company Law</td></tr>
+          <tr><td>CAF-5 Management Accounting</td><td>CAF-3 Cost and Management Accounting</td></tr>
+          <tr><td>CAF-6 Corporate Reporting</td><td>CAF-5 Financial Accounting and Reporting II</td></tr>
+          <tr><td>CAF-7 Business Insights and Analysis</td><td>CAF-6 Managerial and Financial Analysis</td></tr>
+          <tr><td>CAF-8 Audit and Assurance Essentials</td><td>CAF-8 Audit and Assurance</td></tr>
+        </tbody>
+      </table>
+      <p>Note the paper numbers have moved: old CAF-3 is now CAF-5, old CAF-5 is now CAF-6, and old CAF-6 is now CAF-7. Check by title, not number.</p>
+      <p><strong>Passed only one of old Business Law or Company Law?</strong> You sit only the remaining half of new CAF-4. ICAP sets separate 50-mark Business Law and Company Law sections for this, alongside the full 100-mark paper. Our <a href="/blog/icap-caf-4-business-law-dynamics-guide">CAF-4 guide</a> explains the format.</p>
+
+      <h2>CFAP and the Strategic Case Study</h2>
+      <table>
+        <thead><tr><th>Scheme 2025 paper</th><th>Credit from Scheme 2021</th></tr></thead>
+        <tbody>
+          <tr><td>CFAP-1 Advanced Corporate Reporting</td><td>CFAP-1 Advanced Accounting and Financial Reporting</td></tr>
+          <tr><td>CFAP-2 Corporate Laws and Governance</td><td>CFAP-2 Advanced Corporate Laws and Practices</td></tr>
+          <tr><td>CFAP-3 Sustainability Reporting and Assurance</td><td>Strategy and Performance Measurement (SPM) <strong>and</strong> MSA 1 Financial Reporting and Assurance</td></tr>
+          <tr><td>CFAP-4 Strategic Business Finance</td><td>CFAP-4 Business Finance Decisions</td></tr>
+          <tr><td>CFAP-5 Tax Practices and Planning</td><td>CFAP-5 Tax Planning and Practices</td></tr>
+          <tr><td>CFAP-6 Audit, Assurance and Data</td><td>CFAP-6 Audit, Assurance and Related Services</td></tr>
+          <tr><td>Strategic Case Study</td><td>MSA 2 Management Professional Competence</td></tr>
+        </tbody>
+      </table>
+
+      <h2>The MSA-1 and SPM deadline</h2>
+      <p>This is the rule with a hard deadline. If you have not yet passed SPM or MSA-1:</p>
+      <ul>
+        <li>ICAP gave <strong>two more attempts</strong> at them: the <strong>Summer 2026 and Winter 2026</strong> sessions only.</li>
+        <li>If you have not passed by the end of <strong>Winter 2026</strong>, you must pass the new <strong>CFAP-3 Sustainability Reporting and Assurance</strong> instead to qualify.</li>
+        <li>You could choose to switch to CFAP-3 at any time after Winter 2025. <strong>Once you switch, you cannot switch back.</strong></li>
+        <li>To sit MSA-1 in Summer 2026 you needed to have passed its prerequisites, AFR and AAS, by Winter 2025.</li>
+        <li>With one CFAP paper left plus MSA-1 after Winter 2025, you can still sit the Strategic Case Study.</li>
+      </ul>
+      <p>ICAP's reasoning: without this rule, students with only MSA-1 or SPM outstanding would have qualified without being assessed on those competencies. For CFAP-3's syllabus, see our <a href="/blog/icap-cfap-syllabus-weightage-2027">CFAP weightage guide</a>; the 2026 papers are in our <a href="/past-papers/icap-cfap-3">CFAP-3 past papers</a>.</p>
+
+      <h2>Hands-on courses and integrated modules</h2>
+      <table>
+        <thead><tr><th>Scheme 2025</th><th>Credit from Scheme 2021</th></tr></thead>
+        <tbody>
+          <tr><td>Presentation and Personal Effectiveness</td><td>Presentation and Personal Effectiveness</td></tr>
+          <tr><td>MS Office for Business</td><td>MS Office</td></tr>
+          <tr><td>Governance and Ethics</td><td>Professional Values, Ethics and Attitude (PVEA)</td></tr>
+          <tr><td>AI and Data Analytics</td><td>Data Analytics and Fintech</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>Joined training <strong>before 1 March 2022</strong>: you do not need the hands-on courses or integrated modules.</li>
+        <li>Joined training <strong>on or after 1 March 2022</strong>, passed old CFAP-6 but not Data Analytics and Fintech before Scheme 2025 started: you must complete the new <strong>AI and Data Analytics</strong> module before the Strategic Case Study.</li>
+      </ul>
+
+      <h2>Time limits for existing students</h2>
+      <p>According to ICAP's FAQs: PRC keeps its 15 months; CAF has no time limit; with one or two CFAP papers left there is no time limit; with three or more left, you must reach a benchmark of four CFAP papers passed within ten years counted from the Summer 2022 attempt.</p>
+      <p>For the full new structure, read our <a href="/blog/icap-education-scheme-2025-ca-journey">Education Scheme 2025 guide</a>.</p>
+      <p><em>Sources: ICAP "Education Scheme 2025" (section 13, Transition, and section 14, Effective date); ICAP FAQs on Education Scheme 2025 (sections 3, 4 and 7). Both published on icap.org.pk. If your case is unusual, confirm with ICAP's Student Services.</em></p>
+    `
+  },
+  {
+    slug: "icap-strategic-case-study-guide",
+    title: "ICAP Strategic Case Study: Format, Pre-Seen, Syllabus Weightage and How to Prepare",
+    excerpt: "The final ICAP exam under Scheme 2025: a 4-hour-15-minute, computer-based, open-book case with pre-seen material about 30 days ahead. Eligibility, the grid, the exam rules and how to use the pre-seen.",
+    tag: "Exam Strategy",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>The <strong>Strategic Case Study (SCS)</strong> is the last exam of the CA qualification under ICAP's Education Scheme 2025. It replaced MSA 2, and its content absorbs the old Strategic and Performance Measurement paper. It was first sat in <strong>Summer 2026</strong>, then in Winter 2026. This guide covers who can sit it, how the exam works, what the syllabus weights, and how to prepare, from ICAP's syllabus, the 2026 papers and the scheme rules.</p>
+
+      <h2>When you can sit it</h2>
+      <ul>
+        <li>After passing <strong>all CFAP papers, or with only one left</strong>.</li>
+        <li>After passing the <strong>Governance and Ethics</strong> integrated module, which ICAP assesses quarterly.</li>
+        <li>Once the training requirements for CFAP and the SCS are met (for example, after twelve months of training, or after completing uninterrupted training).</li>
+        <li>It is held <strong>every six months</strong>, and there is <strong>no limit on attempts</strong>.</li>
+      </ul>
+
+      <h2>How the exam works</h2>
+      <ul>
+        <li><strong>Pre-seen material</strong> about a single business, released in your ICAP login area about <strong>30 days before the exam</strong> (the scheme document says 20 to 30 days). Summer 2026's was a 21-page pack on a Karachi vehicle-hire company.</li>
+        <li><strong>On the day</strong> you receive further material that completes the scenario and sets the requirements.</li>
+        <li><strong>4 hours 15 minutes</strong> in total, including reading time and an extra 30 minutes ICAP added for computer-based exams. All questions are compulsory and no time is allocated per question.</li>
+        <li><strong>Computer-based.</strong> Each question has its own answer box; anything typed in another question's box, or left in the spreadsheet tool, MS Excel or on rough paper, is <strong>not marked</strong>. Copy workings into the answer box.</li>
+        <li><strong>Open book.</strong> You may bring the pre-seen, your own written or printed notes and annotated documents, and <strong>three bound original books</strong> from the specified subject texts.</li>
+        <li>100 marks.</li>
+      </ul>
+
+      <h2>The syllabus grid (Summer 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Strategic management</td><td>40–50%</td><td>50–55</td></tr>
+          <tr><td>B. Financial and performance management</td><td>35–45%</td><td>45–50</td></tr>
+          <tr><td>C. Tax planning; codes of corporate governance and ethics</td><td>10–20%</td><td>15–25</td></tr>
+        </tbody>
+      </table>
+      <p>Strategic management and financial strategy are tested at the top level (<strong>T3</strong>); tax planning, governance and ethics at T2.</p>
+      <ul>
+        <li><strong>Strategic management:</strong> strategic analysis (environment, capability, value chain, performance), strategic choice, implementation (acquisitions, alliances, structure, change, cost reduction, business plans), business risk management, marketing and brand management, information strategy, HR management.</li>
+        <li><strong>Financial and performance management:</strong> performance management, business and securities valuation, financial instruments and markets (including the State Bank's prudential regulations for corporate banking), capital structure, dividend policy and reconstruction, financial risk management and hedge accounting, treasury and working capital.</li>
+        <li><strong>Tax, governance and ethics:</strong> business income tax, group relief, permanent establishments of foreign investors, choice and reorganisation of business structure, sales tax, taxation of employee remuneration; the Listed Companies Code of Corporate Governance 2019 and the Public Sector Companies Rules 2013; ethical dilemmas and safeguards.</li>
+      </ul>
+
+      <h2>How marks are earned</h2>
+      <p>ICAP's guidance in the pre-seen pack is blunt: marks are for <strong>professional skills, not for repeating facts from the case</strong>. To pass you must:</p>
+      <ol>
+        <li>show you understand the case and use your preparation;</li>
+        <li>analyse the problem and structure a solution;</li>
+        <li>apply judgement to that analysis; and</li>
+        <li>reach practical, commercial recommendations.</li>
+      </ol>
+      <p>ICAP warns that leaving out any of these four "will severely affect your likelihood of success".</p>
+
+      <h2>Using the 30 days of pre-seen</h2>
+      <ol>
+        <li><strong>Week 1:</strong> read the pack twice. Summarise the business in one page: what it sells, to whom, how it makes money, its numbers, its people.</li>
+        <li><strong>Week 2:</strong> analyse. Run the financials (ratios, trends, cash), a SWOT and the main strategic issues. Research the industry in Pakistan.</li>
+        <li><strong>Week 3:</strong> predict. List the ten decisions the company could plausibly face (expansion, financing, acquisition, pricing, tax structure, governance, an ethical issue) and outline the analysis for each.</li>
+        <li><strong>Week 4:</strong> practise timed answers to ICAP's model papers and the 2026 papers, typing in a plain editor, then index your notes so you can find anything in seconds.</li>
+      </ol>
+      <p>Do not bring everything you own: ICAP notes that large quantities of extra material are unlikely to help. Bring the pre-seen, your own analysis and your three best texts.</p>
+
+      <h2>Official papers and resources</h2>
+      <ul>
+        <li><a href="https://icap.org.pk/past-papers/scs/strategic-case-study/" target="_blank" rel="noopener">ICAP Strategic Case Study past papers</a>: pre-seen and exam papers for Summer and Winter 2026</li>
+        <li>ICAP's study resources (student login): the SCS study text in three volumes, two model papers with suggested answers, and the pre-exam information</li>
+        <li><a href="/blog/icap-cfap-syllabus-weightage-2027">CFAP syllabus weightage</a>, as CFAP-4 and CFAP-5 knowledge carries into the case</li>
+        <li><a href="/blog/icap-scheme-2021-to-2025-transition-credits">Scheme 2021 to 2025 transition</a>, if you passed MSA papers under the old scheme</li>
+      </ul>
+      <p><em>Sources: ICAP Strategic Case Study syllabus (Summer 2027 attempt); ICAP SCS pre-exam information and exam paper, Summer 2026; ICAP "Education Scheme 2025" (section 8). All published on icap.org.pk.</em></p>
+    `
   }
 ];
