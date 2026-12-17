@@ -61,6 +61,9 @@ export function blogContext(b: BlogPost): BlogContext {
   let bodies = BODY_RX.filter(([, rx]) => rx.test(head)).map(([id]) => id);
   const tagBody = TAG_BODY[b.tag];
   if (tagBody) bodies = [tagBody, ...bodies.filter((x) => x !== tagBody)];
+  // Manual label wins; "all" = general advice, listed under every qualification
+  if (b.bodies === "all") bodies = BODY_RX.map(([id]) => id);
+  else if (b.bodies) bodies = b.bodies as typeof bodies;
 
   // Papers named in the title: "CAF-5", "ACCA MA", "BA1", "Part 1", "Quantitative Aptitude"…
   let subjects: Subject[] = [];

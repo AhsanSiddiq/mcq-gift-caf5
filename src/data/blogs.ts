@@ -6,6 +6,8 @@ export interface BlogPost {
   date: string;
   readTime: string;
   tag: string;
+  /** Qualifications this post is for, when the automatic guess from the title is wrong. "all" = general study advice. */
+  bodies?: string[] | "all";
 }
 
 export const blogs: BlogPost[] = [
@@ -13,6 +15,7 @@ export const blogs: BlogPost[] = [
     slug: "examiners-true-mindset-why-smart-students-fail",
     title: "The Examiner's Mindset: Why Well-Prepared Students Still Fail CA Exams",
     excerpt: "You learned the standard, practised the kit, and still failed by 3 marks. What the examiner is actually marking, and three changes to how you study.",
+    bodies: "all",
     tag: "Exam Strategy",
     date: "April 2, 2026",
     readTime: "5 min read",
@@ -115,87 +118,204 @@ export const blogs: BlogPost[] = [
   {
     slug: "icap-education-scheme-2025-ca-journey",
     title: "The ICAP Education Scheme 2025: PRC, CAF, Training, CFAP and the Case Study",
-    excerpt: "The four stages of the CA qualification in Pakistan under ICAP's Education and Training Scheme 2025, and what each one involves.",
+    excerpt: "PRC, CAF, the Graduate Conversion Course, training options, CFAP and the Strategic Case Study: every stage of CA in Pakistan under ICAP's 2025 scheme, with the time limits.",
     tag: "ICAP Updates",
     date: "April 2, 2026",
-    readTime: "5 min read",
+    readTime: "7 min read",
     content: `
-      <p>ICAP's Education and Training Scheme 2025 restructured the CA qualification in Pakistan into four stages: Pre-Requisite Competencies (PRC), the Certificate in Accounting and Finance (CAF), practical training, and the Certified Finance and Accounting Professional (CFAP) level ending with a Strategic Case Study. Hands-on courses and integrated modules run alongside. Here is what each stage involves. ICAP's scheme documents on icap.org.pk are the authoritative source.</p>
+      <p>ICAP's Education Scheme 2025 is the current structure of the CA qualification in Pakistan. It cut the total number of papers from 21 to 18, reduced PRC from five papers to three, merged Company Law and Business Law into one CAF paper, added a CFAP paper on Sustainability Reporting and Assurance, and replaced MSA 1 and MSA 2 with a single Strategic Case Study. This guide follows the scheme document ICAP published, stage by stage.</p>
 
       <h2>Stage 1: Pre-Requisite Competencies (PRC)</h2>
-      <p>PRC has three computer-based, objective papers:</p>
+      <p>PRC tests the fundamentals in three computer-based assessments:</p>
       <ul>
-        <li><strong>PRC-1 Fundamentals of Accounting:</strong> double entry, adjustments, and preparing basic financial statements.</li>
-        <li><strong>PRC-2 Quantitative Analysis for Business:</strong> basic and financial mathematics, statistics, and probability.</li>
-        <li><strong>PRC-3 Business and Economic Insights:</strong> business organisations and operations, plus micro and macroeconomics, in a single combined paper.</li>
+        <li><strong>PRC-1 Fundamentals of Accounting</strong></li>
+        <li><strong>PRC-2 Quantitative Analysis for Business</strong></li>
+        <li><strong>PRC-3 Business and Economic Insights</strong></li>
       </ul>
-      <p>Business writing is no longer a written exam. It has been replaced by an English Communication Skills course with its own assessment. PRC is held six times a year, and you must clear all three papers within 15 months of your first attempt. Our <a href="/blog/how-to-pass-prc-exams-icap">PRC guide</a> has a paper-by-paper plan.</p>
+      <p>The old Business Writing and Comprehension Skills paper is gone. In its place is an <strong>English Communication Skills</strong> course, assessed by the British Council. PRC assessments run every two months, and you must clear all three within <strong>15 months of your first attempt</strong>. Our <a href="/blog/how-to-pass-prc-exams-icap">PRC guide</a> has a paper-by-paper plan.</p>
 
       <h2>Stage 2: Certificate in Accounting and Finance (CAF)</h2>
-      <p>CAF has eight papers in two groups. Group A: CAF-1 Financial Accounting and Reporting, CAF-2 Taxation Principles and Compliance, CAF-3 Data, Systems and Risks, and CAF-4 Business Law Dynamics. Group B: CAF-5 Management Accounting, CAF-6 Corporate Reporting, CAF-7 Business Insights and Analysis, and CAF-8 Audit and Assurance Essentials. You can sit at most four papers per session, and Group B opens once you have passed two Group A papers. Free question banks for all eight are on the <a href="/practice">practice hub</a>.</p>
+      <p>CAF has eight papers in two groups:</p>
+      <table>
+        <thead><tr><th>Group A</th><th>Group B</th></tr></thead>
+        <tbody>
+          <tr><td>CAF-1 Financial Accounting and Reporting</td><td>CAF-5 Management Accounting</td></tr>
+          <tr><td>CAF-2 Taxation Principles and Compliance</td><td>CAF-6 Corporate Reporting</td></tr>
+          <tr><td>CAF-3 Data, Systems and Risks (new)</td><td>CAF-7 Business Insights and Analysis</td></tr>
+          <tr><td>CAF-4 Business Law Dynamics</td><td>CAF-8 Audit and Assurance Essentials</td></tr>
+        </tbody>
+      </table>
+      <p>The rules that shape your plan:</p>
+      <ul>
+        <li>You can sit <strong>at most four papers</strong> in a session.</li>
+        <li>Group B opens once you have passed <strong>two Group A papers</strong>.</li>
+        <li>CAF exams are held every six months.</li>
+        <li>You have <strong>five years</strong> from your first CAF attempt to pass. If no more than two papers remain at that point, you get one extra year.</li>
+      </ul>
+      <p>Before you start training or sit CFAP, you must also pass two hands-on courses: <strong>Presentation and Personal Effectiveness</strong> and <strong>MS Office for Business</strong>. See <a href="/blog/icap-caf-exam-structure-2026">CAF exam structure</a> for dates and passing rules.</p>
 
-      <h2>Stage 3: Practical Training</h2>
-      <p>Training takes place at an ICAP-authorised training organisation. The 2025 scheme offers several options, from 2.5 years of uninterrupted training to 4 years for some entry routes, each with its own minimum stipend and rules on when you can sit CFAP. The choice is irrevocable, so read our <a href="/blog/icap-articleship-stipend-2026">articleship stipend guide</a> before you decide.</p>
+      <h2>The Graduate Conversion Course (GCC): CAF for degree holders</h2>
+      <p>If you hold a <strong>16-year degree</strong> from an HEC-recognised local or foreign institution, you take the Graduate Conversion Course instead of the CAF exams. It has five papers:</p>
+      <ul>
+        <li><strong>GCC-1 Business Concept and Environment</strong>, which combines Business and Economic Insights, Quantitative Analysis for Business and Business Law Dynamics</li>
+        <li><strong>GCC-2</strong> Taxation Principles and Compliance (CAF-2)</li>
+        <li><strong>GCC-3</strong> Management Accounting (CAF-5)</li>
+        <li><strong>GCC-4</strong> Corporate Reporting (CAF-6)</li>
+        <li><strong>GCC-5</strong> Audit and Assurance Essentials (CAF-8)</li>
+      </ul>
+      <p>You can sit any number of GCC papers in a session, exams are every six months, and you have <strong>four years</strong> from your first attempt, plus one extra year if only one paper remains.</p>
+
+      <h2>Stage 3: Practical training</h2>
+      <p>Training at an ICAP-authorised training organisation is compulsory. The existing 3, 3.5 and 4-year options continue. CAF-passed (or exempt) candidates and graduates also get two new options:</p>
+      <ul>
+        <li><strong>2.5 years of uninterrupted training</strong>, with reduced leave. You cannot sit any CFAP or Case Study exam until the training is complete.</li>
+        <li><strong>3 years of training that starts later</strong>: after passing at least four CFAP papers, or two years after passing CAF, whichever comes first.</li>
+      </ul>
+      <p>For an HSSC or A-Level student, ICAP's own comparison puts the total time to qualify at about 5 years 2 months on the standard 3.5-year route, 6 years 2 months with uninterrupted training, and 5 years 8 months with the 3-year option. <strong>Whichever option you choose is irrevocable</strong>, so decide carefully. Stipend rates for each route are in our <a href="/blog/icap-articleship-stipend-2026">articleship stipend guide</a>.</p>
 
       <h2>Stage 4: CFAP and the Strategic Case Study</h2>
-      <p>CFAP has six papers: Advanced Corporate Reporting, Corporate Laws and Governance, Sustainability Reporting and Assurance, Strategic Business Finance, Taxation Practice and Planning, and Audit, Assurance and Data. Once you have passed all CFAP papers, or have one left, you can sit the Strategic Case Study, an open-book paper with pre-seen material released before the exam.</p>
+      <p>CFAP has six papers:</p>
+      <ul>
+        <li>CFAP-1 Advanced Corporate Reporting</li>
+        <li>CFAP-2 Corporate Laws and Governance</li>
+        <li>CFAP-3 Sustainability Reporting and Assurance (new)</li>
+        <li>CFAP-4 Strategic Business Finance</li>
+        <li>CFAP-5 Taxation Practice and Planning</li>
+        <li>CFAP-6 Audit, Assurance and Data</li>
+      </ul>
+      <p>CFAP exams are held <strong>every quarter from Summer 2026</strong>. Unless only one paper is left, you must sit at least two papers per attempt. You have <strong>ten years</strong> to pass all six, and once no more than two remain, attempts are unlimited. Before CFAP-6 you must pass the <strong>AI and Data Analytics</strong> module.</p>
+      <p>The <strong>Strategic Case Study</strong> replaces MSA 1, MSA 2 and the old Strategic and Performance Measurement paper. It is open book: you receive pre-seen material <strong>20 to 30 days before the exam</strong>, then the exam-day material on the day. You can sit it once you have passed all CFAP papers or have one left, and after passing the <strong>Governance and Ethics</strong> module. It runs every six months, with no limit on attempts.</p>
 
-      <h2>Hands-On Courses and Integrated Modules</h2>
-      <p>Alongside the exams, the scheme requires Presentation and Personal Effectiveness, MS Office for Business, Artificial Intelligence and Data Analytics, and Governance and Ethics. Each has its own assessment fee, listed in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</p>
+      <h2>After qualifying: specialisations</h2>
+      <p>The scheme also introduces optional post-qualification specialisations in selected fields, for members who want deeper expertise in one area.</p>
 
-      <p>For entry requirements, see <a href="/blog/icap-entry-routes-2025-explained">ICAP entry routes</a>; for pass marks, time limits and sittings, see <a href="/blog/icap-passing-marks-exam-rules-2026">ICAP passing marks and exam rules</a>.</p>
-    `
+      <h2>Where to go next</h2>
+      <ul>
+        <li>Which stage you start at: <a href="/blog/icap-entry-routes-2025-explained">ICAP entry routes</a></li>
+        <li>Papers you may not need to sit: <a href="/blog/icap-exemptions-policy-2025-guide">ICAP exemptions</a></li>
+        <li>Pass marks and sittings: <a href="/blog/icap-passing-marks-exam-rules-2026">ICAP passing marks and exam rules</a></li>
+        <li>What it costs: <a href="/blog/icap-fee-structure-2026-27">ICAP fee structure</a></li>
+        <li>Start practising: <a href="/practice">free PRC and CAF MCQs</a></li>
+      </ul>
+      <p><em>Checked against ICAP's published "Education Scheme 2025" document. ICAP updates its rules from time to time; icap.org.pk is the final word.</em></p>
+    
+`
   },
   {
     slug: "icap-entry-routes-2025-explained",
     title: "How to Start CA in Pakistan: ICAP Entry Routes 2025 Explained",
-    excerpt: "Coming from HSSC, A-Levels, a university degree or another professional qualification? Where you start the CA qualification under ICAP's 2025 scheme.",
+    excerpt: "HSSC, A-Levels, a 14-year degree, a 16-year degree from an SDAI, RDAI or other university, or ACCA/CIMA/ICMAP: where each ICAP entry route starts under Scheme 2025.",
     tag: "Admissions",
     date: "April 1, 2026",
-    readTime: "4 min read",
+    readTime: "6 min read",
     content: `
-      <p>Where you start the CA qualification in Pakistan depends on what you studied before you register with ICAP. Under the Education and Training Scheme 2025 there are two broad routes: entry after school, and entry with a degree or professional qualification. This guide summarises both as of 2026; ICAP's admission rules and FAQs on icap.org.pk are the final word.</p>
+      <p>Where you start CA in Pakistan depends on what you studied before you register with ICAP. Education Scheme 2025 sets out seven entry routes, from HSSC through to other professional qualifications. Find your route below; the table at the end shows where each one starts.</p>
 
-      <h2>1. Entry After HSSC or A-Levels</h2>
+      <h2>1. After HSSC, A-Levels or an equivalent</h2>
       <ul>
-        <li><strong>Aggregate of 60% or more:</strong> you can register directly for the Pre-Requisite Competencies (PRC) stage. A-Level students need the equivalent aggregate; check ICAP's admission rules for how it is worked out.</li>
-        <li><strong>Aggregate between 50% and 60%:</strong> you must first pass the Qualifying Assessment Test (QAT). You get a maximum of three attempts, and once you pass you must register for PRC within twelve months. The QAT fee is in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</li>
+        <li><strong>60% aggregate or more</strong> (A-Levels: three subjects with 60% equivalence): you register straight into <strong>PRC</strong>.</li>
+        <li><strong>50% to just under 60%</strong>: you must first pass the <strong>Qualifying Assessment Test (QAT)</strong>.</li>
+        <li><strong>Below 50%</strong>: this route is not open to you.</li>
       </ul>
-      <p>From PRC you move to CAF, then training and CFAP. Our <a href="/blog/how-to-pass-prc-exams-icap">PRC guide</a> explains the 15-month time limit that starts with your first PRC attempt.</p>
+      <p>The <strong>QAT</strong> is a computer-based test of English, Mathematics and Analytical Reasoning. You get <strong>three attempts</strong>, and after passing you must register for PRC <strong>within twelve months</strong> or sit the QAT again.</p>
+      <p>From PRC you move to CAF, then training, CFAP and the Strategic Case Study. Strong HSSC or A-Level results can also exempt you from individual PRC papers (for HSSC: at least 70% aggregate and 75% in the relevant subject); see <a href="/blog/icap-exemptions-policy-2025-guide">ICAP exemptions</a>.</p>
 
-      <h2>2. Entry With a Degree or Professional Qualification</h2>
+      <h2>2. With a 14-year (associate) degree</h2>
+      <p>A bachelor's degree of at least 14 years of education, from a recognised local or foreign institution, with <strong>at least 45% aggregate</strong>, lets you register. You are exempt from the QAT, you can register as a <strong>trainee</strong> and start practical training, and you sit PRC (unless exempt) and then CAF. A <em>relevant</em> associate degree, with at least 12 credit hours each of accounting and of business subjects, exempts you from PRC altogether.</p>
+
+      <h2>3. With a 16-year degree: three different routes</h2>
+      <p>ICAP treats 16-year graduates differently depending on where the degree is from:</p>
+      <table>
+        <thead><tr><th>Your degree is from</th><th>What you skip</th><th>What you take</th></tr></thead>
+        <tbody>
+          <tr><td>A <strong>specified</strong> degree-awarding institute (SDAI) or a prescribed higher-ranked international university</td><td>QAT, PRC and the <strong>CAF exams</strong> (subject to conditions)</td><td>Training, then CFAP and the Strategic Case Study</td></tr>
+          <tr><td>A <strong>relevant</strong> degree-awarding institute (RDAI) or a prescribed higher-ranked local university</td><td>QAT, PRC and <strong>up to five CAF papers</strong> (subject to conditions)</td><td>The remaining CAF papers, then CFAP</td></tr>
+          <tr><td><strong>Any other</strong> HEC-recognised local or foreign university</td><td>QAT and PRC</td><td>The five-paper <strong>Graduate Conversion Course (GCC)</strong> instead of CAF, then CFAP</td></tr>
+        </tbody>
+      </table>
+      <p>All three register as <strong>trainees</strong>. Which institutes count as SDAI or RDAI is set by ICAP's published lists, so check yours on icap.org.pk. The GCC papers and time limits are explained in our <a href="/blog/icap-education-scheme-2025-ca-journey">Education Scheme 2025 guide</a>.</p>
+
+      <h2>4. With another professional qualification</h2>
       <ul>
-        <li><strong>Degree holders:</strong> graduates may be exempt from PRC and some CAF papers, depending on the degree, the subjects studied and whether the institution is on ICAP's list of specified or recognised degree-awarding institutes (SDAI/RDAI). Four-year graduates also have their own training route and stipend rates, covered in our <a href="/blog/icap-articleship-stipend-2026">stipend guide</a>.</li>
-        <li><strong>Professional qualifications:</strong> ICAP grants exemptions to people who hold qualifications such as ACCA, CIMA, ICMAP and PIPFA, with a separate exemption fee for each. The papers you are exempt from depend on your qualification and when you passed it, so check ICAP&apos;s current exemption schedule on icap.org.pk before you plan your attempts (see also <a href="/blog/ca-vs-acca-in-pakistan">CA vs ACCA in Pakistan</a>).</li>
+        <li><strong>ICMAP</strong> (all exams passed): register as a <strong>trainee</strong> student.</li>
+        <li><strong>PIPFA, ACCA, CIMA</strong> and other relevant bodies (all exams passed): register as a <strong>full-time student</strong>.</li>
       </ul>
-      <p>Exemptions are not granted on a result-awaiting basis, so apply once your final results are out. See our <a href="/blog/icap-exemptions-policy-2025-guide">exemptions guide</a> for how ICAP assesses them.</p>
-    `
+      <p>These candidates are exempt from PRC and from specified CAF papers, then complete CAF and go on to CFAP. How ACCA compares is covered in <a href="/blog/ca-vs-acca-in-pakistan">CA vs ACCA in Pakistan</a>.</p>
+
+      <h2>Where each route starts</h2>
+      <table>
+        <thead><tr><th>Background</th><th>QAT</th><th>Starts at</th></tr></thead>
+        <tbody>
+          <tr><td>HSSC / A-Level, 60%+</td><td>Not needed</td><td>PRC</td></tr>
+          <tr><td>HSSC / A-Level, 50–59%</td><td>Required</td><td>PRC, after the QAT</td></tr>
+          <tr><td>14-year degree, 45%+</td><td>Exempt</td><td>PRC (or CAF if PRC-exempt)</td></tr>
+          <tr><td>16-year degree, SDAI</td><td>Exempt</td><td>Training and CFAP</td></tr>
+          <tr><td>16-year degree, RDAI</td><td>Exempt</td><td>Remaining CAF papers</td></tr>
+          <tr><td>Other 16-year degree</td><td>Exempt</td><td>Graduate Conversion Course</td></tr>
+          <tr><td>ACCA, CIMA, PIPFA, ICMAP</td><td>Exempt</td><td>Remaining CAF papers</td></tr>
+        </tbody>
+      </table>
+      <p>Exemptions are not granted on a result-awaiting basis, so apply once your final results are out. Fees for registration, the QAT and exemptions are in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</p>
+      <p><em>Checked against ICAP's published "Education Scheme 2025" document (entry routes and eligibility criteria). ICAP's admission rules on icap.org.pk are the final word.</em></p>
+    
+`
   },
   {
     slug: "icap-exemptions-policy-2025-guide",
     title: "The ICAP Exemptions Policy 2025: Do You Have to Take Every Paper?",
-    excerpt: "How ICAP decides paper exemptions for graduates and holders of other professional qualifications, what an ACCA member is exempt from, and what exemptions cost.",
+    excerpt: "Exactly which PRC and CAF papers ICAP exempts for HSSC, A-Levels, SDAI and RDAI degrees, ACCA, CIMA, ICMAP and PIPFA under Scheme 2025, plus hands-on course exemptions.",
     tag: "Admissions",
     date: "March 31, 2026",
-    readTime: "4 min read",
+    readTime: "6 min read",
     content: `
-      <p>An ICAP exemption means you do not have to sit a particular PRC, CAF or CFAP paper because a previous qualification already covered it. ICAP decides exemptions against its own syllabus, not on the name of your course, and charges a fee for each one. This guide explains how that works. ICAP's exemption rules change from time to time, so check the current exemption schedule on icap.org.pk before you apply.</p>
+      <p>An ICAP exemption means you do not sit a particular paper because an earlier qualification already covered it. Under Education Scheme 2025 the rules are specific: they name which degrees and professional qualifications exempt you from which papers. This guide lists them level by level.</p>
 
-      <h2>How ICAP Assesses a Qualification</h2>
-      <p>ICAP compares the content and level of your earlier study with the ICAP paper. Its published exemption conditions have historically required your subject to cover at least 70% of the syllabus of the ICAP paper, and have also set minimum marks in the relevant subject. The thresholds depend on the qualification and institution, so look up the conditions for your degree rather than relying on a general figure.</p>
+      <h2>QAT</h2>
+      <p>You do not need the Qualifying Assessment Test if you have HSSC or A-Levels (three passes) with <strong>60% aggregate or more</strong>, or a <strong>14-year or 16-year degree</strong>.</p>
 
-      <h2>Common Situations</h2>
+      <h2>PRC papers</h2>
+      <table>
+        <thead><tr><th>Background</th><th>PRC exemption</th></tr></thead>
+        <tbody>
+          <tr><td>HSSC</td><td>Per paper, with at least <strong>70% aggregate</strong>, at least <strong>75% in the relevant subject</strong>, and a subject syllabus matching at least 70% of ICAP's</td></tr>
+          <tr><td>A-Levels</td><td>Per paper, with at least <strong>two B grades</strong>, at least a <strong>B in the relevant subject</strong>, and a 70% syllabus match</td></tr>
+          <tr><td>Relevant associate degree (at least 12 credit hours of accounting and 12 of business subjects)</td><td><strong>All of PRC</strong></td></tr>
+          <tr><td>Other associate degree</td><td>Per paper, with at least 60% aggregate, 75% in the relevant subject and a 70% syllabus match</td></tr>
+          <tr><td>16-year degree, or passed PIPFA, ICMAP, ACCA or CIMA</td><td><strong>All of PRC</strong></td></tr>
+        </tbody>
+      </table>
+
+      <h2>CAF papers</h2>
+      <table>
+        <thead><tr><th>Qualification</th><th>CAF papers exempted</th></tr></thead>
+        <tbody>
+          <tr><td>Relevant 16-year degree from an <strong>SDAI</strong>, or a foreign AACSB-accredited institute with HEC equivalence</td><td><strong>All of CAF</strong> (and PRC)</td></tr>
+          <tr><td>Relevant 16-year degree from an <strong>RDAI</strong>, or a local NBEAC-accredited institute</td><td>CAF-1, CAF-3, CAF-4, CAF-6 and CAF-7</td></tr>
+          <tr><td>ICMAP (all exams passed)</td><td><strong>All of CAF</strong></td></tr>
+          <tr><td>ACCA (all exams passed)</td><td>CAF-1, CAF-5, CAF-6 and CAF-8. <strong>CAF-8 only if you passed AAA</strong> (Advanced Audit and Assurance)</td></tr>
+          <tr><td>CIMA (all exams passed)</td><td>CAF-1, CAF-4, CAF-5, CAF-6 and CAF-7</td></tr>
+          <tr><td>PIPFA (all exams passed)</td><td>CAF-4 Business Law Dynamics</td></tr>
+        </tbody>
+      </table>
+      <p>A <strong>relevant 16-year degree</strong> needs at least 21 credit hours in accounting subjects (financial accounting, cost or management accounting, financial management, tax, audit) and at least 21 in business subjects (business writing, quantitative methods, economics, law, management, IT). All CAF exemptions are "subject to meeting prescribed criteria", so ICAP still checks your transcript.</p>
+      <p>Notice what ACCA-qualified candidates still sit: <strong>CAF-2 Tax, CAF-3 Data, Systems and Risks, CAF-4 Law and CAF-7</strong>. The tax and law papers are Pakistan-specific, and that is where most of the work is.</p>
+
+      <h2>Graduate Conversion Course</h2>
+      <p>Relevant degree holders from X-category universities can be exempted from <strong>GCC-1 Business Concept and Environment</strong>.</p>
+
+      <h2>Hands-on courses and integrated modules</h2>
       <ul>
-        <li><strong>Degree holders:</strong> exemptions depend on the degree, the subjects you took and your marks in them, and whether your institution is on ICAP's list of specified or recognised degree-awarding institutes (SDAI/RDAI). Graduates of those institutes also have their own training route and stipend rates.</li>
-        <li><strong>ACCA members and affiliates:</strong> ICAP grants exemptions to ACCA-qualified candidates, but the exact papers depend on ICAP&apos;s current exemption schedule and on which ACCA papers you passed. Check the schedule on icap.org.pk (or ask ICAP&apos;s Student Services) before you plan. Pakistan-specific papers such as <a href="/caf/caf-2">CAF-2 Tax</a> and <a href="/caf/caf-4">CAF-4 Law</a> are generally where ACCA-qualified candidates need the most work. More in <a href="/blog/ca-vs-acca-in-pakistan">CA vs ACCA in Pakistan</a>.</li>
-        <li><strong>Other professional bodies:</strong> ICAP's fee schedule lists exemption fees for CIMA, ICMAP and PIPFA qualified candidates, and for members of bodies such as ICAEW, ICAI, ICAS, CAANZ and CPA Canada. What each one exempts you from is set out in ICAP's exemption rules.</li>
-        <li><strong>Hands-on courses and integrated modules:</strong> these can also be exempted, with a per-course fee, where you can show equivalent prior learning.</li>
+        <li><strong>General rule:</strong> a course from a recognised institute counts if its syllabus matches at least 70% of ICAP's and you scored at least 60%. Technology courses must have been passed within the last three years.</li>
+        <li><strong>MS Office for Business:</strong> exempt with a four-year degree from an HEC-recognised institution.</li>
+        <li><strong>Presentation and Personal Effectiveness (PPE):</strong> exempt with a four-year degree, an HEC four-year-degree equivalence from a professional qualification, or PCSC-1.</li>
       </ul>
 
       <h2>Applying</h2>
-      <p>ICAP does not grant exemptions on a result-awaiting basis. Apply with your final transcripts and pay the fee for each exemption. Current amounts are in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</p>
-      <p>Before accepting an exemption, think about the papers that build on it. If CAF-1 is exempted, for example, CAF-6 Corporate Reporting and the CFAP reporting paper still assume you know that material. A few sessions in the <a href="/caf/caf-1/mcqs">CAF-1 question bank</a> will show whether you need to refresh it.</p>
-    `
+      <p>ICAP does not grant exemptions on a result-awaiting basis. Apply with your final transcripts and pay the fee for each exemption; current amounts are in our <a href="/blog/icap-fee-structure-2026-27">ICAP fee guide</a>.</p>
+      <p>Before accepting an exemption, think about the papers that build on it. If CAF-1 is exempted, CAF-6 Corporate Reporting and CFAP-1 still assume you know that material, and a few sessions in the <a href="/caf/caf-1/mcqs">CAF-1 question bank</a> will show whether you need to refresh it. To see where your route starts, read <a href="/blog/icap-entry-routes-2025-explained">ICAP entry routes</a>.</p>
+      <p><em>Checked against ICAP's published "Education Scheme 2025" document (section 11, Exemptions). ICAP's current exemption rules on icap.org.pk are the final word.</em></p>
+    
+`
   },
   {
     slug: "icap-passing-marks-exam-rules-2026",
@@ -1951,6 +2071,7 @@ export const blogs: BlogPost[] = [
     slug: "spaced-repetition-daily-practice-accountancy-exams",
     title: "How to Use Daily Practice and Spaced Repetition to Pass Accountancy Exams",
     excerpt: "Why cramming fails in professional exams, how spacing and self-testing work, and a simple daily routine you can use for ACCA, CA, CIMA, ICAEW or CMA.",
+    bodies: "all",
     tag: "Study Guide",
     date: "October 3, 2026",
     readTime: "7 min read",
@@ -2729,6 +2850,7 @@ export const blogs: BlogPost[] = [
     slug: "free-resources-accountancy-students-2026",
     title: "Best Free Resources for Accountancy Students in 2026",
     excerpt: "The official past papers, examiner reports, practice platforms and standards every ICAP, ACCA, ICAI, CIMA, ICAEW and US CMA student can use for free, plus the free tools that make them easier to use.",
+    bodies: "all",
     tag: "Study Guide",
     date: "October 4, 2026",
     readTime: "7 min read",
