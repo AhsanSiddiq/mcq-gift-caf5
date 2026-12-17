@@ -3,6 +3,12 @@ import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
+      // AI training / scraping crawlers: tens of thousands of requests a day and no visitors back.
+      // Search crawlers (Google, Bing, OAI-SearchBot, PerplexityBot) stay allowed.
+      {
+        userAgent: ["GPTBot", "ClaudeBot", "CCBot", "Bytespider", "meta-externalagent", "meta-webindexer", "Amazonbot", "Applebot-Extended", "Google-Extended"],
+        disallow: "/",
+      },
       {
         userAgent: "*",
         allow: "/",

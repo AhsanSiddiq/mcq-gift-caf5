@@ -25,5 +25,5 @@
   // Cost controls (owner wants nothing billed beyond the $5 Workers Paid plan):
   // no Workers Logs ingestion, and a per-request CPU cap so a runaway request can't run up CPU time.
   "observability": { "enabled": false },
-  "limits": { "cpu_ms": 300 }
+  "limits": { "cpu_ms": 1000 }
 }

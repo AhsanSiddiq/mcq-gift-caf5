@@ -79,7 +79,7 @@ export default function Footer() {
               <ul className="space-y-2.5">
                 {links.map((l) => (
                   <li key={l.label}>
-                    <Link
+                    <Link prefetch={false}
                       href={l.href}
                       className="link-hover text-sm"
                       style={{
@@ -106,11 +106,11 @@ export default function Footer() {
             © {year} The CA Hub · Muhammad Ahsan Siddiq
           </p>
           <div className="flex items-center gap-4">
-            <Link href="/privacy-policy" className="link-hover" style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>Privacy</Link>
+            <Link prefetch={false} href="/privacy-policy" className="link-hover" style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>Privacy</Link>
             <span style={{ color: "var(--border)" }}>·</span>
-            <Link href="/terms" className="link-hover" style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>Terms</Link>
+            <Link prefetch={false} href="/terms" className="link-hover" style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>Terms</Link>
             <span style={{ color: "var(--border)" }}>·</span>
-            <Link href="/contact" className="link-hover" style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>Contact</Link>
+            <Link prefetch={false} href="/contact" className="link-hover" style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>Contact</Link>
           </div>
           <p style={{ fontSize: 12, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif" }}>
             Built for the 90% who were told they weren&apos;t good enough.
@@ -120,7 +120,7 @@ export default function Footer() {
         {/* Clarity Disclosure */}
         <div className="text-center md:text-left mt-8 pt-6 border-t border-[var(--border)]">
           <p style={{ fontSize: 11, color: "var(--text-3)", fontFamily: "var(--font-inter), sans-serif", lineHeight: 1.6 }}>
-            We improve our products and advertising by using Microsoft Clarity to see how you use our website. By using our site, you agree that we and Microsoft can collect and use this data. Our <Link href="/privacy-policy" className="underline hover:text-[var(--text-2)]">privacy statement</Link> has more details.
+            We improve our products and advertising by using Microsoft Clarity to see how you use our website. By using our site, you agree that we and Microsoft can collect and use this data. Our <Link prefetch={false} href="/privacy-policy" className="underline hover:text-[var(--text-2)]">privacy statement</Link> has more details.
           </p>
         </div>
 

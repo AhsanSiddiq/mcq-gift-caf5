@@ -49,7 +49,7 @@ function PaperLinks({ group, onNavigate, compact }: { group: QualGroup; onNaviga
           <ul className={`grid gap-1 ${compact ? "grid-cols-1" : "grid-cols-2"}`}>
             {lv.subjects.map((s) => (
               <li key={s.id} className="min-w-0">
-                <Link
+                <Link prefetch={false}
                   href={subjectHomeHref(s)}
                   onClick={onNavigate}
                   className="nav-item flex items-baseline gap-2 rounded-lg px-2.5 py-2 min-w-0"
@@ -71,10 +71,10 @@ function GroupFooter({ group, onNavigate }: { group: QualGroup; onNavigate: () =
   const link = "inline-flex items-center gap-1.5 text-[13px] font-semibold no-underline hover:underline underline-offset-2";
   return (
     <div className="flex flex-wrap gap-x-5 gap-y-2 pt-3 mt-1" style={{ borderTop: "1px solid var(--border)" }}>
-      <Link href={group.hub} onClick={onNavigate} className={link} style={{ color: "var(--green)" }}>
+      <Link prefetch={false} href={group.hub} onClick={onNavigate} className={link} style={{ color: "var(--green)" }}>
         {group.short} exam guide <ArrowRight className="w-3.5 h-3.5" />
       </Link>
-      <Link href={dailyHrefFor(group.body)} onClick={onNavigate} className={link} style={{ color: "var(--text-2)" }}>
+      <Link prefetch={false} href={dailyHrefFor(group.body)} onClick={onNavigate} className={link} style={{ color: "var(--text-2)" }}>
         {group.short} daily challenge
       </Link>
     </div>
@@ -201,7 +201,7 @@ export default function Header() {
         >
 
           {/* ── LOGO ─────────────────────────────── */}
-          <Link href="/" aria-label="The CA Hub home" className="flex items-center gap-3 shrink-0 group">
+          <Link prefetch={false} href="/" aria-label="The CA Hub home" className="flex items-center gap-3 shrink-0 group">
             <motion.div
               className="relative"
               animate={scrolled ? { width: 44, height: 44 } : { width: isMobile ? 52 : 70, height: isMobile ? 52 : 70 }}
@@ -255,7 +255,7 @@ export default function Header() {
             {NAV_LINKS.map((l) => {
               const active = isActive(pathname, l.href) || (l.href === "/daily" && pathname.startsWith("/daily"));
               return (
-                <Link
+                <Link prefetch={false}
                   key={l.href}
                   href={l.href}
                   aria-current={active ? "page" : undefined}
@@ -282,7 +282,7 @@ export default function Header() {
             {!isMobile && <RegionSwitcher />}
 
             {/* My progress */}
-            <Link
+            <Link prefetch={false}
               href="/dashboard"
               aria-label="My progress"
               title="My progress"
@@ -315,7 +315,7 @@ export default function Header() {
 
             {/* MCQ CTA - wide desktop only */}
             {!isMobile && (
-              <Link
+              <Link prefetch={false}
                 href="/practice"
                 className="hidden xl:inline-flex items-center gap-2 font-bold rounded-full text-white"
                 style={{
@@ -382,7 +382,7 @@ export default function Header() {
                   const sel = g.body === activeGroup.body;
                   return (
                     <li key={g.body}>
-                      <Link
+                      <Link prefetch={false}
                         href={g.hub}
                         onClick={closeAll}
                         onMouseEnter={() => setActiveBody(g.body)}
@@ -400,7 +400,7 @@ export default function Header() {
                   );
                 })}
                 <li className="mt-1 pt-1" style={{ borderTop: "1px solid var(--border)" }}>
-                  <Link href="/exams" onClick={closeAll} className="nav-item block rounded-lg px-3 py-2 text-[13px] font-semibold" style={{ color: "var(--text-2)", textDecoration: "none" }}>
+                  <Link prefetch={false} href="/exams" onClick={closeAll} className="nav-item block rounded-lg px-3 py-2 text-[13px] font-semibold" style={{ color: "var(--text-2)", textDecoration: "none" }}>
                     All exams
                   </Link>
                 </li>
@@ -469,7 +469,7 @@ export default function Header() {
               {[...NAV_LINKS, ...MOBILE_EXTRA].map((l) => {
                 const active = isActive(pathname, l.href);
                 return (
-                  <Link
+                  <Link prefetch={false}
                     key={l.href}
                     href={l.href}
                     onClick={closeAll}
@@ -485,7 +485,7 @@ export default function Header() {
               <div style={{ padding: "0 0 10px" }}>
                 <RegionSwitcher variant="inline" onSelect={closeAll} />
               </div>
-              <Link
+              <Link prefetch={false}
                 href="/practice"
                 onClick={closeAll}
                 className="inline-flex items-center gap-2 font-bold rounded-full text-white justify-center"
