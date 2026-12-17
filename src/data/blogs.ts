@@ -4831,5 +4831,350 @@ export const blogs: BlogPost[] = [
       </ul>
       <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-4, Spring and Autumn 2026; ICAP FAQs on Education Scheme 2025. All published on icap.org.pk.</em></p>
     `
+  },
+  {
+    slug: "icap-caf-3-data-systems-risks-guide",
+    title: "ICAP CAF-3 Data, Systems and Risks: Syllabus, Pass Rates and How to Prepare",
+    excerpt: "CAF-3 is the newest CAF paper. What it covers (databases, IT systems, cyber risk and IT governance), the official grid, what the first two sittings asked and why scenario questions sink candidates.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "7 min read",
+    content: `
+      <p>CAF-3 Data, Systems and Risks is the one completely new paper in ICAP's CAF stage. It was first examined in Spring 2026, so there is little past-paper history and almost no guidance outside ICAP's own material. The first two sittings had pass rates of <strong>40% (Spring 2026)</strong> and <strong>39% (Autumn 2026)</strong>. This guide explains what the paper covers and what its first papers tell us.</p>
+
+      <h2>What CAF-3 covers</h2>
+      <p>It is a technology paper written for accountants, not programmers. You need to understand data, the IT systems a business runs on, and the risks and controls around them, well enough to advise a business in a scenario.</p>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Data</td><td>35–45%</td><td>40–45</td></tr>
+          <tr><td>B. Systems</td><td>30–40%</td><td>40–45</td></tr>
+          <tr><td>C. Risks</td><td>20–30%</td><td>30–40</td></tr>
+        </tbody>
+      </table>
+      <p>The topics tested at <strong>T2 (up to 20 marks each)</strong> are the ones to master:</p>
+      <ul>
+        <li><strong>Data:</strong> data governance, classification and management; big data and its implications; database management, including DBMS architecture, data integrity, data independence and normalisation.</li>
+        <li><strong>Systems:</strong> IT system architecture and its components (hardware, operating systems, application software); applying information and communication technologies to business problems; assessing whether systems, processes and controls are adequate; IT governance frameworks and best practice.</li>
+        <li><strong>Risks:</strong> cyber and information security risks; IT general controls.</li>
+      </ul>
+
+      <h2>What the first two papers asked</h2>
+      <p>Both papers had seven questions: an MCQ question worth a block of marks, then six scenario questions about a named business (an airline, a hospital network, a bank, a retailer, a logistics company).</p>
+      <table>
+        <thead><tr><th>Question</th><th>Spring 2026</th><th>Autumn 2026</th></tr></thead>
+        <tbody>
+          <tr><td>Q1 MCQs</td><td>84%</td><td>88%</td></tr>
+          <tr><td>Q2–Q6 scenario questions</td><td>18–64%</td><td>20–64%</td></tr>
+          <tr><td>Q7 IT governance / process improvement scenario</td><td>15%</td><td>10%</td></tr>
+          <tr><td><strong>Overall</strong></td><td><strong>40%</strong></td><td><strong>39%</strong></td></tr>
+        </tbody>
+      </table>
+      <p>Nearly everyone passes the MCQs. The paper is lost on the long scenarios, and the final question, on IT governance and improving a business's processes, had the lowest pass rate both times.</p>
+
+      <h2>What ICAP's examiners criticised</h2>
+      <ul>
+        <li><strong>Repeating the same point.</strong> Both reports ask candidates to give "distinct, relevant" points for each requirement instead of restating one idea several ways.</li>
+        <li><strong>Getting the basic classification wrong:</strong> calling an operating system application software, mixing up logical, physical and referential integrity, or confusing the two types of data independence.</li>
+        <li><strong>Naming a problem without the fix:</strong> identifying the right DBMS level for a change but not suggesting the correction; listing risks without matching mitigation (for example, default passwords on IoT devices).</li>
+        <li><strong>Normalisation:</strong> not saying which dependencies must be removed to reach second and third normal form.</li>
+        <li><strong>Generic governance answers:</strong> listing textbook best practice instead of improvements tied to the issues in the scenario.</li>
+        <li><strong>Selective study.</strong> The examiners warn against it explicitly; the questions range across all three areas.</li>
+      </ul>
+
+      <h2>How to prepare</h2>
+      <ol>
+        <li><strong>Learn the vocabulary precisely.</strong> Many lost marks are definitional: integrity types, data independence, normal forms, vertical versus horizontal scaling, types of cyber risk. Make flashcards.</li>
+        <li><strong>For every risk, learn a control.</strong> Scenario marks come in pairs: the risk in the facts, and what the business should do about it.</li>
+        <li><strong>Practise writing to a scenario.</strong> Name the business, quote the fact, explain the issue, recommend the action. One point per line.</li>
+        <li><strong>Use ICAP's model papers.</strong> ICAP has published two model papers for CAF-3 and a suggested answer in its study resources (student login required), alongside the study text and question bank.</li>
+      </ol>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-3">CAF-3 past papers</a>: both 2026 papers, question by question, with ICAP's examiners' comments under each question</li>
+        <li><a href="/caf/caf-3/mcqs">CAF-3 MCQs</a> by chapter</li>
+        <li><a href="/blog/icap-caf-exam-structure-2026">CAF exam structure</a> and <a href="/blog/icap-passing-marks-exam-rules-2026">passing rules</a></li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-3, Spring and Autumn 2026; ICAP study resources page. All published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-caf-7-business-insights-analysis-guide",
+    title: "ICAP CAF-7 Business Insights and Analysis: Syllabus, Pass Rates and How to Pass",
+    excerpt: "CAF-7 mixes strategy models, risk management, investment appraisal and sustainability. The official grid, what the 2026 papers asked, the questions candidates failed and how to answer them.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>CAF-7 Business Insights and Analysis is the broadest CAF paper: strategy models one minute, a hedging computation the next. Pass rates in 2026 were <strong>53% in Spring</strong> and <strong>49% in Autumn</strong>, the highest of the CAF papers, but individual questions fell as low as 5%. The examiners' message is consistent: candidates know the models and the formulas, and lose marks on reading the requirement and using the scenario.</p>
+
+      <h2>The syllabus grid (Spring 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Managerial analysis</td><td>30–40%</td><td>40–45</td></tr>
+          <tr><td>B. Risk management</td><td>20–30%</td><td>45–55</td></tr>
+          <tr><td>C. Financial analysis</td><td>25–30%</td><td>25–30</td></tr>
+          <tr><td>D. Introduction to sustainability</td><td>10–15%</td><td>10–15</td></tr>
+        </tbody>
+      </table>
+      <p>Note the mismatch in risk management: it carries 20–30% of the marks but the most teaching hours (45–55), because the techniques take time to learn. Budget for it.</p>
+      <p>The <strong>T2 topics (up to 20 marks each)</strong> are where the long questions come from:</p>
+      <ul>
+        <li><strong>Managerial analysis:</strong> the political, legal, social, technological, economic and competitive environment; the internal environment; business models; ethical decision-making.</li>
+        <li><strong>Risk management:</strong> cost of equity, cost of debt and WACC; systematic risk and beta; risk management techniques, including hedging.</li>
+        <li><strong>Financial analysis:</strong> preparing and analysing data; cash flow and working capital; NPV, IRR and payback.</li>
+      </ul>
+
+      <h2>What the 2026 papers asked</h2>
+      <p>Both papers had <strong>nine questions</strong>: MCQs, then scenario questions on strategy models (SWOT, value chain, Porter's five forces, BCG matrix), ethics, sustainability, and computations on hedging, capital budgeting, working capital and cost of capital.</p>
+      <table>
+        <thead><tr><th>Question (topic)</th><th>Pass rate</th></tr></thead>
+        <tbody>
+          <tr><td>Spring Q9: working capital after an expansion</td><td><strong>5%</strong></td></tr>
+          <tr><td>Spring Q4: value chain classification</td><td>21%</td></tr>
+          <tr><td>Spring Q2: ESG classification</td><td>31%</td></tr>
+          <tr><td>Autumn Q7: budget with a limiting factor</td><td>32%</td></tr>
+          <tr><td>Autumn Q9: cost of capital (dividend and share price)</td><td>33%</td></tr>
+          <tr><td>Autumn Q4 and Q6: sustainability reporting; financial risk measures</td><td>36%</td></tr>
+          <tr><td>Spring Q3: SWOT; Autumn Q3: BCG matrix</td><td>89%; 81%</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Where marks were lost</h2>
+      <p>From ICAP's 2026 examiners' comments, in our words:</p>
+      <ul>
+        <li><strong>Not following the structure the question asks for:</strong> listing sustainability issues without classifying them under the three ESG pillars; not placing points under the four steps of the AAA ethics model; one explanation per force when the scenario supported several.</li>
+        <li><strong>Mixing up categories:</strong> internal versus external factors in a SWOT; activities in the wrong value-chain category; sustainability defined when the question asked about sustainability <em>reporting</em>.</li>
+        <li><strong>Strategy without a recommendation:</strong> classifying products correctly in the BCG matrix, then recommending investment in a cash cow instead of maintaining it.</li>
+        <li><strong>Computation traps:</strong> including a sunk feasibility cost in an NPV; using a cum-dividend share price; using next year's dividend as the current one; basing receivables on total sales instead of credit sales; ignoring a limiting factor; ignoring a minimum purchase commitment.</li>
+        <li><strong>Incomplete hedging analysis:</strong> not evaluating the "do not exercise" outcome for an option, or choosing a call when a put was needed.</li>
+        <li><strong>Descriptive risk questions:</strong> in Autumn 2026 the examiners noted candidates were thrown when a risk question asked for discussion of suitability rather than a calculation.</li>
+      </ul>
+
+      <h2>How to prepare</h2>
+      <ol>
+        <li><strong>Learn each model's exact structure</strong> (SWOT, PESTEL, five forces, value chain, BCG, AAA) and practise forcing scenario facts into it. Most descriptive marks are for correct placement plus a reason from the scenario.</li>
+        <li><strong>Build a checklist of computation traps:</strong> sunk costs, cum- or ex-dividend, current versus expected dividend, credit sales only, limiting factors, contract minimums.</li>
+        <li><strong>Practise risk management both ways:</strong> the calculation and a written assessment of whether a hedge or measure is suitable.</li>
+        <li><strong>Do the sustainability area properly.</strong> It is only 10–15%, but it appeared as a full question in both sittings.</li>
+      </ol>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-7">CAF-7 past papers</a>: both 2026 papers, question by question, with the examiners' comments</li>
+        <li><a href="/caf/caf-7/mcqs">CAF-7 MCQs</a> by chapter</li>
+        <li><a href="/tools">Free calculators</a> for NPV, IRR and other workings</li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-7, Spring and Autumn 2026. Both are published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-caf-8-audit-assurance-essentials-guide",
+    title: "ICAP CAF-8 Audit and Assurance Essentials: Syllabus, Pass Rates and How to Pass",
+    excerpt: "CAF-8 is almost entirely scenario-based. The official grid, what the 2026 papers asked, the questions that fell below 10%, and how to write audit answers that are tied to the facts.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>CAF-8 Audit and Assurance Essentials had pass rates of <strong>37% in Spring 2026</strong> and <strong>36% in Autumn 2026</strong>. Almost every question puts you in an audit firm with a named client and asks what you would do. Candidates who memorise ISAs and write them out generically fail; candidates who apply them to the facts pass. That is the whole of ICAP's examiners' advice, repeated across both reports.</p>
+
+      <h2>The syllabus grid (Spring 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Audit framework, regulations and professional ethics</td><td>15–25%</td><td>25–30</td></tr>
+          <tr><td>B. Planning and risk assessment</td><td>15–20%</td><td>20–25</td></tr>
+          <tr><td>C. Audit evidence and internal controls</td><td>30–40%</td><td>35–40</td></tr>
+          <tr><td>D. Finalisation and reporting</td><td>25–30%</td><td>30–35</td></tr>
+        </tbody>
+      </table>
+      <p>Evidence and internal controls is the largest area. Almost the whole syllabus is tested at <strong>T2 (up to 20 marks per topic)</strong>, including:</p>
+      <ul>
+        <li>appointment and removal of auditors; ethical principles, threats and safeguards; accepting engagements;</li>
+        <li>audit risk; materiality, including how it is calculated and applied; fraud and error, and the auditor's response to fraud risk;</li>
+        <li>external confirmations; analytical procedures and ratio interpretation; procedures to verify balances;</li>
+        <li>internal control, its documentation, walkthroughs and tests of controls; IT general and application controls; CAATs;</li>
+        <li>using internal auditors and auditor's experts.</li>
+      </ul>
+
+      <h2>What the 2026 papers asked</h2>
+      <p>Both papers had nine questions: MCQs, then eight scenario questions covering fraud risk, ethics, materiality, inventory, related parties, subsequent events, confirmations, going concern and the auditor's report.</p>
+      <table>
+        <thead><tr><th>Question (topic)</th><th>Pass rate</th></tr></thead>
+        <tbody>
+          <tr><td>Autumn Q6: reviewing analytical procedures</td><td><strong>4%</strong></td></tr>
+          <tr><td>Spring Q6: inventory valuation and abnormal costs</td><td><strong>9%</strong></td></tr>
+          <tr><td>Autumn Q8: management withholding information</td><td>16%</td></tr>
+          <tr><td>Autumn Q4: materiality benchmarks</td><td>19%</td></tr>
+          <tr><td>Spring Q5: inventory count</td><td>20%</td></tr>
+          <tr><td>Autumn Q9: external confirmations</td><td>22%</td></tr>
+          <tr><td>Q1 MCQs</td><td>79% (Spring); 89% (Autumn)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Where marks were lost</h2>
+      <p>From ICAP's 2026 examiners' comments, in our words:</p>
+      <ul>
+        <li><strong>Generic answers.</strong> Naming the right ethical threat or fraud risk, but not explaining <em>why</em> the facts create it. One heading used for several unrelated points.</li>
+        <li><strong>Answering a different question.</strong> Describing an engagement letter when asked how it manages the expectation gap; listing materiality benchmarks and percentages when asked what influences the choice of benchmark; discussing the audit report when the question excluded it.</li>
+        <li><strong>Routine procedures.</strong> Listing standard inventory procedures instead of procedures for the specific problem (for example, abnormal costs included in product cost).</li>
+        <li><strong>Not challenging the evidence.</strong> Accepting a marketing report as the basis for an analytical expectation; not noticing that a customer who is also a supplier may have a set-off arrangement.</li>
+        <li><strong>Classification errors:</strong> business risk versus risk of material misstatement; adjusting versus non-adjusting events; a pervasive versus a material but not pervasive issue; an Emphasis of Matter paragraph where a separate Material Uncertainty Related to Going Concern section is required.</li>
+        <li><strong>Missing the unusual:</strong> a transfer of an R&amp;D project out of the normal course of business; a misstatement measured before amortisation.</li>
+        <li><strong>Going concern by comparison only:</strong> comparing this year with last year without analysing profitability, liquidity and gearing, and without an overall conclusion.</li>
+      </ul>
+
+      <h2>How to write a CAF-8 answer</h2>
+      <ol>
+        <li><strong>Quote the fact</strong> from the scenario.</li>
+        <li><strong>Say why it matters</strong>: the risk, the threat or the misstatement it creates.</li>
+        <li><strong>Say what to do</strong>: the specific procedure, safeguard or reporting consequence.</li>
+      </ol>
+      <p>One fact, one point, one heading. If the question gives you six facts, the marking scheme almost certainly has six points.</p>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-8">CAF-8 past papers</a>: both 2026 papers, question by question, with the examiners' comments</li>
+        <li><a href="/caf/caf-8/mcqs">CAF-8 MCQs</a> by chapter, which also help with the ISA vocabulary</li>
+        <li><a href="/standards">IFRS and IAS standards hub</a> for the accounting behind audit issues</li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-8, Spring and Autumn 2026. Both are published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-caf-1-financial-accounting-reporting-guide",
+    title: "ICAP CAF-1 Financial Accounting and Reporting: Syllabus, Pass Rates and How to Pass",
+    excerpt: "CAF-1 is decided by one question type: full financial statements from a trial balance, passed by about one candidate in ten. The official grid, the 2026 pass rates, the recurring mistakes and how to fix them.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>CAF-1 Financial Accounting and Reporting is the foundation for CAF-6 and CFAP-1, and it is not an easy pass: <strong>32% in Spring 2026</strong> and <strong>35% in Autumn 2026</strong>, according to ICAP's examiners. One question type does most of the damage, and it is the one you can practise most.</p>
+
+      <h2>The syllabus grid (Spring 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Preparing statements of financial position and profit or loss</td><td>30–40%</td><td>32–43</td></tr>
+          <tr><td>B. Preparing statements of changes in equity and cash flows</td><td>30–40%</td><td>28–30</td></tr>
+          <tr><td>C. Accounting for non-current assets</td><td>25–35%</td><td>50–57</td></tr>
+        </tbody>
+      </table>
+      <p>Non-current assets (property, plant and equipment, impairment, borrowing costs, investment property, intangibles) take the most teaching hours. Preparation of financial statements is where the paper is won or lost.</p>
+
+      <h2>Where candidates failed in 2026</h2>
+      <table>
+        <thead><tr><th>Question (topic)</th><th>Pass rate</th></tr></thead>
+        <tbody>
+          <tr><td>Financial statements from a trial balance (Q8, both sittings)</td><td><strong>9% (Spring); 12% (Autumn)</strong></td></tr>
+          <tr><td>Spring Q6: cash flow concepts</td><td>20%, with 36% scoring zero</td></tr>
+          <tr><td>Spring Q9: changes in equity with prior-period errors</td><td>22%</td></tr>
+          <tr><td>Autumn Q4: measurement bases (descriptive)</td><td>26%, with 51% scoring zero or not attempting</td></tr>
+          <tr><td>Spring Q5: a not-for-profit organisation</td><td>29%, with 36% scoring zero</td></tr>
+          <tr><td>Spring Q3; Autumn Q3: PPE and impairment</td><td>77% in both sittings</td></tr>
+        </tbody>
+      </table>
+      <p>The pattern is clear: computations on individual assets go well, while complete statements, cash flows and less-practised areas (not-for-profit accounts, measurement bases) go badly. The examiners also noticed that many candidates left the trial-balance question until last and ran out of time.</p>
+
+      <h2>The recurring mistakes</h2>
+      <p>From ICAP's 2026 examiners' comments, in our words:</p>
+      <ul>
+        <li><strong>Depreciation timing:</strong> starting depreciation on the purchase or installation date instead of when the asset was available for use; not depreciating owner-occupied property up to the date it became investment property.</li>
+        <li><strong>Impairment:</strong> ignoring the reduced carrying amount when calculating later depreciation.</li>
+        <li><strong>Borrowing costs:</strong> the wrong capitalisation period for a specific loan, and treating a wider question as a simple interest calculation.</li>
+        <li><strong>Intangibles:</strong> capitalising development costs incurred before the recognition criteria were met.</li>
+        <li><strong>Equity:</strong> presenting opening balances without restating them for prior-period errors.</li>
+        <li><strong>Cash flows:</strong> preparing the statement in presentation order instead of first reconciling each balance; using the wrong denominators in working-capital ratios.</li>
+        <li><strong>Disclosures:</strong> doing the numbers and skipping easy disclosure marks such as measurement basis, useful life and carrying amount.</li>
+      </ul>
+
+      <h2>How to prepare</h2>
+      <ol>
+        <li><strong>One full set of financial statements from a trial balance every week</strong> from the start of your studies, not only in revision. Timed. This is the single highest-value habit for CAF-1.</li>
+        <li><strong>Attempt the trial-balance question early in the exam</strong>, not last.</li>
+        <li><strong>For cash flows, reconcile balances in T-accounts first</strong>, then lay out the statement.</li>
+        <li><strong>Cover the small areas</strong>: not-for-profit accounting and measurement bases both produced zero scores for over a third of candidates in 2026.</li>
+        <li><strong>Learn the disclosure lists</strong> for PPE and intangibles; they are quick marks.</li>
+      </ol>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-1">CAF-1 past papers</a>: a topic-by-sitting index, question walkthroughs, and both 2026 papers to read question by question with the examiners' comments</li>
+        <li><a href="/caf/caf-1/mcqs">CAF-1 MCQs</a> by chapter</li>
+        <li><a href="/standards">IFRS and IAS standards hub</a></li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-1, Spring and Autumn 2026. Both are published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-caf-6-corporate-reporting-guide",
+    title: "ICAP CAF-6 Corporate Reporting: Syllabus, Pass Rates and How to Pass",
+    excerpt: "CAF-6 builds on CAF-1 with IFRS 15, IFRS 9, IFRS 16, EPS, deferred tax and consolidation. The official grid, the 2026 pass rates, the questions candidates failed and why explanations now matter.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>CAF-6 Corporate Reporting takes the accounting from CAF-1 into the harder IFRS standards. Pass rates in 2026 were <strong>42% in Spring</strong> and <strong>44% in Autumn</strong>, close to ICAP's five-session average of 43%. Behind those steady numbers, individual questions collapsed: one had a 3% pass rate. ICAP's examiners point to the same cause each time: candidates can do the journal entries but cannot explain the principle.</p>
+
+      <h2>The syllabus grid (Spring 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Financial statements and their analysis</td><td>20–30%</td><td>46–56</td></tr>
+          <tr><td>B. Essential financial transactions, ethics and sustainability</td><td>35–45%</td><td>23–28</td></tr>
+          <tr><td>C. Other areas of IFRS</td><td>30–40%</td><td>40–47</td></tr>
+        </tbody>
+      </table>
+      <p>Area B carries the most marks for the fewest teaching hours: revenue, financial instruments, leases and income taxes. It is the most efficient area to master.</p>
+
+      <h2>Where candidates failed in 2026</h2>
+      <table>
+        <thead><tr><th>Question (topic)</th><th>Pass rate</th></tr></thead>
+        <tbody>
+          <tr><td>Spring Q4: IFRS 15 revenue scenarios</td><td><strong>3%</strong>, with 51% scoring zero</td></tr>
+          <tr><td>Autumn Q9: explaining accounting treatments</td><td><strong>8%</strong></td></tr>
+          <tr><td>Spring Q5: ratio analysis and accounting decisions</td><td>24%</td></tr>
+          <tr><td>Spring Q6: investment in bonds (IFRS 9)</td><td>27%</td></tr>
+          <tr><td>Autumn Q7: lease from the lessee's side</td><td>38%</td></tr>
+          <tr><td>Q2 and Q3 in both sittings (leases, EPS, deferred tax, ECL)</td><td>65–76%</td></tr>
+        </tbody>
+      </table>
+
+      <h2>The recurring mistakes</h2>
+      <p>From ICAP's 2026 examiners' comments, in our words:</p>
+      <ul>
+        <li><strong>Revenue (IFRS 15):</strong> unable to apply the five steps to unusual contracts; the 3% question tested applied understanding, not memory.</li>
+        <li><strong>Leases (IFRS 16):</strong> classifying a lease over five of six years of useful life as an operating lease; a lessee using the implicit rate it did not know instead of its incremental borrowing rate.</li>
+        <li><strong>Financial instruments (IFRS 9):</strong> keeping 12-month expected credit losses after a significant increase in credit risk; errors in bond measurement.</li>
+        <li><strong>EPS:</strong> including all potential shares from warrants instead of only the bonus element; stating that EPS rises or falls without explaining the effect on numerator and denominator.</li>
+        <li><strong>Deferred tax:</strong> applying a change in tax rate inconsistently to current tax, closing deferred tax and the remeasured opening balance; mishandling non-taxable fair value gains.</li>
+        <li><strong>Provisions:</strong> concluding no provision is needed because there is no legal obligation, and missing the constructive obligation.</li>
+        <li><strong>Consolidation:</strong> omitting contingent consideration at acquisition; capitalising professional fees in the cost of investment without expensing them in the consolidated profit or loss.</li>
+        <li><strong>Explanations:</strong> correct entries with no reasoning. In discussion questions the conclusion must be supported by the facts.</li>
+      </ul>
+
+      <h2>How to prepare</h2>
+      <ol>
+        <li><strong>Make sure CAF-1 is solid</strong>, especially full financial statements; CAF-6 assumes it.</li>
+        <li><strong>Work area B first</strong>: IFRS 15, IFRS 9, IFRS 16 and IAS 12 give the most marks per hour of study.</li>
+        <li><strong>Practise writing two-sentence explanations</strong> for every adjustment: what the standard requires and why it applies to these facts.</li>
+        <li><strong>Do ratio questions in full</strong>: calculate, then interpret what the ratio says about the business and the accounting decision behind it.</li>
+      </ol>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-6">CAF-6 past papers</a>: a topic-by-sitting index, question walkthroughs, and both 2026 papers to read question by question with the examiners' comments</li>
+        <li><a href="/caf/caf-6/mcqs">CAF-6 MCQs</a> by chapter</li>
+        <li><a href="/standards">IFRS and IAS standards hub</a>, including IFRS 15, IFRS 9 and IFRS 16</li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-6, Spring and Autumn 2026. Both are published on icap.org.pk.</em></p>
+    `
   }
 ];
