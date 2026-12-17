@@ -31,10 +31,12 @@ export function AdsLoader() {
 }
 
 /**
- * A responsive in-content ad unit. Renders nothing for Pro members or when no slot is configured
- * (set NEXT_PUBLIC_ADSENSE_SLOT in Vercel to an AdSense "display ad" slot id).
+ * A responsive in-content ad unit. Renders nothing for Pro members.
+ * Default slot: the "thecahub-in-content-responsive" display unit; NEXT_PUBLIC_ADSENSE_SLOT overrides it.
  */
-export default function AdSlot({ slot = process.env.NEXT_PUBLIC_ADSENSE_SLOT, className = "" }: { slot?: string; className?: string }) {
+export const DEFAULT_AD_SLOT = "2051145233";
+
+export default function AdSlot({ slot = process.env.NEXT_PUBLIC_ADSENSE_SLOT || DEFAULT_AD_SLOT, className = "" }: { slot?: string; className?: string }) {
   const { pro, loading } = usePro();
   const pushed = useRef(false);
 
@@ -52,6 +54,7 @@ export default function AdSlot({ slot = process.env.NEXT_PUBLIC_ADSENSE_SLOT, cl
 
   return (
     <div className={`w-full my-6 ${className}`} aria-label="Advertisement">
+      <p className="text-[10px] uppercase tracking-widest mb-1 text-center" style={{ color: "var(--text-3)" }}>Advertisement</p>
       <ins
         className="adsbygoogle"
         style={{ display: "block", minHeight: 90 }}

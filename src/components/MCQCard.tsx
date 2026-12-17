@@ -1,3 +1,5 @@
+import AdSlot from "@/components/AdSlot";
+import { useBottomAnchorOffset } from "@/hooks/useBottomAnchorOffset";
 import React, { useState, useEffect, useRef } from "react";
 import { MCQ } from "@/data/mcqs";
 import { CheckCircle2, XCircle, ArrowRight, Bookmark, BookmarkCheck } from "lucide-react";
@@ -10,6 +12,8 @@ interface MCQCardProps {
   /** `chosen` is the full option string the student picked (e.g. "B) Purchase Order"). */
   onAnswer: (isCorrect: boolean, chosen: string) => void;
   onNext: () => void;
+  /** Show an in-content ad under the explanation once this question is answered. */
+  showAd?: boolean;
   isLast: boolean;
   /** Subject the question belongs to — recorded with flags so the dashboard can group them. */
   subjectId?: string;
@@ -17,7 +21,8 @@ interface MCQCardProps {
 
 const stripKey = (option: string) => option.replace(/^[A-Z]\)\s*/, "");
 
-export default function MCQCard({ mcq, onAnswer, onNext, isLast, subjectId }: MCQCardProps) {
+export default function MCQCard({ mcq, onAnswer, onNext, isLast, subjectId, showAd = false }: MCQCardProps) {
+  const anchorOffset = useBottomAnchorOffset();
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
   const { progress, toggleFlag, isLoaded } = useProgress();
@@ -218,8 +223,10 @@ export default function MCQCard({ mcq, onAnswer, onNext, isLast, subjectId }: MC
                   </p>
                 </div>
                 <TutorPanel questionId={mcq.id} chosenKey={selectedOption?.charAt(0)} isCorrect={answeredCorrectly} />
+                {/* After-answer ad: below the explanation, with clear space above the Next button. */}
+                {showAd && <AdSlot className="mt-8 mb-10" />}
                 {/* Reserve room for the fixed mobile action bar so it never covers the explanation. */}
-                <div aria-hidden className="h-24 sm:hidden" />
+                <div aria-hidden className="h-24 sm:hidden" style={anchorOffset ? { height: 96 + anchorOffset } : undefined} />
               </div>
             </motion.div>
           )}
@@ -230,7 +237,7 @@ export default function MCQCard({ mcq, onAnswer, onNext, isLast, subjectId }: MC
         {showExplanation && (
           <div className="sm:sticky sm:bottom-4 z-30 sm:flex sm:justify-end sm:mt-2
                           max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:px-4 max-sm:pt-3 max-sm:pb-[max(12px,env(safe-area-inset-bottom))]"
-            style={{ background: "transparent" }}>
+            style={{ background: "transparent", ...(anchorOffset ? { bottom: anchorOffset } : {}) }}>
             <div aria-hidden className="sm:hidden absolute inset-0 -z-10"
               style={{ background: "color-mix(in srgb, var(--bg) 92%, transparent)", backdropFilter: "blur(12px)", WebkitBackdropFilter: "blur(12px)", borderTop: "1px solid var(--border)" }} />
             <button
