@@ -38,6 +38,7 @@
 
 /* Home-page variants */
 .home-for-body { display: none; }
+[data-body="icap"] .home-for-icap,
 [data-body="acca"] .home-for-acca,
 [data-body="icai"] .home-for-icai,
 [data-body="cima"] .home-for-cima,

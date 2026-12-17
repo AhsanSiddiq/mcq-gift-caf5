@@ -53,19 +53,21 @@ export function QuickSwitch({ current }: { current: BodyId }) {
   }, []);
   const b = getBody(current)!;
   const alts = choices.filter((x) => x !== current).slice(0, 3);
-  const others = LIVE_BODIES.filter((x) => x !== current && !alts.includes(x));
-  const chip = "shrink-0 rounded-full px-3 py-1.5 text-xs sm:text-sm font-bold cursor-pointer inline-flex items-center gap-1";
+  // On phones only two alternatives show, so the third also goes in the dropdown.
+  const others = LIVE_BODIES.filter((x) => x !== current && !alts.slice(0, 2).includes(x));
+  // No display class here: each chip sets its own (inline-flex, or hidden on phones), so they never conflict.
+  const chip = "shrink-0 rounded-full px-2.5 sm:px-3 py-1.5 text-xs sm:text-sm font-bold cursor-pointer items-center gap-1 min-h-[32px]";
   return (
     <div className="mb-6">
-      <div className="flex items-center gap-2 overflow-x-auto pb-1" style={{ scrollbarWidth: "none" }}>
+      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
         <span className="shrink-0 rounded-full px-3 py-1.5 text-xs sm:text-sm font-bold text-white" style={{ background: "var(--green)" }}>
           <span aria-hidden>{b.flag}</span> {b.short}
         </span>
-        <span className="shrink-0 text-xs" style={{ color: "var(--text-3)" }}>Not yours?</span>
-        {alts.map((id) => {
+        <span className="hidden sm:inline shrink-0 text-xs" style={{ color: "var(--text-3)" }}>Not yours?</span>
+        {alts.map((id, i) => {
           const x = getBody(id)!;
           return (
-            <button key={id} type="button" onClick={() => pickBody(id, "quick-switch")} className={chip}
+            <button key={id} type="button" onClick={() => pickBody(id, "quick-switch")} className={`${chip} ${i === 2 ? "hidden sm:inline-flex" : "inline-flex"}`}
               style={{ background: "var(--bg-3)", color: "var(--text-1)", border: "1px solid var(--border)" }}>
               <span aria-hidden>{x.flag}</span> {x.short}
             </button>
@@ -73,7 +75,7 @@ export function QuickSwitch({ current }: { current: BodyId }) {
         })}
         {/* Native select: opens the phone's own picker, never clipped, no layout change. */}
         <select aria-label="Other qualifications" value="" onChange={(e) => e.target.value && pickBody(e.target.value, "quick-switch-other")}
-          className={chip} style={{ background: "transparent", color: "var(--green)", border: "1px solid var(--border)", appearance: "auto" }}>
+          className={`${chip} inline-flex w-auto max-w-[9rem]`} style={{ background: "transparent", color: "var(--green)", border: "1px solid var(--border)", appearance: "auto" }}>
           <option value="">Other…</option>
           {others.map((id) => {
             const x = getBody(id)!;
@@ -111,12 +113,11 @@ function BodyHero({ id }: { id: BodyId }) {
     <section className={`home-for-body home-for-${id} px-6 md:px-16 pt-28 md:pt-36 pb-16`}>
       <div className="max-w-6xl mx-auto">
         <QuickSwitch current={id} />
-        <h2 className="font-bold mb-5" style={{ ...heading, fontSize: "clamp(2.2rem,6vw,4rem)", lineHeight: 1.05 }}>
-          Free {b.short} MCQs and past papers.<br /><span style={{ color: "var(--green)" }}>Built to get you through exam day.</span>
-        </h2>
+        <h1 className="font-bold mb-4" style={{ ...heading, fontSize: "clamp(2rem,5.5vw,3.5rem)", lineHeight: 1.1 }}>
+          Free {b.short} MCQs and past papers
+        </h1>
         <p className="max-w-2xl mb-8 text-base sm:text-lg" style={{ color: "var(--text-2)", lineHeight: 1.7 }}>
-          {subjects.length} papers of exam-style questions with worked explanations, timed mock exams, an AI tutor and a daily
-          10-question challenge. {b.tagline}
+          {subjects.length} papers of exam-style questions with worked explanations, timed mocks and a daily 10-question challenge. {b.tagline}
         </p>
         <div className="flex flex-col sm:flex-row gap-3 mb-12">
           <Link href={`/exams/${id}#practice`} className="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-bold text-white"
@@ -172,11 +173,11 @@ function PickerHero() {
     <section className="home-for-body home-for-other px-6 md:px-16 pt-28 md:pt-36 pb-16">
       <div className="max-w-6xl mx-auto">
         <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ ...heading, color: "var(--green)" }}>The CA Hub</p>
-        <h2 className="font-bold mb-5" style={{ ...heading, fontSize: "clamp(2.2rem,6vw,4rem)", lineHeight: 1.05 }}>
-          Free MCQ practice for<br /><span style={{ color: "var(--green)" }}>every accountancy qualification.</span>
-        </h2>
+        <h1 className="font-bold mb-4" style={{ ...heading, fontSize: "clamp(2rem,5.5vw,3.5rem)", lineHeight: 1.1 }}>
+          Free MCQs and past papers for CA, ACCA and ICAEW students
+        </h1>
         <p className="max-w-2xl mb-10 text-base sm:text-lg" style={{ color: "var(--text-2)", lineHeight: 1.7 }}>
-          Pick your exam body to get your papers, timed mocks and a daily challenge — the site adapts to you.
+          Choose your qualification to see its papers, timed mocks and daily questions.
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {live.map((b) => (
@@ -199,7 +200,7 @@ function PickerHero() {
 export default function QualificationHome() {
   return (
     <>
-      {(["acca", "icai", "cima", "icaew", "ima"] as BodyId[]).map((id) => <BodyHero key={id} id={id} />)}
+      {(["icap", "acca", "icai", "cima", "icaew", "ima"] as BodyId[]).map((id) => <BodyHero key={id} id={id} />)}
       <PickerHero />
     </>
   );
