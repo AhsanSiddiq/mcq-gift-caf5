@@ -581,6 +581,14 @@ export const blogs: BlogPost[] = [
         <li>Then the same steps: Rs. 38,500, Rs. 55,000 and Rs. 93,500.</li>
       </ul>
 
+      <h2>Already Training? Papers Passed Before 30 June 2025</h2>
+      <p>ICAP's stipend page sets out what happens to trainees who passed papers under the earlier rates:</p>
+      <ul>
+        <li>Passed any <strong>three CFAP papers</strong> and paid Rs. 30,700: you continue at Rs. 30,700.</li>
+        <li>Passed <strong>four or more CFAP papers</strong>: you move to the revised minimum of Rs. 38,500.</li>
+        <li>Passed all CFAP papers, or three CFAP papers and one MSA, and paid Rs. 42,600: you continue at Rs. 42,600.</li>
+        <li>Passed every exam needed for membership and paid Rs. 84,700: you continue at Rs. 84,700, rising to Rs. 93,500 for your last six months of training.</li>
+      </ul>
       <h2>Which Training Option Should You Pick?</h2>
       <p>The option you choose is irrevocable, so do not decide on the starting stipend alone. Think about it this way:</p>
       <ul>
