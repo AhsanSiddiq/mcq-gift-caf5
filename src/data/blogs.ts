@@ -4574,5 +4574,262 @@ export const blogs: BlogPost[] = [
         <li>Financial Reporting Council, <a href="https://www.frc.org.uk/library/supervision/professional-bodies-supervision/">Professional bodies supervision</a> (recognised supervisory and qualifying bodies for statutory audit)</li>
       </ul>
     `
+  },
+  {
+    slug: "icap-cfap-syllabus-weightage-2027",
+    title: "ICAP CFAP Syllabus Weightage 2027: The Official Grid for All Six Papers",
+    excerpt: "ICAP's official syllabus grids for CFAP-1 to CFAP-6 (Spring 2027): weightage and teaching hours by area, how testing levels cap a question, and how to rank topics.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "7 min read",
+    content: `
+      <p>Every CFAP paper has an official syllabus grid: the areas the paper is built from, the share of marks each area can carry, and the teaching hours ICAP expects. This guide collects the grids for all six CFAP papers from ICAP's CFAP syllabus for the <strong>Spring 2027</strong> attempt, then shows how to use them to decide what to study first.</p>
+
+      <h2>How to read a grid</h2>
+      <p>The <strong>weightage</strong> is a range, not a fixed number. A 30–40% area will carry between 30 and 40 of the 100 marks in any one paper. Ranges add up to more than 100, because ICAP shifts marks between areas from one sitting to the next. <strong>Teaching hours</strong> show how much classroom time ICAP thinks an area needs, which is a good guide to how long it will take you.</p>
+
+      <h2>CFAP-1 Advanced Corporate Reporting</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Financial reporting for groups</td><td>30–40%</td><td>64–75</td></tr>
+          <tr><td>B. Essential financial transactions and ethics</td><td>30–40%</td><td>34–40</td></tr>
+          <tr><td>C. Specialised and other areas of financial reporting</td><td>25–35%</td><td>49–62</td></tr>
+        </tbody>
+      </table>
+      <p>Groups are the single biggest area and the most time-consuming. Financial instruments, revenue and income taxes sit at testing level T2, so each can carry a 20-mark question.</p>
+
+      <h2>CFAP-2 Corporate Laws and Governance</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Secretarial practices</td><td>35–45%</td><td>80–85</td></tr>
+          <tr><td>B. Mediation, arbitration, mismanagement, restructuring and governance</td><td>10–15%</td><td>20–30</td></tr>
+          <tr><td>C. Specialised corporate laws</td><td>10–15%</td><td>15–20</td></tr>
+          <tr><td>D. Other relevant laws</td><td>30–40%</td><td>40–45</td></tr>
+        </tbody>
+      </table>
+      <p>Secretarial practice alone can be close to half the paper. ICAP's syllabus also excludes annexures, forms and schedules of the Acts unless they are specifically included.</p>
+
+      <h2>CFAP-3 Sustainability Reporting and Assurance (new)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Sustainability-related disclosure concepts and their application</td><td>30–40%</td><td>40–55</td></tr>
+          <tr><td>B. Sustainability reporting</td><td>30–40%</td><td>40–55</td></tr>
+          <tr><td>C. Assurance-related considerations</td><td>25–35%</td><td>30–40</td></tr>
+        </tbody>
+      </table>
+      <p>This paper is new under Scheme 2025, so there is little past-paper history. ICAP has published a model paper with a suggested answer in its study resources, which is the best guide to the style.</p>
+
+      <h2>CFAP-4 Strategic Business Finance</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Business appraisals and securities</td><td>40–60%</td><td>50–55</td></tr>
+          <tr><td>B. Capital and its sources</td><td>25–30%</td><td>35–40</td></tr>
+          <tr><td>C. Financial risk management</td><td>20–25%</td><td>25–35</td></tr>
+        </tbody>
+      </table>
+      <p>Appraisals and valuation have the widest range of any CFAP area, from 40% up to 60%. In a heavy sitting that is more than half the paper.</p>
+
+      <h2>CFAP-5 Tax Practices and Planning</h2>
+      <p>The syllabus calls this paper "Tax Practices and Planning"; the scheme document calls it "Taxation Practice and Planning". It is the same paper.</p>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Income tax</td><td>55–70%</td><td>85–90</td></tr>
+          <tr><td>B. Sales tax and federal excise duty</td><td>25–35%</td><td>45–50</td></tr>
+          <tr><td>C. Ethics</td><td>5–10%</td><td>10–15</td></tr>
+        </tbody>
+      </table>
+      <p>Income tax is at least 55% of the paper. You cannot pass CFAP-5 on sales tax alone, but you can lose it by neglecting sales tax.</p>
+
+      <h2>CFAP-6 Audit, Assurance and Data</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Audit of historical financial information: planning, risks and performance</td><td>40–50%</td><td>45–55</td></tr>
+          <tr><td>B. Audit conclusions and reporting</td><td>15–25%</td><td>25–30</td></tr>
+          <tr><td>C. Specialised areas, other assurance engagements and related services</td><td>15–20%</td><td>20–25</td></tr>
+          <tr><td>D. Ethical, quality control and professional requirements</td><td>15–20%</td><td>15–20</td></tr>
+        </tbody>
+      </table>
+      <p>Before you can sit CFAP-6 you must pass ICAP's <strong>AI and Data Analytics</strong> module.</p>
+
+      <h2>Testing levels: how big a question can be</h2>
+      <p>Every learning outcome in the syllabus carries a testing level, which caps the marks for that topic in one attempt:</p>
+      <ul>
+        <li><strong>T1:</strong> at most 8 marks per topic, and 35 marks for all T1 topics together. T1 also covers topics examined at earlier stages and topics new to the syllabus.</li>
+        <li><strong>T2:</strong> at most 20 marks per topic.</li>
+        <li><strong>T3:</strong> at most 25 marks per topic.</li>
+      </ul>
+      <p>A topic added to the syllabus is examined at T1 in its first attempt, whatever level the syllabus gives it. Changes to existing laws, IFRS, ISAs or the Code of Ethics do not count as new topics.</p>
+
+      <h2>Using the grids to plan</h2>
+      <ol>
+        <li><strong>Rank areas by the top of their range.</strong> In CFAP-4, business appraisals (up to 60%) come before risk management (up to 25%).</li>
+        <li><strong>Within an area, start with T3 and T2 topics.</strong> The long questions can only come from them; a T1 topic can cost you at most 8 marks.</li>
+        <li><strong>Use teaching hours to budget time.</strong> CFAP-1 groups need roughly twice the hours of its transactions area.</li>
+        <li><strong>Pair your papers sensibly.</strong> You must sit at least two CFAP papers per attempt (unless one remains), and exams run every quarter from Summer 2026. See <a href="/blog/six-cfap-papers-six-months">CFAP strategy</a> for pairing ideas and <a href="/blog/icap-passing-marks-exam-rules-2026">ICAP passing marks</a> for the rules.</li>
+      </ol>
+      <p>For the full structure of the qualification, read our <a href="/blog/icap-education-scheme-2025-ca-journey">Education Scheme 2025 guide</a>.</p>
+      <p><em>Source: ICAP CFAP syllabus (Directive 1.01), Education Scheme 2025, for the Spring 2027 attempt, published on icap.org.pk. ICAP revises the syllabus for each attempt, so check the current version before you plan.</em></p>
+    `
+  },
+  {
+    slug: "icap-caf-2-tax-syllabus-weightage-tips",
+    title: "ICAP CAF-2 Taxation: Syllabus Weightage, Pass Rates and How to Pass",
+    excerpt: "CAF-2 Taxation Principles and Compliance: the official syllabus grid, what the 2026 papers asked, where candidates lost marks according to ICAP's examiners, and an 8-week plan.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>CAF-2 Taxation Principles and Compliance is the paper where ICAP students most often lose a session. The overall pass rate was <strong>31% in Spring 2026</strong> and <strong>39% in Autumn 2026</strong>, according to ICAP's examiners' comments. The good news: the paper is predictable in shape, and the examiners keep reporting the same mistakes. This guide covers the official grid, what the two 2026 papers actually asked, and how to prepare.</p>
+
+      <h2>The syllabus grid (Spring 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Objective, system, constitutional provisions and ethics</td><td>5–10%</td><td>10–15</td></tr>
+          <tr><td>B. Income tax law: chargeability</td><td>50–60%</td><td>55–65</td></tr>
+          <tr><td>C. Income tax law: administration and compliance</td><td>10–15%</td><td>15–20</td></tr>
+          <tr><td>D. Sales tax law</td><td>20–30%</td><td>30–35</td></tr>
+        </tbody>
+      </table>
+      <p>Income tax chargeability is at least half the paper. Add administration and income tax is <strong>60–75% of your marks</strong>; sales tax is the rest, apart from a few marks of constitutional and ethics material.</p>
+
+      <h2>Testing levels: no 25-mark topics</h2>
+      <p>Unlike most CAF papers, CAF-2 has <strong>no T3 topics</strong>. The constitutional and ethics outcomes are T1 (at most 8 marks each), and every computational and compliance outcome is <strong>T2, so no single topic can carry more than 20 marks</strong>. In practice that means many medium-sized questions, and a broad syllabus you cannot gamble on. The T2 outcomes include:</p>
+      <ul>
+        <li>computing income, taxable income and tax for individuals, AOPs and companies;</li>
+        <li>carry-forward and set-off of losses;</li>
+        <li>returns, wealth statements, due dates, audits, appeals and assessment provisions;</li>
+        <li>sales tax: output and input tax, apportionment of input tax, time and manner of liability, registration and records.</li>
+      </ul>
+
+      <h2>What the 2026 papers looked like</h2>
+      <p>Both 2026 papers had <strong>eight questions</strong> and followed the same pattern: an MCQ question, a salary computation for an employee, a question on administration and compliance, several shorter scenario questions (business income, assets, residency, an AOP), and a full sales tax computation to finish.</p>
+      <table>
+        <thead><tr><th>Question type</th><th>Spring 2026 pass rate</th><th>Autumn 2026 pass rate</th></tr></thead>
+        <tbody>
+          <tr><td>Q1 MCQs</td><td>26%</td><td>51%</td></tr>
+          <tr><td>Q2 Salary income</td><td>54%</td><td>68%</td></tr>
+          <tr><td>Q3 Administration and compliance</td><td>17%</td><td>11%</td></tr>
+          <tr><td>Q4 Short scenarios</td><td>8%</td><td>51%</td></tr>
+          <tr><td>Q8 Sales tax computation</td><td>49%</td><td>43%</td></tr>
+          <tr><td><strong>Overall</strong></td><td><strong>31%</strong></td><td><strong>39%</strong></td></tr>
+        </tbody>
+      </table>
+      <p>The administration question was the weakest in both sittings, and ICAP's Autumn 2026 report names that grid area directly. It is only 10–15% of the paper, but that is the difference between 45 and 55.</p>
+
+      <h2>Where candidates lost marks</h2>
+      <p>These are the recurring points from ICAP's 2026 examiners' comments, in our words:</p>
+      <ul>
+        <li><strong>Salary:</strong> using twelve months when the employee worked part of the year; applying the furnished-accommodation rule to the wrong salary base; treating reimbursements as deductions instead of income.</li>
+        <li><strong>Administration:</strong> getting statutory due dates wrong, and missing that a filed return can be a deemed assessment. In Autumn, many could not apply the eligibility criteria for an appellate tribunal member to the candidates given.</li>
+        <li><strong>Assets and residency:</strong> missing that ending business use of a depreciable asset is a disposal with a gain to compute; deciding residence on days in Pakistan alone and ignoring the other criteria.</li>
+        <li><strong>Business income:</strong> allowing penalties and personal interest as expenses, ignoring the minimum turnover tax, and overlooking the limits on cash payments.</li>
+        <li><strong>Sales tax:</strong> not using retail price for Third Schedule items, claiming input tax that is inadmissible (office equipment, payments not through the business's own account, cottage-industry purchases), and forgetting input tax on goods used for zero-rated supplies.</li>
+      </ul>
+      <p>Most of these are not hard law. They are rules applied carelessly under time pressure, which is exactly what practice fixes.</p>
+
+      <h2>An 8-week plan</h2>
+      <ol>
+        <li><strong>Weeks 1–3: income tax chargeability.</strong> Heads of income, salary in detail, business income and admissible deductions, capital gains, losses. Do one full computation every day.</li>
+        <li><strong>Week 4: AOPs, companies, residency and tax credits.</strong></li>
+        <li><strong>Week 5: administration and compliance.</strong> Make a one-page table of due dates, assessments, audits and appeals, and test yourself on it twice a week until the exam.</li>
+        <li><strong>Week 6: sales tax.</strong> Output and input tax, apportionment, Third Schedule pricing, inadmissible input tax.</li>
+        <li><strong>Weeks 7–8: full past papers under time.</strong> Then read the examiners' comments for each question you attempted.</li>
+      </ol>
+      <p>Keep the current Finance Act's rates and thresholds in front of you; ICAP examines the editions listed in its examinable editions document for each attempt.</p>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-2">CAF-2 past papers</a>: both 2026 papers, question by question, with the examiners' comments under each question</li>
+        <li><a href="/caf/caf-2/mcqs">CAF-2 MCQs</a> by chapter, for Q1 and for quick revision</li>
+        <li><a href="/blog/icap-caf-exam-structure-2026">CAF exam structure</a> and <a href="/blog/icap-passing-marks-exam-rules-2026">passing rules</a></li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-2, Spring and Autumn 2026. Both are published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-caf-4-business-law-dynamics-guide",
+    title: "ICAP CAF-4 Business Law Dynamics: Syllabus Weightage, Pass Rates and How to Pass",
+    excerpt: "CAF-4 combines contract law and company law in one paper. The official grid, how the paper is split, why the company law scenarios sink most candidates, and how to answer law questions for marks.",
+    tag: "Study Guide",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "8 min read",
+    content: `
+      <p>CAF-4 Business Law Dynamics merged the old Business Law and Company Law papers into one. It has the heaviest teaching load of any CAF paper, and about a third of candidates pass: <strong>33% in Spring 2026 and 34% in Autumn 2026</strong>, according to ICAP's examiners. The examiners say the same thing both times: candidates do well on business law and lose the paper on company law scenarios.</p>
+
+      <h2>The syllabus grid (Spring 2027)</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>Teaching hours</th></tr></thead>
+        <tbody>
+          <tr><td>A. Introduction to the legal system</td><td>3–6%</td><td>4–9</td></tr>
+          <tr><td>B. Contract Act 1872: essentials and performance</td><td>25–32%</td><td>45–50</td></tr>
+          <tr><td>C. Other business laws</td><td>15–20%</td><td>18–23</td></tr>
+          <tr><td>D. Companies Act 2017: incorporation and issue of shares</td><td>12–17%</td><td>18–23</td></tr>
+          <tr><td>E. Companies Act 2017: management and administration</td><td>10–15%</td><td>15–20</td></tr>
+          <tr><td>F. Companies Act 2017 and other laws: meetings and related matters</td><td>20–25%</td><td>30–35</td></tr>
+        </tbody>
+      </table>
+      <p>Add up D, E and F: the <strong>Companies Act carries 42–57%</strong>, more than half the paper in some sittings. The Contract Act is the largest single area at up to 32%.</p>
+
+      <h2>How the paper is set</h2>
+      <p>The full CAF-4 paper is <strong>100 marks, 3 hours 15 minutes</strong> (including 15 minutes' reading), with ten compulsory questions: an MCQ question, then business law questions, then company law questions. Since the papers merged, ICAP also sets two <strong>50-mark sections</strong>, one for Business Law and one for Company Law. ICAP's FAQs explain that these are for students moving from the old scheme who have already passed one of the old Business Law or Company Law papers: they sit only the section they still need.</p>
+      <p>Most topics are tested at <strong>T2 (up to 20 marks each)</strong>: performance and breach of contract, agency, partnership, the objects and business of a company, charges and mortgages, management, meetings, directors, and accounts and dividends. Anti-money-laundering concepts sit at T3.</p>
+
+      <h2>Where the marks were lost in 2026</h2>
+      <table>
+        <thead><tr><th>Part of the full paper</th><th>Spring 2026</th><th>Autumn 2026</th></tr></thead>
+        <tbody>
+          <tr><td>Q1 MCQs</td><td>46%</td><td>72%</td></tr>
+          <tr><td>Business law questions (Q2–Q6)</td><td>36–63%</td><td>23–50%</td></tr>
+          <tr><td>Company law scenario questions (last questions)</td><td>11–19%</td><td>8–26%</td></tr>
+          <tr><td><strong>Overall</strong></td><td><strong>33%</strong></td><td><strong>34%</strong></td></tr>
+        </tbody>
+      </table>
+      <p>The company law questions at the end were the weakest in both sittings, with pass rates as low as 8%. ICAP's examiners describe them as scenario-based and say candidates "did not properly apply their knowledge to practical situations". They also warn against selective study: the paper is designed so that both halves decide the result.</p>
+
+      <h2>The mistakes that cost marks</h2>
+      <p>From ICAP's 2026 examiners' comments, in our words:</p>
+      <ul>
+        <li><strong>MCQs:</strong> ticking more than one option on single-answer questions scores zero.</li>
+        <li><strong>Answering half the requirement:</strong> explaining delegated legislation but not the methods of controlling it; listing features of a cheque without saying how it differs from other bills of exchange.</li>
+        <li><strong>Repeating instead of distinguishing:</strong> "differences" answers that restate the same point in new words.</li>
+        <li><strong>Missing the decisive legal point in a scenario:</strong> whether time was of the essence; whether an email was an acceptance or a counteroffer that killed the original offer; that a suit was defective because necessary parties were not joined; that a partner must account to the firm for a commission earned using the firm's customers.</li>
+        <li><strong>No conclusion:</strong> scenario answers that discuss the law but never say what the party can actually do.</li>
+      </ul>
+
+      <h2>How to answer a law scenario for marks</h2>
+      <ol>
+        <li><strong>Identify the issue</strong> in one line: "The question is whether X can rescind the contract."</li>
+        <li><strong>State the rule</strong>, with the section where you know it.</li>
+        <li><strong>Apply it to the facts given</strong>, using the names and figures in the scenario. This is where the marks are.</li>
+        <li><strong>Conclude</strong>: who is liable, what remedy is available, what the person should do.</li>
+      </ol>
+      <p>Write separate points under separate headings. Examiners award marks per valid point, so a long paragraph with three points mixed together often earns less than three short ones.</p>
+
+      <h2>A study plan</h2>
+      <ol>
+        <li><strong>Contract Act first</strong> (about three weeks): it is the biggest single area and the logic carries into agency and partnership.</li>
+        <li><strong>Other business laws</strong> (one to two weeks), including the legal-system basics.</li>
+        <li><strong>Companies Act</strong> (four weeks): incorporation and shares, then management, then meetings, directors, accounts and dividends. Practise a scenario question after every chapter, not at the end.</li>
+        <li><strong>Final three weeks:</strong> full papers under time, then read the examiners' comments for every question you attempted.</li>
+      </ol>
+
+      <h2>Practise on this site</h2>
+      <ul>
+        <li><a href="/past-papers/icap-caf-4">CAF-4 past papers</a>: the full papers and both 50-mark sections for 2026, question by question</li>
+        <li><a href="/caf/caf-4/mcqs">CAF-4 MCQs</a> by chapter</li>
+        <li><a href="/blog/icap-caf-exam-structure-2026">CAF exam structure</a> and <a href="/blog/icap-passing-marks-exam-rules-2026">passing rules</a></li>
+      </ul>
+      <p><em>Sources: ICAP CAF syllabus (Directive 1.01) for the Spring 2027 attempt; ICAP examiners' comments on CAF-4, Spring and Autumn 2026; ICAP FAQs on Education Scheme 2025. All published on icap.org.pk.</em></p>
+    `
   }
 ];
