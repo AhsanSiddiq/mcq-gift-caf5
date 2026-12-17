@@ -39,12 +39,11 @@ const GLOBAL_CHOICES: BodyId[] = ["acca", "icai", "icap", "icaew"];
 
 /**
  * One-line switcher at the top of every home hero: what is selected, plus one-tap alternatives
- * for the visitor's country. Always three chips + "All", so swapping labels after the country
+ * for the visitor's country, plus an "Other" dropdown with the rest. Always three chips + the dropdown, so swapping labels after the country
  * cookie is read never changes the layout (no shift near ads).
  */
 export function QuickSwitch({ current }: { current: BodyId }) {
   const [choices, setChoices] = useState<BodyId[]>(GLOBAL_CHOICES);
-  const [open, setOpen] = useState(false);
   useEffect(() => {
     const hit = document.cookie.split("; ").find((c) => c.startsWith(`${COUNTRY_COOKIE}=`));
     const country = hit ? decodeURIComponent(hit.slice(COUNTRY_COOKIE.length + 1)).toUpperCase() : "";
@@ -54,6 +53,7 @@ export function QuickSwitch({ current }: { current: BodyId }) {
   }, []);
   const b = getBody(current)!;
   const alts = choices.filter((x) => x !== current).slice(0, 3);
+  const others = LIVE_BODIES.filter((x) => x !== current && !alts.includes(x));
   const chip = "shrink-0 rounded-full px-3 py-1.5 text-xs sm:text-sm font-bold cursor-pointer inline-flex items-center gap-1";
   return (
     <div className="mb-6">
@@ -71,12 +71,16 @@ export function QuickSwitch({ current }: { current: BodyId }) {
             </button>
           );
         })}
-        <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className={chip}
-          style={{ background: "transparent", color: "var(--green)", border: "1px solid var(--border)" }}>
-          {open ? "Close" : "All"}
-        </button>
+        {/* Native select: opens the phone's own picker, never clipped, no layout change. */}
+        <select aria-label="Other qualifications" value="" onChange={(e) => e.target.value && pickBody(e.target.value, "quick-switch-other")}
+          className={chip} style={{ background: "transparent", color: "var(--green)", border: "1px solid var(--border)", appearance: "auto" }}>
+          <option value="">Other…</option>
+          {others.map((id) => {
+            const x = getBody(id)!;
+            return <option key={id} value={id}>{x.short} – {x.qualification}</option>;
+          })}
+        </select>
       </div>
-      {open && <div className="mt-3"><Picker current={current} /></div>}
     </div>
   );
 }
