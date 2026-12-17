@@ -185,7 +185,7 @@ export const blogs: BlogPost[] = [
         <li>CFAP-5 Taxation Practice and Planning</li>
         <li>CFAP-6 Audit, Assurance and Data</li>
       </ul>
-      <p>CFAP exams are held <strong>every quarter from Summer 2026</strong>. Unless only one paper is left, you must sit at least two papers per attempt. The time rule is a benchmark: you must pass <strong>at least four CFAP papers within ten years</strong> of starting training (or of your first CFAP attempt, if you sit CFAP before training). Before CFAP-6 you must pass the <strong>AI and Data Analytics</strong> module.</p>
+      <p>CFAP exams are held <strong>every quarter from Summer 2026</strong>. Unless only one paper is left, you must sit at least two papers per attempt. The time rule is a benchmark: you must pass <strong>at least four CFAP papers within ten years</strong> of starting training (or of your first CFAP attempt, if you sit CFAP before training). The <strong>AI and Data Analytics</strong> module must be passed before the Strategic Case Study, and ICAP advises completing it before you attempt CFAP-6 or CFAP-4.</p>
       <p>The <strong>Strategic Case Study</strong> replaces MSA 1, MSA 2 and the old Strategic and Performance Measurement paper. It is open book: you receive pre-seen material <strong>20 to 30 days before the exam</strong>, then the exam-day material on the day. You can sit it once you have passed all CFAP papers or have one left, and after passing the <strong>Governance and Ethics</strong> module. It runs every six months, with no limit on attempts.</p>
 
       <h2>After qualifying: specialisations</h2>
@@ -4658,7 +4658,7 @@ export const blogs: BlogPost[] = [
           <tr><td>D. Ethical, quality control and professional requirements</td><td>15–20%</td><td>15–20</td></tr>
         </tbody>
       </table>
-      <p>Before you can sit CFAP-6 you must pass ICAP's <strong>AI and Data Analytics</strong> module.</p>
+      <p>ICAP advises passing its <strong>AI and Data Analytics</strong> integrated module before you attempt CFAP-6 (and CFAP-4); it is compulsory before the Strategic Case Study.</p>
 
       <h2>Testing levels: how big a question can be</h2>
       <p>Every learning outcome in the syllabus carries a testing level, which caps the marks for that topic in one attempt:</p>
@@ -5352,7 +5352,7 @@ export const blogs: BlogPost[] = [
       <h2>When you can sit it</h2>
       <ul>
         <li>After passing <strong>all CFAP papers, or with only one left</strong>.</li>
-        <li>After passing the <strong>Governance and Ethics</strong> integrated module, which ICAP assesses quarterly.</li>
+        <li>After passing both integrated modules: <strong>Governance and Ethics</strong> (assessed quarterly by ICAP; ICAP advises taking it in your first year of training) and <strong>AI and Data Analytics</strong>.</li>
         <li>Once the training requirements for CFAP and the SCS are met (for example, after twelve months of training, or after completing uninterrupted training).</li>
         <li>It is held <strong>every six months</strong>, and there is <strong>no limit on attempts</strong>.</li>
       </ul>
@@ -5410,6 +5410,122 @@ export const blogs: BlogPost[] = [
         <li><a href="/blog/icap-scheme-2021-to-2025-transition-credits">Scheme 2021 to 2025 transition</a>, if you passed MSA papers under the old scheme</li>
       </ul>
       <p><em>Sources: ICAP Strategic Case Study syllabus (Summer 2027 attempt); ICAP SCS pre-exam information and exam paper, Summer 2026; ICAP "Education Scheme 2025" (section 8). All published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-qat-qualifying-assessment-test-guide",
+    title: "ICAP QAT (Qualifying Assessment Test): Who Needs It, Syllabus, Dates and Tips",
+    excerpt: "HSSC or A-Levels between 50% and 60%? You need ICAP's QAT before PRC. The official syllabus and weightage, the five test months, the three-attempt rule and how to prepare, plus other admission questions answered from ICAP's FAQs.",
+    tag: "Admissions",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "6 min read",
+    content: `
+      <p>The <strong>Qualifying Assessment Test (QAT)</strong> is ICAP's entry test for students whose school results are just below the direct-entry bar. Pass it and you can register for PRC like everyone else. This guide covers who needs it, what it tests and how to prepare, from ICAP's QAT directive and its FAQs on Education Scheme 2025.</p>
+
+      <h2>Who needs the QAT</h2>
+      <ul>
+        <li><strong>You need it</strong> if your HSSC aggregate, or A-Level equivalence in three subjects, is <strong>at least 50% but below 60%</strong>.</li>
+        <li><strong>You do not need it</strong> with 60% or more, or with a 14-year or 16-year degree, or if you have passed ACCA, CIMA, PIPFA or ICMAP.</li>
+        <li>Below 50% at HSSC or A-Level, the school route into CA is not open.</li>
+      </ul>
+      <p>See <a href="/blog/icap-entry-routes-2025-explained">ICAP entry routes</a> for every route and where it starts.</p>
+
+      <h2>The rules</h2>
+      <ul>
+        <li><strong>Computer-based</strong>, on ICAP's common online testing system.</li>
+        <li>Held five times a year: <strong>March, June, September, November and December</strong>.</li>
+        <li><strong>Three attempts at most.</strong></li>
+        <li>After passing, you must <strong>register for PRC within twelve months</strong>, or sit the QAT again.</li>
+      </ul>
+
+      <h2>What the QAT tests</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Weightage</th><th>What it covers</th></tr></thead>
+        <tbody>
+          <tr><td>English</td><td>30–35%</td><td>Vocabulary (meanings, synonyms and antonyms, based on "The Oxford 3000" word list or a list ICAP provides); grammar (parts of speech, phrases and idioms, tenses, direct and indirect speech, active and passive voice, punctuation); comprehension of a short passage</td></tr>
+          <tr><td>Mathematics</td><td>30–35%</td><td>Number types and sequences, squares, decimals and percentages, estimation, the four operations, ratio and proportion, graphs and straight-line graphs, equations and inequalities and their graphs</td></tr>
+          <tr><td>Analytical reasoning</td><td>30–35%</td><td>Drawing conclusions from statements, missing numbers in a series, the odd one out, the next diagram in a series, number and word analogies</td></tr>
+        </tbody>
+      </table>
+      <p>The three areas carry almost equal weight, so a weak area cannot be carried by a strong one. It is a test of school-level skills under time pressure, not of accounting.</p>
+
+      <h2>How to prepare (about four weeks)</h2>
+      <ol>
+        <li><strong>Take ICAP's model paper first</strong>, untimed, to see the format and find your weakest area. It is on ICAP's QAT study resources page.</li>
+        <li><strong>English:</strong> 20 to 30 words a day from the Oxford 3000 list with their synonyms and antonyms; a grammar rule a day (voice, narration, punctuation); one comprehension passage every other day.</li>
+        <li><strong>Mathematics:</strong> percentages, ratios and equations come up most in later CA papers too, so drill them until they are fast.</li>
+        <li><strong>Analytical reasoning:</strong> practise series and analogy questions in timed sets; speed comes from recognising the common patterns.</li>
+        <li><strong>Final week:</strong> timed mixed practice, on a screen if you can, since the test is computer-based.</li>
+      </ol>
+      <p>Our <a href="/prc/prc-2/mcqs">PRC-2 Quantitative Analysis MCQs</a> are a good next step once you pass: PRC-2 builds directly on the QAT maths.</p>
+
+      <h2>Other admission questions ICAP's FAQs answer</h2>
+      <ul>
+        <li><strong>Is CA recognised by HEC?</strong> Yes. HEC treats Chartered Accountancy as equivalent to an M.Com, which is 16 years of education. ICAP does not award a separate bachelor's degree to members.</li>
+        <li><strong>Can I get a degree after CAF?</strong> Students with a verified CAF certificate can be admitted to a BS in Accounting and Finance and, under HEC's Undergraduate Policy 2020, may be exempted from <strong>up to 60 credit hours</strong>, depending on the university. You also need the compulsory subjects (Pakistan Studies, Islamic or Religious Studies).</li>
+        <li><strong>O-Level students:</strong> IBCC's twelve-year equivalence normally requires <strong>eight O-Level passes</strong>. If you have an IBCC twelve-year equivalence certificate, often the case for students who studied abroad, the count of O-Level passes does not matter.</li>
+        <li><strong>PRC registration deadline:</strong> apply by the <strong>last day of the month before</strong> the assessment you want to sit. For a January sitting, that means by 31 December.</li>
+      </ul>
+      <p><em>Sources: ICAP Directive 1.20 (QAT syllabus, attempts and schedule); ICAP "Education Scheme 2025" (section 3.7); ICAP FAQs on Education Scheme 2025 (sections 1 and 2). All published on icap.org.pk.</em></p>
+    `
+  },
+  {
+    slug: "icap-hands-on-courses-integrated-modules-guide",
+    title: "ICAP Hands-On Courses and Integrated Modules: PPE, MS Office, AI and Data Analytics, Governance and Ethics",
+    excerpt: "The five non-exam requirements of CA in Pakistan under Scheme 2025: what each is, when it must be passed, recommended hours, who assesses it, and who is exempt.",
+    tag: "ICAP Updates",
+    bodies: ["icap"],
+    date: "December 18, 2026",
+    readTime: "6 min read",
+    content: `
+      <p>Alongside the exams, Education Scheme 2025 requires every CA student to pass a set of <strong>hands-on courses</strong> and <strong>integrated modules</strong>. They are easy to forget until one blocks your next step, because each is a prerequisite for something: training, CFAP or the Strategic Case Study. This guide lists them, when each is due, and the exemptions, from ICAP's scheme document and its FAQs on Scheme 2025.</p>
+
+      <h2>The five requirements and when each is due</h2>
+      <table>
+        <thead><tr><th>Requirement</th><th>Type</th><th>Due before</th><th>Recommended hours</th></tr></thead>
+        <tbody>
+          <tr><td>English Communication Skills</td><td>Course (assessed by the British Council)</td><td>Starting training or sitting CFAP</td><td>–</td></tr>
+          <tr><td>Presentation and Personal Effectiveness (PPE)</td><td>Hands-on course</td><td>Starting training or sitting CFAP</td><td>70</td></tr>
+          <tr><td>MS Office for Business</td><td>Hands-on course</td><td>Starting training or sitting CFAP</td><td>70</td></tr>
+          <tr><td>Artificial Intelligence and Data Analytics</td><td>Integrated module</td><td>The Strategic Case Study (advised before CFAP-4 and CFAP-6)</td><td>90</td></tr>
+          <tr><td>Governance and Ethics</td><td>Integrated module</td><td>The Strategic Case Study (advised in your first year of training)</td><td>40</td></tr>
+        </tbody>
+      </table>
+      <p>"Starting training or sitting CFAP" depends on your <a href="/blog/icap-articleship-stipend-2026">training option</a>: if you choose to sit CFAP before joining training, PPE and MS Office must be done before that first CFAP attempt. You can sit the AI and Data Analytics assessment once you have passed CAF.</p>
+
+      <h2>Who assesses them</h2>
+      <ul>
+        <li><strong>PPE and MS Office for Business:</strong> ICAP, with third-party involvement, so the assessment is independent.</li>
+        <li><strong>AI and Data Analytics; Governance and Ethics:</strong> ICAP. Governance and Ethics is assessed every quarter under ICAP's invigilation.</li>
+      </ul>
+      <p>Results appear on your transcript, so they count as credits for future learning. ICAP pitches all of them at an intermediate level, tailored to accountancy.</p>
+
+      <h2>How to study for them</h2>
+      <p>Self-study or classes with an <strong>approved course provider</strong>; ICAP publishes the list of approved providers on icap.org.pk. ICAP's study resources page also carries syllabi and material for each course and module (student login required).</p>
+
+      <h2>Exemptions</h2>
+      <ul>
+        <li><strong>MS Office for Business:</strong> exempt with at least a four-year degree from an HEC-recognised institution.</li>
+        <li><strong>PPE:</strong> exempt with a four-year degree, an HEC four-year-degree equivalence based on a professional qualification, or PCSC-1.</li>
+        <li><strong>Any course or module</strong> passed at a recognised university can be exempted if its content matches at least 70% of ICAP's syllabus and you scored at least 60%. For technology courses, you must have passed within the last three years. ICAP's Directive 1.21 sets out the detail.</li>
+      </ul>
+
+      <h2>If you started under Scheme 2021</h2>
+      <ul>
+        <li>Old courses count: PPE for PPE, MS Office for MS Office for Business, PVEA for Governance and Ethics, and Data Analytics and Fintech for AI and Data Analytics.</li>
+        <li>Joined training <strong>before 1 March 2022</strong>: none of these are required.</li>
+        <li>Joined training <strong>on or after 1 March 2022</strong> without passing Data Analytics and Fintech before Scheme 2025 started: you must pass AI and Data Analytics before the Strategic Case Study.</li>
+      </ul>
+      <p>More in our <a href="/blog/icap-scheme-2021-to-2025-transition-credits">transition guide</a>.</p>
+
+      <h2>A simple plan</h2>
+      <ol>
+        <li>Do <strong>PPE and MS Office during CAF</strong>, in the gaps between sittings, so nothing delays training or CFAP.</li>
+        <li>Take <strong>Governance and Ethics in your first year of training</strong>, as ICAP advises.</li>
+        <li>Take <strong>AI and Data Analytics after CAF and before CFAP-4 and CFAP-6</strong>; the content helps in both papers.</li>
+      </ol>
+      <p><em>Sources: ICAP "Education Scheme 2025" (sections 10 and 13); ICAP FAQs on Education Scheme 2025 (section 8). Both published on icap.org.pk.</em></p>
     `
   }
 ];
